@@ -40,19 +40,30 @@ docker compose --profile monitoring up -d
 
 The [`Jenkinsfile`](../Jenkinsfile) runs: checkout, environment, dependencies, formatting and static checks, backend unit and integration tests, frontend tests and build, AI evaluation, images, security scan, then the full stack with contract and browser tests. Reports and logs are archived. It uses its own Compose project (`fiq-ci`) and ports, so it does not touch a running fiQ. It does rebuild the `fiq/*` image tags.
 
-To try it locally, the project must be a Git repository with a `main` branch:
+**Start it.** In `.env`, set `JENKINS_PASSWORD` (letters and numbers) and `DOCKER_GID` (the answer of `stat -c %g /var/run/docker.sock`), then:
 
 ```bash
 mkdir -p /var/tmp/fiq-jenkins
 ```
 
 ```bash
-JENKINS_PASSWORD=choose-one DOCKER_GID=$(stat -c %g /var/run/docker.sock) docker compose -f docker-compose.jenkins.yml up --build -d
+docker compose -f docker-compose.jenkins.yml up --build -d
 ```
 
-Open http://localhost:8090, sign in as `admin`, and start the `fiq` job. This Jenkins controls the Docker of your machine, which amounts to administrator rights: keep it local.
+Open http://localhost:8090 and sign in as `admin`. This Jenkins controls the Docker of your machine, which amounts to administrator rights: keep it local and never give it a public address.
 
-On an existing Jenkins, create a pipeline from this repository. The agent needs Docker with Compose and about 6 GB of memory. Untick `E2E` on smaller machines.
+**Build on every push.** Jenkins asks the repository every 5 minutes whether `main` has changed, and builds if it has. It asks rather than being called by GitHub, because a webhook would need this Jenkins to be open to the internet. For a private GitHub repository, set in `.env`:
+
+| Variable | Value |
+|---|---|
+| `FIQ_REPO` | `https://github.com/<you>/<repository>.git` |
+| `GITHUB_TOKEN` | A fine-grained token for this repository only, with *Contents: Read-only* |
+
+Without them it watches the commits on this computer. Builds only happen while Jenkins is running; pushes made meanwhile are picked up at the next start, as one build of the latest commit.
+
+**What a push does not check.** The browser tests (`E2E`) and the security scan (`SECURITY`) are off by default, because the full stack needs about 4 GB of free memory. Before a release, use *Build with Parameters* and tick both.
+
+On an existing Jenkins, create a pipeline from this repository. The agent needs Docker with Compose and about 6 GB of memory.
 
 ## Environment variables
 

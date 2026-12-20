@@ -7,9 +7,11 @@ pipeline {
     disableConcurrentBuilds()
     buildDiscarder(logRotator(numToKeepStr: '15'))
   }
+  triggers { pollSCM('H/5 * * * *') } // a push to main starts a build
+  // Both are off so that a push can be checked on a small computer. Tick them before a release: without them a green build says nothing about the browser or the images.
   parameters {
-    booleanParam(name: 'E2E', defaultValue: true, description: 'Start the full stack and run the browser tests (about 4 GB of free memory)')
-    booleanParam(name: 'SECURITY', defaultValue: true, description: 'Scan images and sources (downloads the Trivy databases)')
+    booleanParam(name: 'E2E', defaultValue: false, description: 'Start the full stack and run the browser tests (about 4 GB of free memory)')
+    booleanParam(name: 'SECURITY', defaultValue: false, description: 'Scan images and sources (downloads the Trivy databases)')
   }
   environment {
     CI = 'true'
