@@ -1,0 +1,18 @@
+# Development: run host-built jars without rebuilding images, and expose the gateway for `npm run dev`.
+#   ./scripts/dev.sh        rebuild the backend and restart what changed
+services:
+  gateway:
+    volumes: ["./backend/gateway/target/gateway-1.0.0.jar:/app/app/gateway.jar:ro", "./backend/common/target/common-1.0.0.jar:/app/app/common.jar:ro"]
+    ports: ["127.0.0.1:8081:8080"]
+  identity:
+    volumes: ["./backend/identity/target/identity-1.0.0.jar:/app/app/identity.jar:ro", "./backend/common/target/common-1.0.0.jar:/app/app/common.jar:ro"]
+  account:
+    volumes: ["./backend/account/target/account-1.0.0.jar:/app/app/account.jar:ro", "./backend/common/target/common-1.0.0.jar:/app/app/common.jar:ro"]
+  submission:
+    volumes: ["./backend/submission/target/submission-1.0.0.jar:/app/app/submission.jar:ro", "./backend/common/target/common-1.0.0.jar:/app/app/common.jar:ro"]
+  intelligence:
+    volumes: ["./backend/intelligence/target/intelligence-1.0.0.jar:/app/app/intelligence.jar:ro", "./backend/common/target/common-1.0.0.jar:/app/app/common.jar:ro"]
+  trust:
+    volumes: ["./backend/trust/target/trust-1.0.0.jar:/app/app/trust.jar:ro", "./backend/common/target/common-1.0.0.jar:/app/app/common.jar:ro"]
+  protection:
+    volumes: ["./backend/protection/target/protection-1.0.0.jar:/app/app/protection.jar:ro", "./backend/common/target/common-1.0.0.jar:/app/app/common.jar:ro"]

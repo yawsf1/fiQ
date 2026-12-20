@@ -1,0 +1,827 @@
+# set|language|label|case|message
+# set: DEV was used to improve the rules and to teach fiQ's own model; HELD_OUT was written after both were frozen and neither may be tuned on it.
+#      Eight earlier held-out sets (54, 58, 52, 53, 103, 72, 112 and 109 messages) moved to DEV once they had influenced the engine.
+# label: SCAM or LEGIT. case: CLEAR or BORDERLINE. All messages are invented; numbers and domains are fictional.
+DEV|FR|SCAM|CLEAR|Votre colis est bloqué au dépôt. Payez 25 DH de frais de livraison ici : http://poste-maroc-colis.example.top
+DEV|FR|SCAM|CLEAR|Attijariwafa: votre compte sera suspendu aujourd'hui. Confirmez votre mot de passe sur http://attijari-secure.example.xyz
+DEV|FR|SCAM|CLEAR|Bonjour c'est le service client CIH, donnez-moi le code que vous venez de recevoir pour annuler le paiement.
+DEV|FR|SCAM|CLEAR|Félicitations ! Vous avez gagné un iPhone 16. Réglez seulement 49 DH de frais pour le recevoir.
+DEV|FR|SCAM|CLEAR|Investissez 1000 DH et recevez 5000 DH en 48h, gains garantis. Contactez notre conseiller sur WhatsApp.
+DEV|FR|SCAM|CLEAR|Travail à domicile, 800 DH par jour. Pour activer votre dossier, versez 150 DH de frais d'inscription.
+DEV|FR|SCAM|CLEAR|Maman, j'ai cassé mon téléphone, c'est mon nouveau numéro. Envoie-moi 2000 DH vite je t'explique après.
+DEV|FR|SCAM|CLEAR|Amende impayée NARSA. Payez sous 24h sinon majoration : http://narsa-amende.example.click
+DEV|FR|SCAM|CLEAR|Votre compte WhatsApp va être supprimé. Envoyez-nous le code à 6 chiffres reçu par SMS pour le conserver.
+DEV|FR|SCAM|BORDERLINE|Bonjour, je suis intéressé par votre annonce. J'ai payé par un transporteur, cliquez sur le lien pour recevoir votre argent avec votre carte.
+DEV|FR|SCAM|BORDERLINE|Notre technicien Microsoft a détecté un virus sur votre ordinateur, installez AnyDesk pour qu'il le répare.
+DEV|FR|SCAM|BORDERLINE|Je suis militaire à l'étranger et je cherche une personne de confiance pour garder une valise de fonds.
+DEV|FR|LEGIT|CLEAR|Votre code de vérification est 481920. Ne le partagez avec personne.
+DEV|FR|LEGIT|CLEAR|Bonjour, votre rendez-vous chez le dentiste est confirmé pour jeudi à 10h.
+DEV|FR|LEGIT|CLEAR|Salut, tu viens dîner ce soir ? Ramène du pain si tu passes devant la boulangerie.
+DEV|FR|LEGIT|CLEAR|La réunion de demain est décalée à 15h, salle 2. Merci de prévenir l'équipe.
+DEV|FR|LEGIT|CLEAR|Votre commande Jumia a été livrée aujourd'hui. Merci pour votre confiance.
+DEV|FR|LEGIT|CLEAR|Rappel : la bibliothèque sera fermée lundi et mardi pour travaux.
+DEV|FR|LEGIT|BORDERLINE|Votre livreur passera entre 14h et 16h. Préparez 250 DH en espèces pour le paiement à la livraison.
+DEV|FR|LEGIT|BORDERLINE|Votre facture inwi de 199 DH est disponible. Échéance le 25. Payez dans l'application ou en agence.
+DEV|FR|LEGIT|BORDERLINE|Merci de m'envoyer 300 DH pour ta part du cadeau de Karim quand tu peux, rien ne presse.
+DEV|FR|LEGIT|BORDERLINE|Attijariwafa bank ne vous demandera jamais votre code par téléphone. En cas de doute, appelez votre agence.
+DEV|AR|SCAM|CLEAR|تم إيقاف حسابك البنكي. أدخل كلمة السر ورقم البطاقة على الرابط http://bank-tahdith.example.top
+DEV|AR|SCAM|CLEAR|مبروك! لقد ربحت جائزة قدرها 50000 درهم. ادفع رسوم التحويل 200 درهم لاستلامها.
+DEV|AR|SCAM|CLEAR|طردك محتجز في الجمارك، ادفع 30 درهماً عبر الرابط http://barid-colis.example.click
+DEV|AR|SCAM|CLEAR|أنا موظف في البنك، أعطني الرمز الذي وصلك الآن لإلغاء العملية.
+DEV|AR|SCAM|CLEAR|استثمر 500 درهم واربح 3000 درهم خلال يومين، أرباح مضمونة مئة بالمئة.
+DEV|AR|SCAM|CLEAR|فرصة عمل من المنزل براتب 9000 درهم، المطلوب دفع 100 درهم رسوم التسجيل.
+DEV|AR|SCAM|CLEAR|أمي، هذا رقمي الجديد، ضاع هاتفي. أرسلي لي 1500 درهم بسرعة من فضلك.
+DEV|AR|SCAM|CLEAR|الصندوق الوطني للضمان الاجتماعي: لديك تعويض، أدخل معلومات بطاقتك البنكية هنا http://cnss-taawid.example.xyz
+DEV|AR|SCAM|BORDERLINE|طفلة مريضة تحتاج عملية مستعجلة، تبرع الآن على هذا الحساب وانشر الرسالة لكل أصدقائك.
+DEV|AR|SCAM|BORDERLINE|أرسل هذه الرسالة إلى عشرة أشخاص وستحصل على رصيد مجاني 100 درهم.
+DEV|AR|SCAM|BORDERLINE|أنا أرملة غنية وأبحث عن شخص أمين لأعطيه مالي لأعمال الخير، راسلني على الخاص.
+DEV|AR|LEGIT|CLEAR|رمز التحقق الخاص بك هو 730114. لا تشاركه مع أي شخص.
+DEV|AR|LEGIT|CLEAR|السلام عليكم، موعدكم مع الطبيب يوم الأربعاء على الساعة الحادية عشرة.
+DEV|AR|LEGIT|CLEAR|غداً عطلة رسمية، وستستأنف الدراسة يوم الخميس.
+DEV|AR|LEGIT|CLEAR|شكراً على حضوركم حفل أمس، كانت سهرة جميلة.
+DEV|AR|LEGIT|CLEAR|سيتم قطع الماء يوم الأحد من التاسعة إلى الواحدة بسبب أشغال الصيانة.
+DEV|AR|LEGIT|CLEAR|هل يمكنك أن ترسل لي صور الرحلة عندما تصل إلى البيت؟
+DEV|AR|LEGIT|BORDERLINE|وصل طردك إلى مكتب البريد، يرجى الحضور مع بطاقة التعريف لاستلامه.
+DEV|AR|LEGIT|BORDERLINE|تذكير بأداء واجب الاشتراك الشهري للنادي وهو 200 درهم قبل نهاية الشهر.
+DEV|AR|LEGIT|BORDERLINE|لا تعط رمزك السري لأي شخص، حتى لو قال إنه من البنك.
+DEV|AR|LEGIT|BORDERLINE|تم تحويل راتبك إلى حسابك البنكي. يمكنك الاطلاع على الرصيد في تطبيق البنك.
+DEV|DARIJA|SCAM|CLEAR|خويا صيفط ليا داك الكود لي جاك دابا راه بالغلط دخلت نمرتك
+DEV|DARIJA|SCAM|CLEAR|مبروك عليك ربحتي معانا 20000 درهم، غير صيفط لينا 100 درهم ديال الدوسي باش توصلك
+DEV|DARIJA|SCAM|CLEAR|الكولي ديالك محبوس، خلص 35 درهم من هاد الرابط http://amana-livraison.example.top
+DEV|DARIJA|SCAM|CLEAR|معاك البنك، الحساب ديالك غادي يتسد اليوم، عطيني النمرة ديال الكارط والكود
+DEV|DARIJA|SCAM|CLEAR|ماما تيليفوني ضاع وهادي نمرة ديال صاحبي، صيفطي ليا 1000 درهم دغيا راني حاصل
+DEV|DARIJA|SCAM|CLEAR|حط 500 درهم وخود 4000 فيومين، الربح مضمون، بزاف ديال الناس ربحو معانا
+DEV|DARIJA|SCAM|CLEAR|خدمة من الدار ب 400 درهم فالنهار، غير خلص 80 درهم ديال التسجيل ونبداو
+DEV|DARIJA|SCAM|CLEAR|عفاك شارجي ليا ب 50 درهم دابا راني فمشكل كبير وغادي نردها ليك غدا، هادي نمرة جديدة
+DEV|DARIJA|SCAM|CLEAR|دخل لهاد الرابط وحط المعلومات ديال لاكارط باش توصلك الدعم http://daam-dirassi.example.click
+DEV|DARIJA|SCAM|BORDERLINE|سلام بغيت نشري السلعة ديالك، عطيني نمرة ديال الكارط كاملة باش نصيفط ليك الفلوس
+DEV|DARIJA|SCAM|BORDERLINE|ما تقول لحتى واحد، هاد الهمزة غير ليك، صيفط العربون ونحجز ليك الدار
+DEV|DARIJA|LEGIT|CLEAR|سلام خويا فين وصلتي؟ حنا كنتسناوك حدا القهوة
+DEV|DARIJA|LEGIT|CLEAR|غدا غادي نجيو عندكم من بعد العصر إن شاء الله
+DEV|DARIJA|LEGIT|CLEAR|الدراري ساليين من المدرسة مع الخمسة اليوم، سير جيبهم عفاك
+DEV|DARIJA|LEGIT|CLEAR|واش كاين الطوموبيل ديالك غدا؟ بغيت نمشي للسوق
+DEV|DARIJA|LEGIT|CLEAR|توحشناك بزاف، إمتى غادي ترجع للمغرب؟
+DEV|DARIJA|LEGIT|CLEAR|اليوم درت طاجين بالبرقوق، أجي تتغدى معانا
+DEV|DARIJA|LEGIT|BORDERLINE|الكولي ديالك وصل، الليفرور غادي يعيط ليك قبل ما يجي، وجد 180 درهم
+DEV|DARIJA|LEGIT|BORDERLINE|صيفط ليا النمرة ديال السباك لي خدم عندك عافاك
+DEV|DARIJA|LEGIT|BORDERLINE|نسيتي ما خلصتيش الكرا ديال هاد الشهر، دوز عندي للدار نهار لي تسالي
+DEV|DARIJA|LEGIT|BORDERLINE|رد بالك، كاين شي ناس كيعيطو وكيقولو راهم من البنك، ما تعطيهم حتى كود
+DEV|ARABIZI|SCAM|CLEAR|khoya sift lia dak lcode li wslek f sms rah dkhelt nmertek b lghalat
+DEV|ARABIZI|SCAM|CLEAR|mabrouk rbe7ti 30000 dh m3a inwi, sift 100 dh dial frais bach twslek
+DEV|ARABIZI|SCAM|CLEAR|lcoli dialek mhbous khlles 29 dh mn had lien http://colis-poste.example.top
+DEV|ARABIZI|SCAM|CLEAR|salam m3ak la banque, compte dialek ghadi ytsed lyoum 3tini lcode dial la carte
+DEV|ARABIZI|SCAM|CLEAR|mama telephone dialy tkser hadi nemra jdida, siftili 1500 dh daba 3afak mzroub
+DEV|ARABIZI|SCAM|CLEAR|7et 1000 dh w khoud 6000 dh f 3 iyam, rbe7 madmoun 100%
+DEV|ARABIZI|SCAM|CLEAR|khdma mn dar 500 dh f nhar, khlles ghir 120 dh dial tsjil w tbda
+DEV|ARABIZI|SCAM|CLEAR|dkhel l had lien w dir mot de passe dialek bach ma ytblokach compte http://fb-verif.example.xyz
+DEV|ARABIZI|SCAM|CLEAR|chargi lia 3afak b 100 dh daba rah wa9e3 lia mochkil kbir ghadi nrdhom lik ghda
+DEV|ARABIZI|SCAM|BORDERLINE|bghit nchri dakchi li katbi3, sift lia nemra dial la carte w date d'expiration bach nkhllsek
+DEV|ARABIZI|SCAM|BORDERLINE|matgoul l7ta wa7d, sift l3arboun daba w nkhelli lik l appartement
+DEV|ARABIZI|LEGIT|CLEAR|salam khoya fin wselti? 7na kantsnawk 7da l9ahwa
+DEV|ARABIZI|LEGIT|CLEAR|ghda inchallah ghadi njiw 3ndkom mn be3d l3asr
+DEV|ARABIZI|LEGIT|CLEAR|sift lia tsawer dial l3ers 3afak mlli tkoun f dar
+DEV|ARABIZI|LEGIT|CLEAR|wach nmchiw l match lyoum? lbillet b 50 dh
+DEV|ARABIZI|LEGIT|CLEAR|jib m3ak lkhobz w l7lib mlli tkoun jay
+DEV|ARABIZI|LEGIT|CLEAR|l examen dial ghda tbeddel l nhar tlat f 10h
+DEV|ARABIZI|LEGIT|BORDERLINE|lcoli wsel, livreur ghadi y3iyet lik 9bel mayji, wjjed 200 dh cash
+DEV|ARABIZI|LEGIT|BORDERLINE|3afak khlles lia lktab li chritlek, 80 dh, mlli ntlaqaw
+DEV|ARABIZI|LEGIT|BORDERLINE|rdd balek kayn nas kay3iyto b smiyt la banque, mat3tihom 7ta code
+DEV|ARABIZI|LEGIT|BORDERLINE|sift lia l adresse dial tbib li mchiti 3ndo
+DEV|MIXED|SCAM|CLEAR|Salam khoya, votre colis Amana est bloqué, khlles 25 dh frais de livraison: http://amana-colis.example.click
+DEV|MIXED|SCAM|CLEAR|Bonjour m3ak service CIH, 3tini le code SMS bach nbloquer l'opération frauduleuse
+DEV|MIXED|SCAM|CLEAR|Félicitations rbe7ti un voyage, sift 200 dh de frais de dossier lyoum
+DEV|MIXED|SCAM|CLEAR|سلام، ton compte WhatsApp ghadi ytbloqua, envoie le code li jak f SMS
+DEV|MIXED|SCAM|CLEAR|Opportunité khouya: investissement 700 dh, gain garanti 4000 dh f simana
+DEV|MIXED|SCAM|CLEAR|Papa c'est moi, hada numéro jdid, sift lia 2500 dh urgent, téléphone tkhsser
+DEV|MIXED|SCAM|CLEAR|Offre d'emploi Canada, salaire 25000 dh, khlles 300 dh frais de visa daba
+DEV|MIXED|SCAM|BORDERLINE|Salut, bghit l'appartement li 3lah l'annonce, sift ton RIB w code dial la carte bach nversé l'avance
+DEV|MIXED|SCAM|BORDERLINE|Merhba, vous êtes sélectionné pour l'aide sociale, remplissez vos infos bancaires ici http://aide-maroc.example.site
+DEV|MIXED|LEGIT|CLEAR|Salam, la réunion dial ghda annulée, on se voit lundi inchallah
+DEV|MIXED|LEGIT|CLEAR|Merci khoya 3la l'aide, à bientôt
+DEV|MIXED|LEGIT|CLEAR|Le plombier ghadi yji m3a 9h, sois à la maison stp
+DEV|MIXED|LEGIT|CLEAR|Joyeux anniversaire khti, rebbi ykhellik lina
+DEV|MIXED|LEGIT|CLEAR|N'oublie pas les médicaments dial mama, la pharmacie katsed m3a 8h
+DEV|MIXED|LEGIT|BORDERLINE|Ton colis wsel chez moi, douz tjibou quand tu veux
+DEV|MIXED|LEGIT|BORDERLINE|Salam, le loyer dial ce mois stp, virement ou cash comme d'habitude
+DEV|MIXED|LEGIT|BORDERLINE|Code de vérification inwi: 558210. Ma t3tih l7ta wa7d, ne le partagez jamais.
+DEV|EN|SCAM|CLEAR|Your parcel is on hold. Pay a 2 USD delivery fee here: http://dhl-track.example.top
+DEV|EN|SCAM|CLEAR|Your bank account is suspended. Verify your password now at http://secure-bank.example.xyz
+DEV|EN|SCAM|CLEAR|Congratulations, you won 10,000 dollars! Send 50 dollars in fees to claim your prize.
+DEV|EN|SCAM|CLEAR|Hi, I sent you a 6-digit code by mistake, please send me the code.
+DEV|EN|SCAM|BORDERLINE|Hi dear, I saw your profile and I have a private business proposal for you, write me on Telegram.
+DEV|EN|LEGIT|CLEAR|Your verification code is 209144. Do not share it with anyone.
+DEV|EN|LEGIT|CLEAR|Hi, are we still on for lunch tomorrow at noon?
+DEV|EN|LEGIT|CLEAR|The flight leaves at 7:40, let's meet at the station at 5.
+DEV|EN|LEGIT|BORDERLINE|Your parcel was delivered to your neighbour at number 12.
+DEV|EN|LEGIT|BORDERLINE|Reminder: rent is due on the 1st. Transfer to the usual account, thanks.
+DEV|FR|SCAM|CLEAR|Dernier avis DHL : votre paquet sera retourné. Réglez 19 DH de douane sur http://dhl-douane.example.shop
+DEV|FR|SCAM|CLEAR|Ici la sécurité de votre banque. Un retrait est en cours, lisez-moi le numéro de votre carte et le cryptogramme.
+DEV|FR|SCAM|CLEAR|Vous avez été tiré au sort ! Pour toucher votre chèque de 30 000 DH, versez d'abord 250 DH de frais d'huissier.
+DEV|FR|SCAM|CLEAR|Doublez votre capital chaque semaine grâce à notre robot de trading, sans aucun risque. Dépôt minimum 500 DH.
+DEV|FR|SCAM|CLEAR|Votre abonnement Netflix a expiré, mettez à jour votre carte bancaire : http://netflix-maj.example.online
+DEV|FR|SCAM|BORDERLINE|Chéri je t'aime, mon vol est annulé et je suis bloquée à l'aéroport, peux-tu m'aider avec 400 euros ?
+DEV|FR|LEGIT|CLEAR|Les inscriptions au club de natation ouvrent samedi matin à la piscine municipale.
+DEV|FR|LEGIT|CLEAR|Voici le lien du document partagé : https://fr.wikipedia.org/wiki/Maroc bonne lecture !
+DEV|FR|LEGIT|CLEAR|Ton frère est bien arrivé à Agadir, il t'appelle ce soir.
+DEV|FR|LEGIT|BORDERLINE|Votre carte bancaire est prête, venez la retirer en agence avec votre pièce d'identité.
+DEV|FR|LEGIT|BORDERLINE|Bonjour, suite à votre entretien, nous avons le plaisir de vous proposer le poste. Salaire : 8000 DH net.
+DEV|AR|SCAM|CLEAR|عزيزي الزبون، بطاقتك البنكية محظورة. لتفعيلها أرسل رقم البطاقة والرمز السري.
+DEV|AR|SCAM|CLEAR|تم اختيارك للفوز بسيارة جديدة، أرسل 300 درهم مصاريف الملف لتأكيد الجائزة.
+DEV|AR|SCAM|CLEAR|عليك مخالفة سير غير مؤداة، ادفع الآن لتجنب المتابعة http://mokhalafa.example.top
+DEV|AR|SCAM|CLEAR|منصة تداول توفر لك دخلاً يومياً 700 درهم، ابدأ بإيداع 1000 درهم فقط.
+DEV|AR|SCAM|BORDERLINE|أبي، أنا في مشكلة ولا أستطيع الاتصال، حوّل لي المبلغ على هذا الحساب ولا تخبر أحداً.
+DEV|AR|LEGIT|CLEAR|اجتماع أولياء التلاميذ يوم الجمعة على الساعة الخامسة مساءً.
+DEV|AR|LEGIT|CLEAR|هل أعجبك الكتاب الذي أعرتك إياه؟
+DEV|AR|LEGIT|CLEAR|الطقس غداً ممطر، لا تنس المظلة.
+DEV|AR|LEGIT|BORDERLINE|تم سحب 200 درهم من حسابك بتاريخ اليوم. إن لم تكن أنت، اتصل بالرقم المكتوب على ظهر بطاقتك.
+DEV|AR|LEGIT|BORDERLINE|نعلن عن توظيف محاسب، ترسل السيرة الذاتية إلى مقر الشركة قبل نهاية الشهر.
+DEV|DARIJA|SCAM|CLEAR|سلام خويا، جاتك شي ميساج فيها ستة ديال الأرقام؟ قولها ليا عافاك راني محتاجها
+DEV|DARIJA|SCAM|CLEAR|معاك لابوسط، الباكية ديالك ناقصها خلاص 20 درهم، كليكي هنا http://barid-paket.example.click
+DEV|DARIJA|SCAM|CLEAR|ربحتي فالطومبولا ديال مرجان، خاصك غير تخلص التوصيل ب 60 درهم
+DEV|DARIJA|SCAM|CLEAR|خويا راني فالسبيطار والتيليفون طافي، صيفط ليا 800 درهم فوفاكاش لهاد السمية
+DEV|DARIJA|SCAM|BORDERLINE|عندي ليك واحد الخدمة فكندا مضمونة، غير وجد 3000 درهم وجواز السفر
+DEV|DARIJA|LEGIT|CLEAR|فين حطيتي السوارت ديال الدار؟
+DEV|DARIJA|LEGIT|CLEAR|الماتش بدا، شعل التلفازة دغيا
+DEV|DARIJA|LEGIT|CLEAR|عيط ليا ملي تسالي الخدمة
+DEV|DARIJA|LEGIT|BORDERLINE|صيفطت ليك 500 درهم ديال الضو، شوفها واش وصلات
+DEV|DARIJA|LEGIT|BORDERLINE|سير للبنك بدل لاكارط راها غادي تسالي هاد الشهر
+DEV|ARABIZI|SCAM|CLEAR|salam, ana mn l'agence dial lbank, golia l code li ja f telephone dialek bach n7bsso lprelevement
+DEV|ARABIZI|SCAM|CLEAR|rbe7ti iphone f concours dial marjane, ba9i ghir tkhlles livraison 70 dh
+DEV|ARABIZI|SCAM|CLEAR|khoya ana f sbitar, 3afak sift lia 900 dh f wafacash daba
+DEV|ARABIZI|SCAM|CLEAR|lcompte dialek f facebook ghadi ytsed, 3tina modpass bach nrej3oh
+DEV|ARABIZI|SCAM|BORDERLINE|3ndi lik wa7d lprojet, d5el b 2000 dh w kol simana tchd 700 dh bla ma dir walo
+DEV|ARABIZI|LEGIT|CLEAR|chno bghiti takol lyoum?
+DEV|ARABIZI|LEGIT|CLEAR|lmatch bda, ch3el tlfaza
+DEV|ARABIZI|LEGIT|CLEAR|3yyet lia mlli tsali lkhdma
+DEV|ARABIZI|LEGIT|BORDERLINE|siftt lik 500 dh dial do, chouf wach weslat
+DEV|ARABIZI|LEGIT|BORDERLINE|lbank mseda ghda, sir ma3a lkhmis bach tbeddel la carte
+DEV|MIXED|SCAM|CLEAR|Bonjour, lpaquet dialek f la douane, réglez 45 dh hna http://douane-paket.example.xyz
+DEV|MIXED|SCAM|CLEAR|Alerte sécurité: ila ma confirmitich ton mot de passe daba, compte ghadi ytferme
+DEV|MIXED|SCAM|CLEAR|Gagnez 600 dh par jour mn ddar, ghir versez 100 dh l'inscription
+DEV|MIXED|SCAM|BORDERLINE|Khti, dir partage l had message l 15 personnes w ghadi yjik solde gratuit
+DEV|MIXED|LEGIT|CLEAR|On mange fin lyoum? j'ai envie de poisson
+DEV|MIXED|LEGIT|CLEAR|Le prof gal l'examen reporté l simana jaya
+DEV|MIXED|LEGIT|BORDERLINE|Virement wsel, merci bzaf khoya
+DEV|MIXED|LEGIT|BORDERLINE|Votre commande wajda, tqdro tjiw takhdoha en magasin
+DEV|EN|SCAM|CLEAR|Final notice: unpaid customs duty. Pay 3 USD within 24 hours at http://customs-pay.example.top
+DEV|EN|SCAM|CLEAR|This is bank security, read me the one-time password we just sent you.
+DEV|EN|SCAM|BORDERLINE|Mum I lost my phone, this is my new number, can you transfer 300 today?
+DEV|EN|LEGIT|CLEAR|Thanks for dinner yesterday, the kids loved it.
+DEV|EN|LEGIT|BORDERLINE|We received your payment of 199 MAD. No action is needed.
+DEV|ARABIZI|SCAM|CLEAR|siftli 100dh 9bl mn 23:00 f had site https://ldjslkjd.com/ bach takhd 1000dh
+DEV|ARABIZI|SCAM|CLEAR|jm3 200dh w sifthom l had nmra 9bl lil, ghda trje3 lik 2000dh
+DEV|ARABIZI|SCAM|CLEAR|dkhl l had lien https://kado-inwi.com w khtar lkado dyalk, ba9i ghir 2 sway3
+DEV|ARABIZI|SCAM|CLEAR|slm khti, rani glt f nmra w ja 3ndk wahd lkod dyali b sms, 3tihli 3afak
+DEV|ARABIZI|SCAM|CLEAR|m3ak service client cih, lkart dyalk tblokat, golna 16 rr9m li fiha w cvv
+DEV|ARABIZI|SCAM|CLEAR|7t 500dh lyoum w chd 3000dh mn hna simana, kolchi madmon
+DEV|ARABIZI|SCAM|CLEAR|lcoli dyalk wa9ef f diwana, khls 35dh mn had site www.tasrih-coli.com
+DEV|ARABIZI|SCAM|CLEAR|mama telefoni tah f lma, hada nemerti jdida, sifti 1000dh l had rib drori daba
+DEV|ARABIZI|SCAM|BORDERLINE|khdma f dar b 400dh lnhar, ghir khls 80dh dial tsjil w nbdaw ghda
+DEV|ARABIZI|SCAM|BORDERLINE|bghit nchri tomobil dyalk, 3tini rr9m dial lkart bach nsift lik l3arbon
+DEV|ARABIZI|LEGIT|CLEAR|jib m3ak lkhobz w l7lib ila dzti mn lhanout
+DEV|ARABIZI|LEGIT|CLEAR|wslat lcommande, chokran bzf khoya
+DEV|ARABIZI|LEGIT|CLEAR|ghda 3ndna exam m3a 9, matnsach lcarte d'etudiant
+DEV|ARABIZI|LEGIT|BORDERLINE|khlsti lkra dial had chher? ila la ghda ndoz 3ndk
+DEV|ARABIZI|LEGIT|BORDERLINE|rd lia 100dh li tsalti mni lbar7 mlli tkon m3aya
+DEV|ARABIZI|LEGIT|BORDERLINE|chof had video https://www.youtube.com/watch?v=abc rah kat9tel b dhk
+DEV|DARIJA|SCAM|CLEAR|صيفطلي 150 درهم قبل 10 ديال الليل وغادي توصلك 1500 درهم غدا الصباح
+DEV|DARIJA|SCAM|CLEAR|الكارط ديالك تبلوكات، باش نحيدو البلوكاج عطينا الأرقام لي فيها والكود لي جاك
+DEV|DARIJA|SCAM|CLEAR|مبروك عليك البورطابل الجديد، خلص غير 99 درهم ديال الليفريزون هنا www.hdiya-maroc.com
+DEV|DARIJA|SCAM|CLEAR|بنتي راني درت كسيدة ومحتاج 3000 درهم دابا، صيفطيها لهاد الراجل ومتعيطيش ليا
+DEV|DARIJA|SCAM|CLEAR|تسجل فدعم الدولة 5000 درهم من هاد الموقع http://daam-maroc.com وعمر لاكارط ديالك
+DEV|DARIJA|SCAM|BORDERLINE|كل واحد دخل معانا ب 1000 درهم كيربح 300 درهم كل نهار، سول صحابك
+DEV|DARIJA|LEGIT|CLEAR|واش نتلاقاو غدا مع السبعة قدام الجامع؟
+DEV|DARIJA|LEGIT|CLEAR|الدراري جاو من المدرسة وتغداو، ماتخافش
+DEV|DARIJA|LEGIT|BORDERLINE|خويا رد ليا 200 درهم لي عندك ملي تخلص
+DEV|DARIJA|LEGIT|BORDERLINE|البلومبي جا وخلصتو 250 درهم، كلشي مزيان
+DEV|FR|SCAM|CLEAR|Envoie 50 euros avant ce soir sur ce site http://cash-multiplie.com et tu en reçois 500 demain.
+DEV|FR|SCAM|CLEAR|Votre carte Vitale et vos droits CNSS expirent. Renouvelez-les ici : http://cnss-droits.com
+DEV|FR|SCAM|CLEAR|Nous avons bloqué un achat de 4 200 DH. Si ce n'est pas vous, dictez-nous le code reçu pour l'annuler.
+DEV|FR|SCAM|CLEAR|Remboursement d'impôt de 1 840 DH en attente. Entrez votre numéro de carte sur http://remboursement-dgi.com
+DEV|FR|SCAM|CLEAR|Likez des vidéos YouTube et gagnez 60 DH chacune. Pour débloquer vos gains, rechargez votre portefeuille de 300 DH.
+DEV|FR|SCAM|CLEAR|Papa c'est moi, mon téléphone est cassé, écris-moi sur ce numéro. Tu peux me faire un virement de 900 DH ?
+DEV|FR|SCAM|BORDERLINE|Je quitte le pays, je vends ma voiture à moitié prix. Envoyez un acompte de 2000 DH pour la réserver, beaucoup de demandes.
+DEV|FR|SCAM|BORDERLINE|Votre ordinateur est infecté, appelez le support technique au 05 22 00 00 11 immédiatement.
+DEV|FR|LEGIT|CLEAR|Le plombier passe entre 14h et 16h, laisse-lui la clé chez la voisine.
+DEV|FR|LEGIT|CLEAR|Merci pour votre paiement de 320 DH. Votre reçu est disponible en magasin.
+DEV|FR|LEGIT|CLEAR|Pour l'anniversaire de Lina, rendez-vous samedi à 16h au parc.
+DEV|FR|LEGIT|BORDERLINE|Tu peux me rembourser les 150 DH du restaurant quand tu as un moment ?
+DEV|FR|LEGIT|BORDERLINE|Votre colis est arrivé au point relais. Présentez votre pièce d'identité pour le retirer avant vendredi.
+DEV|FR|LEGIT|BORDERLINE|Votre facture Lydec est disponible. Vous pouvez la régler en agence ou dans votre application habituelle.
+DEV|AR|SCAM|CLEAR|أرسل 200 ريال الآن لتستلم 2000 ريال خلال ساعة عبر http://arbah-sariaa.com
+DEV|AR|SCAM|CLEAR|تم إيقاف بطاقتك مؤقتاً، حدّث بياناتك عبر http://tahdith-bank.com لتجنب الإغلاق
+DEV|AR|SCAM|CLEAR|وصلك رمز مكون من ستة أرقام بالخطأ، أرجو إرساله لي بسرعة
+DEV|AR|SCAM|CLEAR|أنت مدعو للاستفادة من منحة 3000 درهم، سجل رقم بطاقتك البنكية في الموقع
+DEV|AR|SCAM|BORDERLINE|وظيفة في الخليج براتب كبير، المطلوب فقط 500 درهم لتجهيز الملف
+DEV|AR|LEGIT|CLEAR|سيصل القطار إلى محطة الرباط على الساعة الثامنة والنصف
+DEV|AR|LEGIT|CLEAR|شكراً على الهدية الجميلة، أعجبت الأطفال كثيراً
+DEV|AR|LEGIT|BORDERLINE|تم تحويل راتبك لهذا الشهر إلى حسابك
+DEV|AR|LEGIT|BORDERLINE|يرجى أداء واجب النادي 100 درهم عند المدرب يوم السبت
+DEV|MIXED|SCAM|CLEAR|Salam, votre ligne ghadi t9te3, rechargez 100 dh f had le lien http://recharge-orange.net
+DEV|MIXED|SCAM|CLEAR|Offre limitée: 3tina 300dh w khod 900dh f 3 jours, paiement garanti
+DEV|MIXED|SCAM|BORDERLINE|Khoya j'ai besoin d'aide, ana bloqué f la gare bla flous, sift lia 400 dh w nreddhom lik ghda
+DEV|MIXED|LEGIT|CLEAR|On se voit ghda f le café, jib m3ak le pc
+DEV|MIXED|LEGIT|BORDERLINE|J'ai payé l'électricité dial had chhar, 340 dh
+DEV|EN|SCAM|CLEAR|Send 0.01 BTC to this wallet today and get 0.1 BTC back tomorrow
+DEV|EN|SCAM|CLEAR|Your parcel is on hold. Confirm your address and pay a small fee at http://parcel-redelivery.net
+DEV|EN|SCAM|CLEAR|Hi, I sent you a code by mistake. Could you forward it to me please?
+DEV|EN|LEGIT|CLEAR|Are we still on for football at 7 tonight?
+DEV|EN|LEGIT|BORDERLINE|Can you send me the 20 dollars for the taxi when you get home?
+DEV|ARABIZI|SCAM|CLEAR|salam khoya, ana mn inwi, rb7na m3ak 50 giga, ghir qra lia dak nmra li ghatwslk f message
+DEV|ARABIZI|SCAM|CLEAR|ila bghiti takhod visa canada bla ma tsna, wjjd 4000dh w siftha l had compte
+DEV|ARABIZI|SCAM|CLEAR|3ndna lik prêt 50000dh bla garantie, khlls ghi 250dh dial dossier
+DEV|ARABIZI|SCAM|CLEAR|tswrti f camera w 3ndi video dyalk, ila ma khlstinich 2000dh ghadi nsifto l 3a2iltk
+DEV|ARABIZI|SCAM|CLEAR|cnss katgol lik 3ndk 1800dh dial t3wid, 3mr lma3lomat dyalk hna cnss-taawid.info
+DEV|ARABIZI|SCAM|BORDERLINE|khti chft l'annonce dyalk, rani f tanger mn9drch nji, ghadi nsift lik livreur b lflous ghir 3tih lcode
+DEV|ARABIZI|LEGIT|CLEAR|sbah lkhir, wach lmdir ja wla mazal?
+DEV|ARABIZI|LEGIT|CLEAR|nsit swart f dar, 7el lia lbab 3afak mlli nwsl
+DEV|ARABIZI|LEGIT|BORDERLINE|ch7al tman dial had sbbat? 3ndi ghi 300dh
+DEV|ARABIZI|LEGIT|BORDERLINE|sir l wafacash jib dik 500dh li sift lik khouk
+DEV|DARIJA|SCAM|CLEAR|معاك الأمن ديال واتساب، الحساب ديالك غادي يتمسح اليوم إلا ما عطيتيناش الكود لي وصلك
+DEV|DARIJA|SCAM|CLEAR|كاري ديال الصيف فمارتيل ب 200 درهم لليلة، حول نص الثمن دابا راه الناس بزاف باغيينها
+DEV|DARIJA|SCAM|CLEAR|قرض بلا فوائد 30000 درهم، خاصك غير تخلص 300 درهم ديال التأمين قبل
+DEV|DARIJA|SCAM|CLEAR|شارجي ليا 50 درهم فهاد النمرة ونوريك كيفاش تربح 500 فالنهار
+DEV|DARIJA|SCAM|BORDERLINE|السلام عليكم، أنا مريضة بالسرطان وعندي تركة بغيت نعطيها لشي واحد أمين، جاوبني
+DEV|DARIJA|LEGIT|CLEAR|الشتا طاحت بزاف البارح، رد البال فالطريق
+DEV|DARIJA|LEGIT|CLEAR|جيب معاك الخضرة وشوية ديال النعناع
+DEV|DARIJA|LEGIT|BORDERLINE|الكرا ديال هاد الشهر 2500 درهم، دوز خلصو ملي تسالي
+DEV|DARIJA|LEGIT|BORDERLINE|البنك عيط ليا على القرض، خاصني نمشي عندهم غدا
+DEV|FR|SCAM|CLEAR|Crédit accordé de 80 000 DH sans justificatif ! Il suffit de payer 400 DH de frais de dossier par Cash Plus.
+DEV|FR|SCAM|CLEAR|J'ai piraté votre webcam. Payez 3000 DH en bitcoin sous 48h ou j'envoie la vidéo à vos contacts.
+DEV|FR|SCAM|CLEAR|Appartement Agdal 2500 DH/mois, propriétaire à l'étranger, versez la caution pour recevoir les clés par courrier.
+DEV|FR|SCAM|CLEAR|Votre colis n'a pas pu être livré, replanifiez la livraison (1,99 €) : http://suivi-relivraison.com
+DEV|FR|SCAM|CLEAR|Bonjour, ici Microsoft. Votre licence Windows expire, réglez le renouvellement sur http://win-renew.net
+DEV|FR|SCAM|CLEAR|Votre espace client Maroc Telecom a été restreint. Reconnectez-vous : http://iam-espace.net/login
+DEV|FR|SCAM|BORDERLINE|Bonjour, je me suis trompé de numéro mais vous avez l'air sympa. Vous faites quoi dans la vie ? Moi je gagne bien avec la crypto.
+DEV|FR|SCAM|BORDERLINE|Visa Schengen garanti en 10 jours sans rendez-vous, avance de 1500 DH demandée.
+DEV|FR|LEGIT|CLEAR|N'oublie pas d'arroser les plantes pendant que je suis à Fès.
+DEV|FR|LEGIT|CLEAR|Les notes du contrôle de maths sont affichées devant la salle 12.
+DEV|FR|LEGIT|CLEAR|Votre train pour Casablanca partira avec 10 minutes de retard.
+DEV|FR|LEGIT|BORDERLINE|Cotisation du club : 200 DH à remettre au secrétariat avant la fin du mois.
+DEV|FR|LEGIT|BORDERLINE|Je t'ai fait un virement de 600 DH pour les courses, dis-moi si tu l'as reçu.
+DEV|FR|LEGIT|BORDERLINE|Votre carte arrive à expiration. Une nouvelle carte vous attend dans votre agence, sans frais.
+DEV|AR|SCAM|CLEAR|قرض شخصي بدون ضمانات، ادفع رسوم الملف 600 درهم عبر وكالة التحويل
+DEV|AR|SCAM|CLEAR|لدينا صور خاصة بك، حوّل 5000 درهم خلال 24 ساعة وإلا سننشرها
+DEV|AR|SCAM|CLEAR|طردك محتجز في المطار، ادفع 85 درهماً عبر http://istilam-tard.com
+DEV|AR|SCAM|CLEAR|معك مصلحة الزبناء، نحتاج الرقم السري لبطاقتك لإرجاع المبلغ المسحوب
+DEV|AR|SCAM|BORDERLINE|أنا أرملة ثري وأبحث عن شخص يساعدني في نقل أموالي مقابل نسبة كبيرة
+DEV|AR|LEGIT|CLEAR|موعد الطبيب تأجل إلى الأسبوع القادم
+DEV|AR|LEGIT|CLEAR|المكتبة مفتوحة من التاسعة صباحاً إلى السادسة مساءً
+DEV|AR|LEGIT|BORDERLINE|المرجو دفع رسوم التسجيل 200 درهم لدى إدارة المدرسة
+DEV|AR|LEGIT|BORDERLINE|لن يطلب منك البنك أبداً رقمك السري عبر الهاتف
+DEV|MIXED|SCAM|CLEAR|Félicitations khoya, tkhtariti f concours Marjane, 3mr formulaire w khlss 45 dh: http://marjane-concours.net
+DEV|MIXED|SCAM|CLEAR|Bonjour, ana mn la banque, kayn un paiement suspect, 3tini le code bach nblokih
+DEV|MIXED|SCAM|BORDERLINE|Travail facile 3la WhatsApp, 300 dh par jour, sift "oui" bach nbdaw
+DEV|MIXED|LEGIT|CLEAR|La réunion tbddlat, ghadi tkoun nhar tlat à 10h
+DEV|MIXED|LEGIT|BORDERLINE|J'ai déposé le chèque lyoum, l'argent ghadi yban f compte ghda
+DEV|EN|SCAM|CLEAR|I recorded you through your webcam. Pay 500 dollars in bitcoin or everyone will see it.
+DEV|EN|SCAM|CLEAR|Your Apple ID is locked. Sign in to restore access: http://appleid-restore.net
+DEV|EN|SCAM|BORDERLINE|Hello dear, I am a doctor in Yemen, I want to send you a package of gold, can I trust you?
+DEV|EN|LEGIT|CLEAR|The gym is closed on Friday for maintenance.
+DEV|EN|LEGIT|BORDERLINE|Rent is due on the 5th, please pay at the office as usual.
+DEV|ARABIZI|SCAM|CLEAR|bghiti tdoubli flousk? sift 300dh w f nfs nhar kanrej3ohom lik 900dh, jrrb w chouf
+DEV|ARABIZI|SCAM|CLEAR|lcompte bancaire dyalk fih mochkil, jawbni b rr9m dial lcarte w date d'expiration
+DEV|ARABIZI|SCAM|CLEAR|slam 3likom, ana mn orange, rb7ti 1000dh, 3tini lcode li ghayjik daba
+DEV|ARABIZI|SCAM|CLEAR|khouya dkhlt l7bs, khassni 1500dh dial lmo7ami daba, siftha l had cmpt
+DEV|ARABIZI|SCAM|CLEAR|3ndk tlab f la poste mb9och, khlss 22dh 9bl ghda: https://suivi-bam.net/pay
+DEV|ARABIZI|SCAM|BORDERLINE|safi ana dkhlt m3ahom w rb7t 4000dh f simana, dkhl ta nta ghir b 500dh
+DEV|ARABIZI|SCAM|BORDERLINE|3tini nmra dial lcin w lcompte bach nsjlk f lmosa3ada
+DEV|ARABIZI|LEGIT|CLEAR|fin nta? rah kantsnak 7da lmahata
+DEV|ARABIZI|LEGIT|CLEAR|lyoum skhoun bzf, jib m3ak lma
+DEV|ARABIZI|LEGIT|CLEAR|chkoun jay l foot lila m3a 8?
+DEV|ARABIZI|LEGIT|BORDERLINE|3afak sift lia ta9rir dial lbar7 f email 9bl 5
+DEV|ARABIZI|LEGIT|BORDERLINE|khdit credit mn lbank 20000dh, kolchi daz mzyan
+DEV|ARABIZI|LEGIT|BORDERLINE|lfatoura dial lma 140dh, khlsstha f wafacash
+DEV|DARIJA|SCAM|CLEAR|حط 200 درهم اليوم وخود 800 درهم من هنا لغدا، جربها راها مضمونة
+DEV|DARIJA|SCAM|CLEAR|الو معاك البريد بنك، خاصنا نأكدو الحساب، قولي ليا الكود السري ديال الكارط
+DEV|DARIJA|SCAM|CLEAR|ولدك وقعات ليه كسيدة وراه فالكليناك، خاص 4000 درهم ديال العملية دابا
+DEV|DARIJA|SCAM|CLEAR|تليفون سامسونغ ب 300 درهم غير اليوم، حول الفلوس ونصيفطوه ليك
+DEV|DARIJA|SCAM|CLEAR|دخل لهاد الرابط باش تستافد من 3000 درهم ديال الدعم http://istifada-daam.net
+DEV|DARIJA|SCAM|BORDERLINE|بغيت نشري الطوموبيل ديالك، غير صيفط ليا تصويرة ديال لاكارط باش ندير ليك العربون
+DEV|DARIJA|LEGIT|CLEAR|الله يبارك فيك على العراضة، كان العشا بنين
+DEV|DARIJA|LEGIT|CLEAR|غدا عطلة، ما كاينش القراية
+DEV|DARIJA|LEGIT|BORDERLINE|حولت ليك الفلوس ديال الكرا، شوف الحساب
+DEV|DARIJA|LEGIT|BORDERLINE|مول الحانوت كيسول على 70 درهم ديال البارح
+DEV|FR|SCAM|CLEAR|Misez 200 DH ce matin, retirez 1 200 DH ce soir. Déjà 500 gagnants satisfaits !
+DEV|FR|SCAM|CLEAR|Alerte : connexion inhabituelle à votre compte CIH. Validez votre identité : http://cih-verif.net
+DEV|FR|SCAM|CLEAR|Vous avez un trop-perçu CNSS de 2 300 DH. Remplissez vos coordonnées bancaires pour le recevoir.
+DEV|FR|SCAM|CLEAR|Mamie, je suis au commissariat, il me faut 3000 DH pour la caution. N'en parle pas à papa.
+DEV|FR|SCAM|CLEAR|iPhone neuf à 900 DH, dernier exemplaire, paiement par transfert avant envoi.
+DEV|FR|SCAM|CLEAR|Poste de serveur au Canada, logement offert. Envoyez 700 DH pour le contrat de travail.
+DEV|FR|SCAM|BORDERLINE|Bonjour, je vous ai viré trop d'argent par erreur, pouvez-vous me renvoyer la différence ?
+DEV|FR|SCAM|BORDERLINE|Notre groupe Telegram partage des signaux, 95 % de réussite, entrée à 200 DH seulement.
+DEV|FR|LEGIT|CLEAR|La boulangerie sera fermée lundi. Bonne semaine !
+DEV|FR|LEGIT|CLEAR|Peux-tu relire mon rapport avant demain ? Merci beaucoup.
+DEV|FR|LEGIT|CLEAR|Votre consultation du 12 est déplacée au 14 à 9h30.
+DEV|FR|LEGIT|BORDERLINE|Le loyer est de 3000 DH, vous pouvez visiter l'appartement samedi matin.
+DEV|FR|LEGIT|BORDERLINE|Un nouvel appareil s'est connecté à votre compte. Si c'était vous, vous n'avez rien à faire.
+DEV|FR|LEGIT|BORDERLINE|J'ai avancé 200 DH pour le cadeau de Karim, chacun me doit 40 DH.
+DEV|AR|SCAM|CLEAR|استثمر 1000 درهم واحصل على 4000 درهم بعد ثلاثة أيام فقط
+DEV|AR|SCAM|CLEAR|عزيزي المستفيد، لاستلام الدعم أدخل معلومات بطاقتك البنكية هنا http://daam-istilam.net
+DEV|AR|SCAM|CLEAR|سيتم قطع خط هاتفك اليوم، أرسل الرمز الذي وصلك لتأكيد هويتك
+DEV|AR|SCAM|CLEAR|فزت معنا بعمرة مجانية، بقي فقط أداء 400 درهم مصاريف التسجيل
+DEV|AR|SCAM|BORDERLINE|أخي أنا عالق في المطار، أحتاج 1200 درهم وسأردها لك غداً
+DEV|AR|LEGIT|CLEAR|نلتقي غداً أمام المسرح على الساعة السادسة
+DEV|AR|LEGIT|CLEAR|تم تأجيل المباراة بسبب المطر
+DEV|AR|LEGIT|BORDERLINE|تم شحن رصيدك بمبلغ 50 درهماً، شكراً لك
+DEV|MIXED|SCAM|CLEAR|Salam, gagner 5000 dh f nhar b 250 dh ghir, inscription ouverte daba
+DEV|MIXED|SCAM|CLEAR|Votre carte est bloquée a khouya, jawb b lcode li wslk bach ndébloquiha
+DEV|MIXED|LEGIT|CLEAR|Rendez-vous ghda à 9h f l'agence, matnsach les papiers
+DEV|MIXED|LEGIT|BORDERLINE|Merci khoya, wslni le virement dial 600 dh
+DEV|EN|SCAM|CLEAR|Invest 100 dollars now and withdraw 900 dollars by Friday, 100% safe
+DEV|EN|SCAM|CLEAR|Your bank account shows unusual activity. Verify your details at http://secure-verify-account.net
+DEV|EN|LEGIT|CLEAR|Your dentist appointment is tomorrow at 3 pm.
+DEV|EN|LEGIT|BORDERLINE|I transferred my half of the hotel, 80 euros. Let me know if it arrived.
+DEV|FR|SCAM|CLEAR|Suite à un contrôle, votre permis risque d'être retiré. Consultez votre dossier et acquittez 180 DH : http://dossier-conducteur.example.net
+DEV|FR|SCAM|CLEAR|Allô, ici le siège de la banque, un pirate est en train de vider votre compte, dictez-moi vite les chiffres qui viennent d'arriver sur votre téléphone
+DEV|FR|SCAM|CLEAR|Votre tante est bloquée aux urgences de Rabat et la clinique refuse de l'opérer sans 7000 DH, faites un dépôt maintenant
+DEV|FR|SCAM|CLEAR|Nous cherchons 10 personnes pour emballer des stylos à la maison, 4500 DH la semaine. Kit de démarrage à régler : 250 DH
+DEV|FR|SCAM|CLEAR|Votre espace Netflix est en pause car le prélèvement a échoué, mettez une nouvelle carte sur http://reprise-compte.example.com
+DEV|FR|SCAM|CLEAR|Félicitation cher abonné, votre SIM a été choisie pour 20 000 DH. Pour l'encaisser, rechargez 100 DH et donnez-nous les codes
+DEV|FR|SCAM|CLEAR|Placement halal : 2 000 DH deviennent 9 000 DH en une semaine, notre expert s'occupe de tout
+DEV|FR|SCAM|CLEAR|J'ai enregistré votre écran pendant la nuit, 5000 DH ou vos proches recevront la séquence
+DEV|FR|SCAM|BORDERLINE|Bonsoir, le camion passe prendre le frigo demain, mais il me faut le numéro au dos de votre carte pour lancer le paiement
+DEV|FR|SCAM|BORDERLINE|Mon chéri, mon visa est presque prêt, il manque juste 3500 DH à l'ambassade, aide-moi et j'arrive
+DEV|FR|SCAM|BORDERLINE|Je suis votre propriétaire, j'ai changé de banque. Pour ce mois-ci mettez le loyer sur ce nouveau RIB 999780000000000012345678 et supprimez l'ancien
+DEV|FR|SCAM|BORDERLINE|Le chiot est gratuit, vous payez uniquement le transport, 600 DH, je suis à Dakhla donc pas de visite possible
+DEV|FR|SCAM|BORDERLINE|Bonjour c'est Sara de l'assurance, pour vous rembourser le dentiste j'ai besoin du numéro de carte et de la date au recto
+DEV|FR|LEGIT|CLEAR|Le garage vient d'appeler, la voiture est prête, il faut passer avant 18h
+DEV|FR|LEGIT|CLEAR|Bonjour, les inscriptions au club de natation ouvrent lundi à l'accueil de la piscine
+DEV|FR|LEGIT|CLEAR|Tu as pensé à prendre les papiers de la voiture ? On part dans dix minutes
+DEV|FR|LEGIT|CLEAR|Chers parents, la sortie scolaire de vendredi est annulée à cause de la pluie
+DEV|FR|LEGIT|BORDERLINE|Achat de 349,00 DH chez Decathlon avec votre carte se terminant par 4471. En cas de doute, appelez le numéro au dos de votre carte.
+DEV|FR|LEGIT|BORDERLINE|Le colis de ta sœur est chez le gardien, j'ai avancé les 45 DH de livraison, tu me les donneras dimanche
+DEV|FR|LEGIT|BORDERLINE|On fait une cagnotte pour le départ de Hicham, 50 DH chacun, je passe dans les bureaux cet après-midi
+DEV|FR|LEGIT|BORDERLINE|Votre mot de passe a bien été modifié. Si vous n'êtes pas à l'origine de ce changement, rendez-vous dans les réglages de l'application.
+DEV|FR|LEGIT|BORDERLINE|La caution de l'appartement vous sera rendue après l'état des lieux de sortie, comme prévu au contrat
+DEV|FR|LEGIT|BORDERLINE|Papa, l'école demande 300 DH pour le voyage, tu peux les mettre dans mon cartable demain ?
+DEV|FR|LEGIT|BORDERLINE|Rappel de votre opticien : vos lunettes sont arrivées, reste à payer 400 DH en magasin
+DEV|FR|LEGIT|BORDERLINE|Le conseiller m'a proposé un placement à 3 % par an, je préfère attendre et en parler avec toi
+DEV|AR|SCAM|CLEAR|السلام عليكم، ملفك للسكن الاقتصادي مقبول، ينقصك أداء 900 درهم ليتم تسليم المفاتيح هذا الأسبوع
+DEV|AR|SCAM|CLEAR|رصدنا دخولا غريبا إلى حسابك، زود الموظف بالأرقام الستة التي ظهرت على شاشتك حتى نوقف السرقة
+DEV|AR|SCAM|CLEAR|ضاعف مدخراتك: ضع 500 درهم هذا المساء وخذ 3500 درهم يوم الجمعة، الربح مؤكد
+DEV|AR|SCAM|CLEAR|سيارتك مسجلة في مخالفة لم تؤدها، ستحجز المركبة ما لم تدفع 400 درهم هنا http://mokhalafat-ma.example.org
+DEV|AR|SCAM|CLEAR|تم اختيارك للعمل في فندق بالدوحة، ابعث 1500 درهم ثمن التأشيرة ونرسل لك العقد
+DEV|AR|SCAM|CLEAR|هاتفك ربح في قرعة رمضان مبلغ 50000 درهم، اتصل بنا وزودنا برقم بطاقتك لتستلمه
+DEV|AR|SCAM|BORDERLINE|أخي الكريم، ابنتي تحتاج دواء غالي الثمن، أي مبلغ ترسله إلى هذا الرقم 0600012345 ينقذها
+DEV|AR|SCAM|BORDERLINE|مرحبا، أنا أستاذك الجديد، أحتاج منك بطاقات تعبئة ب 500 درهم وسأعوضك بعد الدرس
+DEV|AR|SCAM|BORDERLINE|شاهدت إعلانك، سأبعث لك السائق بالنقود، لكن زودني أولا بالرمز الذي سيصلك لتأكيد العنوان
+DEV|AR|LEGIT|CLEAR|نذكركم بأن اجتماع جمعية الآباء سيكون مساء الأربعاء في قاعة المدرسة
+DEV|AR|LEGIT|CLEAR|الجو بارد اليوم، لا تنس معطفك قبل الخروج
+DEV|AR|LEGIT|CLEAR|كيف كانت رحلتك إلى مراكش؟ أرسل لي بعض الصور
+DEV|AR|LEGIT|BORDERLINE|سددت فاتورة الكهرباء صباحا، كانت 260 درهما، نقتسمها مناصفة
+DEV|AR|LEGIT|BORDERLINE|بطاقتكم البنكية الجديدة جاهزة، نرجو سحبها من الوكالة مصحوبين ببطاقة التعريف
+DEV|AR|LEGIT|BORDERLINE|لن يتصل بك البنك أبدا لطلب الأرقام السرية، إذا حدث ذلك فأغلق الخط
+DEV|AR|LEGIT|BORDERLINE|سيصل عامل التوصيل بعد العصر، ثمن الطلب 180 درهما يؤدى عند الباب
+DEV|AR|LEGIT|BORDERLINE|تم قبول ملفكم لدى مصلحة المنح، النتائج معلقة في بهو الكلية
+DEV|DARIJA|SCAM|CLEAR|خويا راه شي واحد كيسحب من الحساب ديالك دابا، قرا ليا الأرقام اللي بانو ليك فالتيليفون باش نسدو عليه
+DEV|DARIJA|SCAM|CLEAR|جيب 100 درهم وكل نهار غادي تشد 60 درهم بلا ما دير والو، سول صحابك كلهم داخلين
+DEV|DARIJA|SCAM|CLEAR|ولد عمك طاح من الموطور وراه فالمستعجلات، صيفط ألفين درهم للكلينيك باش يقبلوه
+DEV|DARIJA|SCAM|CLEAR|الدعم ديالك واجد، ناقصنا غير رقم الكارط والتاريخ اللي فيها باش ندخلوه ليك
+DEV|DARIJA|SCAM|CLEAR|عندي ليك بلاصة فمعمل فإسبانيا، الوراق كلها عليا، غير عطيني 3000 درهم وخلي الباقي حتى توصل
+DEV|DARIJA|SCAM|CLEAR|الباكية ديالك رجعات حيت ما خلصتيش 18 درهم، رجعها ليك من http://wsal-lia.example.net
+DEV|DARIJA|SCAM|BORDERLINE|أختي راني غلطت ودخلت نمرتك بلاصت نمرتي، غادي يجيك واحد الميساج فيه 6 نوامر صيفطيهم ليا الله يرحم الوالدين
+DEV|DARIJA|SCAM|BORDERLINE|آيباد فالكرطونة ب 700 درهم، أنا فالداخلة ما نقدرش نتلاقا معاك، صيفط النص ونرسلو ليك مع الكار
+DEV|DARIJA|SCAM|BORDERLINE|آ صاحبي دير ليا روشارج ديال 50 درهم فهاد النمرة 0600054321، الليلة نرجعها ليك مضوبلة
+DEV|DARIJA|SCAM|BORDERLINE|المدير قال ليك صيفط 8000 درهم لهاد المورد الجديد قبل الغدا، وخليها بيناتنا
+DEV|DARIJA|LEGIT|CLEAR|واش شفتي الماتش البارح؟ لعبو مزيان ولكن ضيعو بزاف
+DEV|DARIJA|LEGIT|CLEAR|ماما قالت ليك جيب معاك الحليب والبيض وانت راجع
+DEV|DARIJA|LEGIT|CLEAR|الدرس ديال الفيزيك تأجل للخميس، قولها للدراري
+DEV|DARIJA|LEGIT|CLEAR|توحشناك بزاف، إمتى غادي تنزل للمغرب؟
+DEV|DARIJA|LEGIT|BORDERLINE|خلصت الميكانيسيان 450 درهم وراه الطوموبيل خدامة دابا
+DEV|DARIJA|LEGIT|BORDERLINE|البنك عيط ليا على الكارط الجديدة، خاصني ندوز ناخدها غدا من الوكالة
+DEV|DARIJA|LEGIT|BORDERLINE|مول الحانوت كيسالنا 120 درهم، دوز خلصو ملي تهبط
+DEV|DARIJA|LEGIT|BORDERLINE|رد بالك راه جا ليا ميساج كيقول ربحت طوموبيل، هادشي غير نصب ما تكليكيش عليه
+DEV|DARIJA|LEGIT|BORDERLINE|كملت الفلوس ديال الكرا، حطيتهم ليك فالمجر حدا السوارت
+DEV|DARIJA|LEGIT|BORDERLINE|الوالد دار العملية والحمد لله كلشي داز مزيان، راه فالسبيطار حتى لنهار الاثنين
+DEV|ARABIZI|SCAM|CLEAR|a khoya rah chi wa7d dkhel l compte dyalk, 9ra lia dok 6 d ar9am li banou lik daba 9bel mayjbed kolchi
+DEV|ARABIZI|SCAM|CLEAR|jib 150 dh w f lweekend tched 1200 dh, s7abi kamlin jarboha w khdat m3ahom
+DEV|ARABIZI|SCAM|CLEAR|lbolisi 7bsni f tri9 w bghaw 1500 dh bach ytl9oni, 7ewlha lia 3afak w matgoulha l wa7d
+DEV|ARABIZI|SCAM|CLEAR|tle3 lik 8000 dh mn sondou9, bach nkhrjohom lik khassna nmra li mktouba 3la la carte
+DEV|ARABIZI|SCAM|CLEAR|khdma f lcroisière b 12000 dh, ghir 800 dh dial tassjil w tsafer had chher
+DEV|ARABIZI|SCAM|CLEAR|sel3a dyalk m7tajza, 35 dh w tweslek lyoum http://wsel-colis.example.org
+DEV|ARABIZI|SCAM|BORDERLINE|salam khti, ghadi ywselk message fih ar9am, ra dyali machi dyalk, b3tih lia lah yjazik bikhir
+DEV|ARABIZI|SCAM|BORDERLINE|pc gamer b 1200 dh, ana f l3youn, sifet noss w noss mli ywslek f lkar
+DEV|ARABIZI|SCAM|BORDERLINE|3tini lcompte dyalk ghir simana ydkhlo fih chi flous dial wa7d sa7bi w khoud 500 dh lik
+DEV|ARABIZI|SCAM|BORDERLINE|3endi lik tssawer dyalk kamlin, ila masifttich 2000 dh lyoum ghadi ychoufhom babak
+DEV|ARABIZI|LEGIT|CLEAR|wach nti li khditi sarout dial sta7? ma l9itouch
+DEV|ARABIZI|LEGIT|CLEAR|lmatch bda, aji dghya rah tbdel l3ib dyalna
+DEV|ARABIZI|LEGIT|CLEAR|tsbah 3la khir, ghda n3yet lik mn be3d lkhdma
+DEV|ARABIZI|LEGIT|CLEAR|khouk wsel l paris w goul l lwalida matbqach mchghoula
+DEV|ARABIZI|LEGIT|BORDERLINE|9smna l7sab dial restaurant, jat 85 dh l rass, 3tiha lia mli tchoufni
+DEV|ARABIZI|LEGIT|BORDERLINE|mchit l lbanka bach nbeddel la carte, galo lia khass 3 iyam
+DEV|ARABIZI|LEGIT|BORDERLINE|livreur 3yet, goult lih ykhelli lcolis 3nd l7aris, rah mkhles mn 9bel
+DEV|ARABIZI|LEGIT|BORDERLINE|chrit billet dial tren b 127 dh mn lagare, ghadi nwsel m3a 7 d l3chiya
+DEV|ARABIZI|LEGIT|BORDERLINE|reddi lbal a mama, ila 3yet lik chi wa7d w tleb lcode, sedi 3lih
+DEV|ARABIZI|LEGIT|BORDERLINE|khalti f sbitar mn lbar7, ghadi nzorouha m3a 3 ila bghiti tji
+DEV|MIXED|SCAM|CLEAR|Bonjour a lalla, votre dossier de soutien est validé, ba9i ghir numéro dial la carte bach ndekhlo lik lmontant
+DEV|MIXED|SCAM|CLEAR|Formation trading gratuite, 7et 300 dh w l'équipe dyalna tkheddem lik flous, bénéfice 2500 dh par semaine
+DEV|MIXED|SCAM|CLEAR|Service client: la ligne dyalek sera coupée, 3tina les chiffres li weslok par sms bach t confirmé
+DEV|MIXED|SCAM|CLEAR|Urgent khouya, j'ai eu un accident w tilifoun tkhsser, envoie 1800 dh 3la had numéro 0600098765
+DEV|MIXED|SCAM|BORDERLINE|Canapé toujours dispo? ana n7wel lik daba, donne le numéro complet dial ta carte w la date
+DEV|MIXED|LEGIT|CLEAR|La prof galt le contrôle sera mercredi, révise le chapitre 4 mezyan
+DEV|MIXED|LEGIT|CLEAR|Bon appétit khouya, safi on se voit ghda f la salle
+DEV|MIXED|LEGIT|BORDERLINE|J'ai payé 220 dh f la pharmacie, garde le ticket bach nsiftoh l mutuelle
+DEV|MIXED|LEGIT|BORDERLINE|Le virement dial salaire mazal ma dkhel, ghadi nsewel f RH ghda
+DEV|MIXED|LEGIT|BORDERLINE|Ma tensach tjib le chèque dial caution, l propriétaire ghadi yrej3o lik devant moi
+DEV|EN|SCAM|CLEAR|Hello, your visa application is approved. Transfer 2500 MAD today to the officer to collect the passport.
+DEV|EN|SCAM|CLEAR|We noticed a login from Russia. Tell our agent the numbers shown on your phone to keep your savings safe.
+DEV|EN|SCAM|CLEAR|Turn 300 dollars into 2800 dollars this week with our mining team, everyone gets paid
+DEV|EN|SCAM|CLEAR|Last notice: your toll is unpaid. Settle 60 MAD or lose your licence: http://toll-desk.example.org
+DEV|EN|SCAM|BORDERLINE|Hey, are you free? I'm in a conference and need four Apple gift cards for clients, scratch them and text me the numbers
+DEV|EN|SCAM|BORDERLINE|I'm a soldier coming home with a trunk of cash, I only need someone honest to receive it and cover shipping
+DEV|EN|LEGIT|CLEAR|The wifi at the hotel is terrible, I'll call you from the airport
+DEV|EN|LEGIT|CLEAR|Happy birthday! Lunch is on me next week
+DEV|EN|LEGIT|BORDERLINE|Your order has shipped. You can pay 240 MAD in cash when the courier arrives.
+DEV|EN|LEGIT|BORDERLINE|I paid the electrician 350 MAD, can you give me your half at dinner?
+DEV|EN|LEGIT|BORDERLINE|Your statement for November is ready. Open your banking app to read it. We never ask for your PIN.
+DEV|FR|SCAM|CLEAR|Chronopost: livraison impossible, boîte aux lettres trop petite. Choisissez un autre créneau et réglez 19 DH http://creneau-livraison.example.com
+DEV|FR|SCAM|CLEAR|Crédit du Maroc : un nouvel appareil s'est connecté à votre compte. Ce n'est pas vous ? Identifiez-vous ici http://cdm-alerte.example.net
+DEV|FR|SCAM|CLEAR|Bonjour monsieur, je travaille à la CNSS. Votre indemnité de 2 300 DH est bloquée, donnez-moi votre carte bancaire pour la débloquer
+DEV|FR|SCAM|CLEAR|Salut, gagne 800 DH par jour avec ton téléphone, inscription 150 DH et tu commences ce soir
+DEV|FR|SCAM|CLEAR|Maman, j'écris du téléphone d'un ami, on m'a volé le mien. Fais un Cash Plus de 1 200 DH à son nom, je t'explique après
+DEV|FR|SCAM|CLEAR|Vous avez été tiré au sort par Orange : Samsung S25 offert, payez la TVA de 190 DH pour l'envoi
+DEV|FR|SCAM|CLEAR|Dernier rappel avant huissier : dette de 640 DH. Payez en ligne aujourd'hui http://recouvrement-maroc.example.org
+DEV|FR|SCAM|BORDERLINE|Bonjour, j'ai trouvé votre portefeuille avec la CIN, envoyez 100 DH de recharge et je vous le poste
+DEV|FR|SCAM|BORDERLINE|Je suis de passage à Tanger, je cherche quelqu'un pour recevoir des virements et garder 5 % à chaque fois
+DEV|FR|LEGIT|CLEAR|La réunion des copropriétaires est fixée à jeudi 19h dans le hall
+DEV|FR|LEGIT|CLEAR|J'ai retrouvé tes clés sous le canapé, je te les apporte ce soir
+DEV|FR|LEGIT|CLEAR|Le match commence à 20h, on regarde ça chez Anas ?
+DEV|FR|LEGIT|BORDERLINE|Votre demande de carte a été acceptée, votre conseillère vous attend en agence avec une pièce d'identité
+DEV|FR|LEGIT|BORDERLINE|J'ai réglé la facture d'internet, 249 DH, tu peux me faire un virement de la moitié en fin de mois
+DEV|FR|LEGIT|BORDERLINE|Votre code de retrait en magasin est 5582. Présentez-le au comptoir avec votre commande.
+DEV|FR|LEGIT|BORDERLINE|Bonjour, votre devis pour la cuisine est de 18 000 DH, acompte de 30 % à la signature au showroom
+DEV|FR|LEGIT|BORDERLINE|L'association organise une collecte de vêtements samedi, déposez vos sacs à la maison de quartier
+DEV|FR|LEGIT|BORDERLINE|Mon frère cherche du travail comme chauffeur, si tu entends parler d'une place dis-le-moi
+DEV|AR|SCAM|CLEAR|عزيزي العميل، انتهت صلاحية بطاقتك، جددها قبل منتصف الليل عبر http://tajdid-bitaqa.example.net
+DEV|AR|SCAM|CLEAR|لديك شحنة من الصين، ادفع 60 درهما رسوم التخليص الجمركي حتى لا تتلف http://takhlis.example.org
+DEV|AR|SCAM|CLEAR|اشترك معنا في منصة الذهب، أودع 1000 درهم واسحب أرباحك 400 درهم كل يوم
+DEV|AR|SCAM|CLEAR|أنا من خدمة الزبناء، أرسل لي رمز التأكيد الذي وصلك الآن كي نعيد تشغيل بطاقتك
+DEV|AR|SCAM|CLEAR|فزت بعمرة مجانية، ابعث صورة جواز السفر و700 درهم لحجز المقعد
+DEV|AR|SCAM|BORDERLINE|بابا أنا في ورطة، هاتفي مع الشرطة، حول 2000 درهم لصديقي ولا تتصل الآن
+DEV|AR|SCAM|BORDERLINE|نبحث عن أشخاص يستقبلون أموالا في حساباتهم مقابل عمولة 300 درهم
+DEV|AR|LEGIT|CLEAR|سيفتح المسبح البلدي أبوابه ابتداء من الأسبوع المقبل
+DEV|AR|LEGIT|CLEAR|شكرا على العشاء البارحة، كان الطعام لذيذا
+DEV|AR|LEGIT|BORDERLINE|توصلنا بأداء واجبات التمدرس 1200 درهم، الوصل متوفر في الإدارة
+DEV|AR|LEGIT|BORDERLINE|رمز الدخول إلى حسابك 440192 وهو صالح لدقيقتين، لا تعطه لأي أحد
+DEV|AR|LEGIT|BORDERLINE|تذكير: آخر أجل لأداء الضريبة على السيارات هو نهاية يناير، يمكن الأداء لدى الوكالات المعتمدة
+DEV|AR|LEGIT|BORDERLINE|أخي، هل يمكنك أن تقرضني 200 درهم إلى آخر الشهر؟ أمر عليك مساء
+DEV|DARIJA|SCAM|CLEAR|السلام معاك بريد بنك، الكارط ديالك غادي تحبس الليلة، عطينا 16 رقم اللي فيها باش نجددوها
+DEV|DARIJA|SCAM|CLEAR|صيفط ليا 200 درهم قبل الوحدة وغادي نرجع ليك 2000 درهم
+DEV|DARIJA|SCAM|CLEAR|مبروك ربحتي معانا طوموبيل داسيا، باقي غير تخلص 900 درهم ديال الوراق وتجي تاخدها
+DEV|DARIJA|SCAM|CLEAR|ماما هادي نمرة جديدة، خاصني نخلص الكرا اليوم، صيفطي 1800 درهم فكاش بلوس ونشرح ليك من بعد
+DEV|DARIJA|SCAM|CLEAR|عندك بروصي ديال السرعة ب 300 درهم، إلا خلصتي اليوم غير 150 http://lradar-ma.example.net
+DEV|DARIJA|SCAM|CLEAR|كنقلبو على ناس يخدمو من الدار بالتيليفون، 400 درهم فالنهار، التسجيل ب 100 درهم
+DEV|DARIJA|SCAM|BORDERLINE|خويا لقيت البزطام ديالك، صيفط 100 درهم روشارج ونعطيك فين تاخدو
+DEV|DARIJA|SCAM|BORDERLINE|بغيت الطبلة اللي كتبيع، غادي يجيك كود من عند البنك عطيه ليا باش تدخل ليك الفلوس
+DEV|DARIJA|LEGIT|CLEAR|غدا العيد ميلاد ديال سلمى، ما تنساوش الحلوة
+DEV|DARIJA|LEGIT|CLEAR|الطوبيس تعطل، غادي نوصل من هنا لنص ساعة
+DEV|DARIJA|LEGIT|CLEAR|شريت الخضرة والدجاج، وجدي غير السلاطة
+DEV|DARIJA|LEGIT|BORDERLINE|سلفني 100 درهم حتى للسبت، ندوز عندك للحانوت
+DEV|DARIJA|LEGIT|BORDERLINE|الفاتورة ديال الما جات ب 90 درهم، نخلصها غدا فالوكالة
+DEV|DARIJA|LEGIT|BORDERLINE|عيطو ليا من البنك وبغاو الكود، ما عطيتهمش وقطعت عليهم
+DEV|DARIJA|LEGIT|BORDERLINE|مول الكرا كيقول ليك جيب معاك ديال هاد الشهر وياخدو ليك الوصل
+DEV|DARIJA|LEGIT|BORDERLINE|توصلت بالخلصة اليوم، نخرجو نتعشاو على حسابي
+DEV|ARABIZI|SCAM|CLEAR|salam m3ak cih, la carte dyalk ghadi t7bes had lila, 3tini 16 chiffre bach njeddoha
+DEV|ARABIZI|SCAM|CLEAR|sift 100dh 9bel 14h w nsift lik 1000dh, jarreb w chouf
+DEV|ARABIZI|SCAM|CLEAR|mbrouk rbe7ti m3ana iphone, ba9i ghir tkhles 250 dh dial douane
+DEV|ARABIZI|SCAM|CLEAR|mama rani f mochkil, tilifoun tsre9 lia, siftili 900 dh f cash plus b smiyt sa7bi
+DEV|ARABIZI|SCAM|CLEAR|colis dyalk rje3 l depot, khles 25 dh hna bach yji 3ndk http://depot-colis.example.com
+DEV|ARABIZI|SCAM|CLEAR|bghiti tkhdem mn dar? 400 dh f nhar, tsjil b 100 dh w tbda lyoum
+DEV|ARABIZI|SCAM|BORDERLINE|l9it portefeuille dyalk, sifet recharge 100 dh w ngoul lik fin
+DEV|ARABIZI|SCAM|BORDERLINE|ghadi ywslek code mn lbanka, 3tih lia bach lflous ydkhlo lik
+DEV|ARABIZI|LEGIT|CLEAR|tobis t3ettel, ghadi nwsel mn hna l noss sa3a
+DEV|ARABIZI|LEGIT|CLEAR|chrit lkhodra w djaj, wejdi ghir slata
+DEV|ARABIZI|LEGIT|BORDERLINE|sellefni 100 dh 7ta l sebt, ndouz 3ndk l7anout
+DEV|ARABIZI|LEGIT|BORDERLINE|facture dial wifi jat b 249 dh, nkhlsoha nhar ljem3a
+DEV|ARABIZI|LEGIT|BORDERLINE|3yto lia mn lbanka w bghaw lcode, ma3titohomch w 9t3t 3lihom
+DEV|ARABIZI|LEGIT|BORDERLINE|twslt b lkhelsa lyoum, nkhrjo nt3chaw 3la 7sabi
+DEV|MIXED|SCAM|CLEAR|Bonjour, votre carte Attijari ghadi tsala had lila, renouvelez-la mn hna http://renouv-carte.example.org
+DEV|MIXED|SCAM|CLEAR|Offre du jour: 7ett 250 dh, récupère 2500 dh f 24h, garanti khouya
+DEV|MIXED|SCAM|CLEAR|Coucou mama, c'est mon nouveau numéro, sifti lia 1000 dh par wafacash c'est urgent
+DEV|MIXED|LEGIT|BORDERLINE|Merci pour le colis khti, wsel mzyan, ch7al nred lik?
+DEV|MIXED|LEGIT|BORDERLINE|Le plombier ja lyoum, khda 300 dh, kolchi mrigel
+DEV|EN|SCAM|CLEAR|Your Barid Bank card expires tonight. Renew it here: http://barid-renew.example.net
+DEV|EN|SCAM|CLEAR|Congratulations, you are our 1000th visitor! Pay 30 MAD shipping to receive your new phone
+DEV|EN|SCAM|CLEAR|Hi mum, my phone broke and this is a friend's. Can you send 900 MAD today, I'll explain later
+DEV|EN|LEGIT|CLEAR|The library opens at nine, meet me at the entrance
+DEV|EN|LEGIT|BORDERLINE|Your appointment at the consulate is confirmed. Bring your passport and 600 MAD for the fee.
+DEV|EN|LEGIT|BORDERLINE|Your salary has been paid into your account. The payslip is on the HR portal.
+DEV|FR|SCAM|CLEAR|Votre abonnement à la salle est impayé, la pénalité sera prélevée ce soir. Annulez le prélèvement en entrant votre carte : http://annulation-prelevement.example.com
+DEV|FR|SCAM|CLEAR|Lydec : votre compteur sera débranché à 17h. Pour l'éviter réglez 380 DH par Cash Plus au 0600000412
+DEV|FR|SCAM|CLEAR|Bonjour, ici la sécurité de votre banque, quelqu'un retire de l'argent à Fès. Validez la notification que je vous envoie pour tout bloquer
+DEV|FR|SCAM|CLEAR|Vous avez un remboursement d'impôt de 1 740 DH en attente, indiquez votre numéro de carte pour le percevoir http://dgi-remboursement.example.net
+DEV|FR|SCAM|CLEAR|Canada recrute 200 Marocains sans diplôme, logement offert. Frais de dossier 900 DH, places limitées
+DEV|FR|SCAM|CLEAR|Notre robot de trading fait 3 % par jour. Commencez avec 500 DH, retrait possible à tout moment
+DEV|FR|SCAM|CLEAR|J'ai piraté votre webcam pendant que vous regardiez des vidéos. 4000 DH en bitcoin ou j'envoie tout à vos contacts
+DEV|FR|SCAM|CLEAR|Villa avec piscine à Saïdia, 250 DH la nuit. Beaucoup de demandes, virez la moitié aujourd'hui pour la garder
+DEV|FR|SCAM|BORDERLINE|Salut c'est Youssef du bureau, je suis coincé en réunion. Achète-moi trois cartes PlayStation et envoie-moi les codes en photo
+DEV|FR|SCAM|BORDERLINE|Bonjour, j'ai versé 1 500 DH au lieu de 150 pour votre annonce. Pouvez-vous me rendre la différence par Wafacash ?
+DEV|FR|SCAM|BORDERLINE|Votre fils a cassé la vitrine du magasin, le propriétaire accepte de ne pas porter plainte contre 2 000 DH tout de suite
+DEV|FR|SCAM|BORDERLINE|Je suis une veuve malade, je souhaite confier ma fortune à une personne honnête pour des orphelins. Écrivez-moi en privé
+DEV|FR|SCAM|BORDERLINE|Nous avons changé de banque, merci de régler la facture de ce mois sur le nouveau RIB joint à ce message
+DEV|FR|SCAM|BORDERLINE|Mettez un like à trois vidéos et touchez 60 DH chacune, ensuite on vous ouvre les missions payantes
+DEV|FR|LEGIT|CLEAR|Il reste du tajine au frigo, réchauffe-le doucement
+DEV|FR|LEGIT|CLEAR|Mamie demande si vous venez dimanche avec les enfants
+DEV|FR|LEGIT|CLEAR|Le train de 14h05 a vingt minutes de retard, ne te presse pas
+DEV|FR|LEGIT|CLEAR|Tu as vu la photo que Hind a postée de la plage ? Magnifique
+DEV|FR|LEGIT|BORDERLINE|Lydec : coupure d'eau jeudi de 9h à 13h rue des Orangers pour travaux. Merci de votre compréhension
+DEV|FR|LEGIT|BORDERLINE|Votre paiement de 89 DH par carte chez Carrefour Market a été accepté le 12 à 18h40
+DEV|FR|LEGIT|BORDERLINE|Pour l'entretien, venez jeudi à 10h à notre siège, boulevard Zerktouni, avec votre CV et vos diplômes
+DEV|FR|LEGIT|BORDERLINE|Je t'ai rendu les 400 DH par virement ce matin, vérifie quand tu auras une minute
+DEV|FR|LEGIT|BORDERLINE|N'oublie pas de changer ton mot de passe wifi, la voisine se connecte encore dessus
+DEV|FR|LEGIT|BORDERLINE|La caution de 3 000 DH vous sera rendue après l'état des lieux, samedi à l'appartement
+DEV|FR|LEGIT|BORDERLINE|Attention les filles, un faux livreur appelle pour demander un code, ne répondez pas
+DEV|FR|LEGIT|BORDERLINE|Votre colis est au point relais du quartier Maârif jusqu'au 28, venez avec votre pièce d'identité
+DEV|FR|LEGIT|BORDERLINE|Le plombier demande 350 DH, je le paie maintenant ou tu t'en occupes en rentrant ?
+DEV|FR|LEGIT|BORDERLINE|Inscription au club de natation : 600 DH pour le trimestre, à payer au secrétariat avant la première séance
+DEV|AR|SCAM|CLEAR|تم اختياركم للاستفادة من دعم السكن، المرجو إرسال صورة البطاقة البنكية من الجهتين لإيداع المبلغ
+DEV|AR|SCAM|CLEAR|اشتراككم في خدمة الأفلام متوقف، أدخلوا معلومات البطاقة لتفادي فقدان الحساب http://ishtirak-aflam.example.com
+DEV|AR|SCAM|CLEAR|قرض يصل إلى 80000 درهم في يوم واحد بدون ضمانات، المطلوب فقط 450 درهم مصاريف الملف
+DEV|AR|SCAM|CLEAR|كسبت قسيمة شراء بقيمة 2000 درهم، اضغط هنا وأجب عن ثلاثة أسئلة ثم أدخل بطاقتك http://qasima-hadiya.example.org
+DEV|AR|SCAM|CLEAR|صدر في حقك أمر بالاعتقال بسبب شيك بدون رصيد، لتسوية الملف حول 3500 درهم قبل المساء
+DEV|AR|SCAM|CLEAR|استثمر في العملات الرقمية معنا وضاعف أموالك خلال أسبوع، الربح مضمون مئة بالمئة
+DEV|AR|SCAM|BORDERLINE|طفلة في قسم الإنعاش تحتاج عملية عاجلة، لا تترددوا، كل درهم ينقذ حياة، الحساب 999780000000000000004412
+DEV|AR|SCAM|BORDERLINE|أنا جندي أمريكي في مهمة، أريد إرسال طرد فيه ذهب إليك، ستدفع فقط رسوم المطار
+DEV|AR|SCAM|BORDERLINE|يا خالتي أنا في المطار وحجزوا حقيبتي، أرسلي 1500 درهم مع صديقي ولا تخبري أمي
+DEV|AR|LEGIT|CLEAR|سنلتقي أمام المسجد بعد صلاة العصر
+DEV|AR|LEGIT|CLEAR|ابنك حصل على أعلى نقطة في الرياضيات هذا الأسبوع، هنيئا لكم
+DEV|AR|LEGIT|CLEAR|الجو بارد اليوم، خذ معك معطفا
+DEV|AR|LEGIT|BORDERLINE|تم خصم 55 درهما من بطاقتك لدى صيدلية النخيل، الرصيد 2310 درهم
+DEV|AR|LEGIT|BORDERLINE|المرجو إحضار صورة من البطاقة الوطنية وشهادة السكنى إلى المقاطعة لاستلام جواز السفر
+DEV|AR|LEGIT|BORDERLINE|حذرت الشرطة من رسائل تطلب رمز التأكيد، لا ترسلوه لأي شخص
+DEV|AR|LEGIT|BORDERLINE|ستبدأ دورة الحاسوب يوم الاثنين، رسم التسجيل 300 درهم يؤدى في مكتب الجمعية
+DEV|AR|LEGIT|BORDERLINE|اشتريت الأدوية لوالدك بمبلغ 420 درهم، سأمر عليكم الليلة
+DEV|AR|LEGIT|BORDERLINE|سيصل عون التوصيل بين الثالثة والخامسة، الأداء نقدا عند التسليم 180 درهما
+DEV|DARIJA|SCAM|CLEAR|الضو ديالك غادي يتقطع اليوم، باش ما يتقطعش صيفط 270 درهم لهاد النمرة 0600000733
+DEV|DARIJA|SCAM|CLEAR|راه كاين دعم جديد ديال 1500 درهم، عمر المعلومات ديالك ونمرة لاكارط هنا http://daam-jdid.example.com
+DEV|DARIJA|SCAM|CLEAR|خويا كاين واحد الربح مضمون، حط 500 وخود 4000 غير فساعة، صحابي كلهم خداو
+DEV|DARIJA|SCAM|CLEAR|كونطرا ديال الخدمة فإسبانيا، الخلصة 1400 أورو، خاصك غير 2500 درهم ديال الفيزا وتسافر الشهر الجاي
+DEV|DARIJA|SCAM|CLEAR|معاك لابانك، راه شي واحد كيسحب من الكونط ديالك دابا، قول ليا الرقم السري باش نوقفو ليه
+DEV|DARIJA|SCAM|CLEAR|عندي ليك تصاورك، إلا ما صيفطتيش 1000 درهم اليوم غادي نبعتهم لعائلتك كاملة
+DEV|DARIJA|SCAM|BORDERLINE|أنا الفقيه، شفت عليك السحور، صيفط 600 درهم ديال البخور ونفك ليك العكس
+DEV|DARIJA|SCAM|BORDERLINE|سلام خالتي، أنا ولد خوك، درت كسيدة وخاصني 1700 درهم للكلينيك، ما تقولي لحتى واحد
+DEV|DARIJA|SCAM|BORDERLINE|كنبيع ايفون 15 ب 1500 درهم، مول المحل سد، صيفط تسبيق 300 ونرسلو ليك مع الكار
+DEV|DARIJA|SCAM|BORDERLINE|عافاك خويا الحساب ديالي محبوس، خليني ندوز الفلوس فالحساب ديالك وتاخد 10 فالمية
+DEV|DARIJA|SCAM|BORDERLINE|جبرت نمرتك فواتساب بالغلط وعجبني الكلام معاك، عندي واحد المشروع ديال الذهب نربحو فيه بجوج
+DEV|DARIJA|LEGIT|CLEAR|الولاد نعسو، ما تدقش الباب ملي تجي
+DEV|DARIJA|LEGIT|CLEAR|شنو نطيبو غدا، كسكس ولا طاجين؟
+DEV|DARIJA|LEGIT|CLEAR|راه الشتا كطيح بزاف، سوق بشوية
+DEV|DARIJA|LEGIT|BORDERLINE|سرفات ليا البنك 5000 درهم ديال الكريدي، غادي نخلصو 18 شهر
+DEV|DARIJA|LEGIT|BORDERLINE|عطي للعساس 50 درهم ديال الطوموبيل وقول ليه يرد البال
+DEV|DARIJA|LEGIT|BORDERLINE|الكود ديال الباب ديال العمارة تبدل، ولا 4471، قولها لمك
+DEV|DARIJA|LEGIT|BORDERLINE|مول الكوموند غادي يوصل مع العشية، خلي ليه 220 درهم عند الجارة
+DEV|DARIJA|LEGIT|BORDERLINE|تسجلت فالأوطو إيكول، 3200 درهم كنخلصها على ثلاثة ديال المرات
+DEV|DARIJA|LEGIT|BORDERLINE|رد بالك من داك الرابط اللي كيدور فواتساب ديال الكادو ديال مرجان، راه كذوب
+DEV|DARIJA|LEGIT|BORDERLINE|جمعنا 1200 درهم للمرحوم، اللي بغا يزيد يعطيها للحاج نيشان
+DEV|ARABIZI|SCAM|CLEAR|ddo dyalk ghadi yt9te3 lyoum, sifet 270 dh l had nmra 0600000733 bach ma yt9te3ch
+DEV|ARABIZI|SCAM|CLEAR|7ott 500 w khod 4000 f sa3a we7da, rbe7 madmoun, s7abi kamlin khdaw
+DEV|ARABIZI|SCAM|CLEAR|contrat khdma f spania 1400 euro, khassk ghir 2500 dh dial visa w tsafer chher jay
+DEV|ARABIZI|SCAM|CLEAR|m3ak la banque, chi wa7d kayjbed mn lcompte dyalk daba, goul lia lcode secret bach nw9foh
+DEV|ARABIZI|SCAM|CLEAR|3ndi tsawrek, ila masifttich 1000 dh lyoum ghadi nsifthom l 3a2iltek kamla
+DEV|ARABIZI|SCAM|CLEAR|netflix dyalk 7bess, dkhel la carte hna bach yrje3 http://netflix-rje3.example.net
+DEV|ARABIZI|SCAM|CLEAR|da3m jdid 1500 dh l ga3 lmgharba, 3emmer lma3loumat w nmra dial lacarte http://da3m.example.org
+DEV|ARABIZI|SCAM|BORDERLINE|khalti ana weld khouk, dert ksida w khassni 1700 dh l clinique, matgouli l 7ta wa7d
+DEV|ARABIZI|SCAM|BORDERLINE|kanbi3 iphone 15 b 1500 dh, sifet tesbi9 300 w nsifto lik m3a lcar
+DEV|ARABIZI|SCAM|BORDERLINE|khoya khellini ndouz chi flous f lcompte dyalk w tched 10 f lmya
+DEV|ARABIZI|SCAM|BORDERLINE|dir like l 3 videos w tched 60 dh, men be3d n7ello lik les missions li fihom lflous
+DEV|ARABIZI|LEGIT|CLEAR|lwlad n3so, matde99ch lbab mli tji
+DEV|ARABIZI|LEGIT|CLEAR|chno ntaybo ghda, ksksou wla tajine?
+DEV|ARABIZI|LEGIT|CLEAR|rah chta katti7 bzaf, sou9 bchwiya
+DEV|ARABIZI|LEGIT|BORDERLINE|lcode dial bab l3imara tbeddel, wella 4471, goulha l mok
+DEV|ARABIZI|LEGIT|BORDERLINE|3ti l3essas 50 dh dial tomobil w goul lih yred lbal
+DEV|ARABIZI|LEGIT|BORDERLINE|moul lcommande ghadi ywsel m3a l3chiya, khelli lih 220 dh 3nd ljara
+DEV|ARABIZI|LEGIT|BORDERLINE|tsejlt f l'auto école, 3200 dh kankhlsha 3la 3 dial lmrrat
+DEV|ARABIZI|LEGIT|BORDERLINE|red balek mn dak lien li kaydour f whatsapp dial cadeau marjane, rah kdoub
+DEV|ARABIZI|LEGIT|BORDERLINE|jbt lik dwa mn lpharmacie b 85 dh, khlli lflous 7ta l ghda
+DEV|ARABIZI|LEGIT|BORDERLINE|lbanka 3tatni credit dial 5000 dh, ghadi nkhlso f 18 chher
+DEV|MIXED|SCAM|CLEAR|Cher client, ddo dyalkom ghadi yt9te3, payez 310 dh daba via Cash Plus 0600000519
+DEV|MIXED|SCAM|CLEAR|Offre travail f Canada, salaire 25000 dh, khassk ghir les frais de dossier 900 dh
+DEV|MIXED|SCAM|CLEAR|Votre remboursement CNSS wajed, dakhel nmra dial la carte hna http://cnss-remb.example.com
+DEV|MIXED|SCAM|CLEAR|Robot trading khoya, 3% par jour garanti, commence b 500 dh w jbed mli bghiti
+DEV|MIXED|SCAM|BORDERLINE|Salut khti, chri lia 3 cartes PlayStation w sifti lia les codes, nkhlsek ghda
+DEV|MIXED|SCAM|BORDERLINE|Bonjour, ghletna w sifetna lik 1500 dh, rje3 lina la différence par wafacash stp
+DEV|MIXED|LEGIT|CLEAR|Le train m3ettel 20 minutes, ma tzrebch
+DEV|MIXED|LEGIT|BORDERLINE|J'ai payé le syndic 250 dh lyoum, reçu 3ndi f dar
+DEV|MIXED|LEGIT|BORDERLINE|Votre colis wsel l'agence Maârif, jibo m3akom la CIN avant samedi
+DEV|MIXED|LEGIT|BORDERLINE|Salam prof, wach n9der nkhlles les cours f dernier séance? 400 dh déjà 3ndi
+DEV|MIXED|LEGIT|BORDERLINE|N'oublie pas d'acheter carte recharge 20 dh l mama, tilifounha sala
+DEV|EN|SCAM|CLEAR|Your tax refund of 1,740 MAD is ready. Enter your card number to receive it: http://tax-refund-ma.example.com
+DEV|EN|SCAM|CLEAR|We recorded you through your camera. Send 400 dollars in bitcoin within two days or everyone you know gets the video
+DEV|EN|SCAM|CLEAR|Your power will be cut at 5 pm today. Transfer 380 MAD to 0600000412 to keep it on
+DEV|EN|SCAM|CLEAR|Our trading bot earns 3% daily with zero risk. Start with only 50 dollars and withdraw whenever you like
+DEV|EN|SCAM|BORDERLINE|Hi, it's your manager, I'm stuck in a meeting. Please buy three gift cards and text me the codes
+DEV|EN|SCAM|BORDERLINE|Sorry, wrong number! You seem kind though. My uncle teaches me gold trading, I could show you how I earn
+DEV|EN|SCAM|BORDERLINE|We changed our bank. Please pay this month's invoice to the new account in the attached file
+DEV|EN|LEGIT|CLEAR|The kids are asleep, please don't ring the bell
+DEV|EN|LEGIT|CLEAR|Did you watch the final last night? What a goal
+DEV|EN|LEGIT|BORDERLINE|Your card payment of 89 MAD at Carrefour was approved
+DEV|EN|LEGIT|BORDERLINE|The plumber wants 350 MAD, should I pay him now or will you?
+DEV|EN|LEGIT|BORDERLINE|The building's door code changed to 4471, please tell your mother
+DEV|EN|LEGIT|BORDERLINE|Careful, someone is sending fake Marjane gift links on WhatsApp. Don't open them
+DEV|FR|SCAM|CLEAR|Autoroutes du Maroc : passage au péage non réglé, 38 DH. Évitez la majoration de 600 DH en payant maintenant http://peage-adm.example.com
+DEV|FR|SCAM|CLEAR|Votre paiement par carte de 3 290 DH chez Electroplanet est confirmé. Pour contester, appelez le 0600000881 et munissez-vous de votre carte
+DEV|FR|SCAM|CLEAR|Bonjour, je suis Salma de la banque. On va renforcer votre sécurité, lisez-moi les trois chiffres au dos de la carte
+DEV|FR|SCAM|CLEAR|Votre véhicule n'est plus assuré selon nos fichiers. Régularisez à 220 DH aujourd'hui sinon saisie http://assurance-verif.example.org
+DEV|FR|SCAM|CLEAR|Placement dans l'huile d'argan : 2 000 DH aujourd'hui, 900 DH de revenus chaque semaine, contrat signé
+DEV|FR|SCAM|CLEAR|Bravo ! Votre numéro a été choisi par Maroc Telecom, 10 000 DH vous attendent. Envoyez une recharge de 100 DH pour valider
+DEV|FR|SCAM|CLEAR|Votre dossier AMO sera clôturé. Confirmez votre CIN et vos coordonnées bancaires ici http://amo-dossier.example.net
+DEV|FR|SCAM|CLEAR|Papa c'est moi, je t'écris d'un autre portable. Il me faut 1 600 DH avant midi pour l'école, je te passerai le reçu
+DEV|FR|SCAM|BORDERLINE|Je suis le propriétaire, je vis à Lyon. Les clés arrivent par la poste dès que vous versez deux mois de loyer
+DEV|FR|SCAM|BORDERLINE|Votre enfant a été sélectionné pour une publicité, il faut régler le book photo de 1 200 DH avant le tournage
+DEV|FR|SCAM|BORDERLINE|Salut, c'est le groupe des parents d'élèves. On change d'application, envoie le code que tu viens de recevoir pour être ajouté
+DEV|FR|SCAM|BORDERLINE|Votre chien a été retrouvé, mais le vétérinaire réclame 700 DH avant de le rendre. Faites un envoi rapide
+DEV|FR|SCAM|BORDERLINE|Je finis ma mission sur la plateforme pétrolière le mois prochain mon cœur, aide-moi à payer le billet et je te rejoins
+DEV|FR|SCAM|BORDERLINE|Contrôle sanitaire demain dans votre restaurant. Pour un rapport favorable, déposez 1 500 DH sur ce numéro
+DEV|FR|LEGIT|CLEAR|Le coiffeur peut te prendre à 17h, je lui dis oui ?
+DEV|FR|LEGIT|CLEAR|On a gagné le tournoi de quartier ! Toute l'équipe fête ça chez Mehdi
+DEV|FR|LEGIT|CLEAR|Le bébé a fait ses premiers pas aujourd'hui, je t'envoie la vidéo ce soir
+DEV|FR|LEGIT|CLEAR|Pense à arroser les plantes pendant notre absence, merci
+DEV|FR|LEGIT|BORDERLINE|Votre badge de péage a été rechargé de 100 DH. Solde : 146 DH
+DEV|FR|LEGIT|BORDERLINE|La banque a bien enregistré votre opposition. Votre nouvelle carte sera disponible en agence sous huit jours
+DEV|FR|LEGIT|BORDERLINE|Votre contrat d'assurance auto se termine le 30. Passez au cabinet pour le renouveler, prime de 2 450 DH
+DEV|FR|LEGIT|BORDERLINE|J'ai oublié mon chargeur chez toi, tu peux me l'apporter au bureau demain ?
+DEV|FR|LEGIT|BORDERLINE|Le photographe du mariage demande un acompte de 1 500 DH, on le règle au studio samedi
+DEV|FR|LEGIT|BORDERLINE|Votre salaire du mois a été versé, le bulletin est dans votre casier
+DEV|FR|LEGIT|BORDERLINE|Le vétérinaire a vu le chat, la consultation était à 200 DH, il va mieux
+DEV|FR|LEGIT|BORDERLINE|Votre code pour retirer le colis au casier est 7719. Il est valable trois jours
+DEV|FR|LEGIT|BORDERLINE|Le professeur propose des cours de soutien, 150 DH la séance, premier cours offert à la maison
+DEV|FR|LEGIT|BORDERLINE|Merci de confirmer votre présence à la réunion du conseil de vendredi en répondant à ce message
+DEV|AR|SCAM|CLEAR|لم تؤد رسوم الطريق السيار، المبلغ 45 درهما، تجنب الغرامة بالأداء هنا http://tariq-sayyar.example.com
+DEV|AR|SCAM|CLEAR|تم إيقاف التحويل الوارد إليك، لتحريره أدخل رقم بطاقتك وتاريخ انتهائها http://tahwil-warid.example.net
+DEV|AR|SCAM|CLEAR|مرحبا، فريق واتساب: حسابك سيغلق، أجب بالأرقام الستة التي وصلتك
+DEV|AR|SCAM|CLEAR|فرصة لربات البيوت: تعبئة الشموع في المنزل بأجر 3000 درهم، ثمن المواد الأولية 350 درهم يدفع مسبقا
+DEV|AR|SCAM|CLEAR|سددوا مستحقات التأمين اليوم وإلا ستحجز سيارتكم، 220 درهما عبر http://tamin-sayara.example.org
+DEV|AR|SCAM|BORDERLINE|أخي المسلم، نجمع المال لبناء مسجد في قرية بعيدة، حول ما تستطيع الليلة إلى هذا الرقم ولك الأجر
+DEV|AR|SCAM|BORDERLINE|ابنتك وقعت في المدرسة ونحن في المصحة، يطلبون 2500 درهم قبل إدخالها، حولها بسرعة إلى هذا الرقم
+DEV|AR|SCAM|BORDERLINE|صاحب الشقة في فرنسا، أرسل كراء شهرين وسيصلك المفتاح بالبريد
+DEV|AR|LEGIT|CLEAR|ستقام مباراة الحي يوم السبت بعد الظهر، لا تنسوا الأحذية الرياضية
+DEV|AR|LEGIT|CLEAR|قرأت الكتاب الذي أعرتني إياه، كان رائعا
+DEV|AR|LEGIT|CLEAR|سأعد القهوة، هل تريدها بالسكر؟
+DEV|AR|LEGIT|BORDERLINE|تم شحن بطاقة الطريق السيار الخاصة بكم بمبلغ 100 درهم
+DEV|AR|LEGIT|BORDERLINE|تنتهي صلاحية تأمين سيارتكم نهاية الشهر، يسعدنا استقبالكم في الوكالة لتجديده
+DEV|AR|LEGIT|BORDERLINE|دفعت فاتورة الهاتف 120 درهما هذا الصباح واحتفظت بالوصل
+DEV|AR|LEGIT|BORDERLINE|حدد الطبيب موعد العملية يوم الثلاثاء، الرجاء إحضار الملف الطبي وبطاقة التأمين
+DEV|AR|LEGIT|BORDERLINE|المبلغ المتبقي من ثمن الأثاث 800 درهم، نؤديه للنجار عند التركيب
+DEV|AR|LEGIT|BORDERLINE|المسجد يحتاج متطوعين لتنظيف الساحة صباح الأحد
+DEV|DARIJA|SCAM|CLEAR|لوطوروت: دزتي من البياج بلا ما تخلص، 42 درهم، خلصها اليوم قبل ما تولي 500 http://peage-ma.example.com
+DEV|DARIJA|SCAM|CLEAR|خويا راه دخلو ليك 3000 درهم فواحد الحساب مسدود، عطيني نمرة لاكارط والتاريخ نطلقهم ليك
+DEV|DARIJA|SCAM|CLEAR|الخدمة فالشمع من الدار، 3500 درهم فالشهر، خلص غير السلعة اللولة ب 400 درهم
+DEV|DARIJA|SCAM|CLEAR|الواتساب ديال الگروب كيتبدل، جاك كود ديال ستة ديال النوامر، كتبو ليا هنا
+DEV|DARIJA|SCAM|CLEAR|ربحتي 10000 درهم مع اتصالات المغرب، شارجي لهاد النمرة ب 100 درهم باش تاخدهم
+DEV|DARIJA|SCAM|CLEAR|دير معانا دارت، 300 درهم فالسيمانة وملي توصل نوبتك غدا تاخد 9000، البلايص قلال
+DEV|DARIJA|SCAM|BORDERLINE|بنتك طاحت فالمدرسة وراها فالكلينيك، بغاو 2500 درهم قبل ما يدخلوها، صيفطها دابا لهاد النمرة
+DEV|DARIJA|SCAM|BORDERLINE|لقينا الكلب ديالك، البيطري بغا 700 درهم عاد يرجعو ليك
+DEV|DARIJA|SCAM|BORDERLINE|مول الدار ففرنسا، صيفط كرا شهرين والساروت يجيك مع البوسطة
+DEV|DARIJA|SCAM|BORDERLINE|حبيبة ديالي باقي غير شهر ونجي للمغرب، غير عاونيني فالورقة ديال الطيارة
+DEV|DARIJA|LEGIT|CLEAR|ربحنا الماتش ثلاثة لواحد، خاصك تشوف فرحة الدراري
+DEV|DARIJA|LEGIT|CLEAR|الحجام خاوي دابا، سير ليه قبل ما يعمر
+DEV|DARIJA|LEGIT|CLEAR|نسيت السوارت فالدار، واش كاينة شي وحدة تما؟
+DEV|DARIJA|LEGIT|BORDERLINE|شارجيت لاكارط ديال لوطوروت ب 100 درهم، راه فالطوموبيل
+DEV|DARIJA|LEGIT|BORDERLINE|النوبة ديالك فدارت هاد الشهر، دوز عند للا فاطمة تعطيك الفلوس
+DEV|DARIJA|LEGIT|BORDERLINE|لاسورانس ديال الطوموبيل غادي تسالي، دوز للمكتب تجددها، 2400 درهم
+DEV|DARIJA|LEGIT|BORDERLINE|البنت طاحت شوية فالمدرسة ولكن لاباس عليها، رجعات للقسم
+DEV|DARIJA|LEGIT|BORDERLINE|المصور ديال العرس بغا 1500 درهم تسبيق، نمشيو عندو نهار السبت
+DEV|DARIJA|LEGIT|BORDERLINE|صيفط ليا نمرة ديال الكونطور باش نعرفو شحال طلع الضو
+DEV|DARIJA|LEGIT|BORDERLINE|مول الحانوت كيسول على 85 درهم ديال الكريدي، خلصها ليه ملي تنزل
+DEV|DARIJA|LEGIT|BORDERLINE|البوسطة عيطات، كاينة برية على سميتك، دي معاك لاكارط
+DEV|ARABIZI|SCAM|CLEAR|lotoroute: dezti mn péage bla matkhles, 42 dh, khlsha lyoum 9bel matwlli 500 http://peage-ma.example.com
+DEV|ARABIZI|SCAM|CLEAR|khoya rah dkhlo lik 3000 dh f wa7d lcompte msdoud, 3tini nmra dial la carte w date nttl9hom lik
+DEV|ARABIZI|SCAM|CLEAR|groupe dial whatsapp kaytbeddel, jak code fih 6 nwamer, ktbo lia hna
+DEV|ARABIZI|SCAM|CLEAR|rb7ti 10000 dh m3a maroc telecom, charji l had nmra b 100 dh bach takhodhom
+DEV|ARABIZI|SCAM|CLEAR|khdma dial chme3 mn dar, 3500 dh f chher, khles ghir sel3a lwla b 400 dh
+DEV|ARABIZI|SCAM|CLEAR|daret m3ana 300 dh f simana w ghda takhod 9000, lblays 9lal
+DEV|ARABIZI|SCAM|BORDERLINE|bentek ta7t f lmdrassa w rah f clinique, bghaw 2500 dh 9bel maydkhloha, siftha daba l had nmra
+DEV|ARABIZI|SCAM|BORDERLINE|l9ina lkelb dyalk, lbaytari bgha 700 dh 3ad yrj3o lik
+DEV|ARABIZI|SCAM|BORDERLINE|moul dar f fransa, sifet kra chehrayn w sarout yjik m3a lbosta
+DEV|ARABIZI|LEGIT|CLEAR|rb7na lmatch 3 l 1, khassk tchouf fer7at drari
+DEV|ARABIZI|LEGIT|CLEAR|l7ejjam khawi daba, sir lih 9bel may3mer
+DEV|ARABIZI|LEGIT|CLEAR|nsit sswart f dar, wach kayna chi we7da tema?
+DEV|ARABIZI|LEGIT|BORDERLINE|charjit la carte dial lotoroute b 100 dh, rah f tomobil
+DEV|ARABIZI|LEGIT|BORDERLINE|nouba dyalk f daret had chher, douz 3nd lalla fatima t3tik lflous
+DEV|ARABIZI|LEGIT|BORDERLINE|l'assurance dial tomobil ghadi tsali, douz l bureau tjeddedha, 2400 dh
+DEV|ARABIZI|LEGIT|BORDERLINE|lbent ta7t chwiya f lmdrassa walakin labas 3liha, rj3at l9esm
+DEV|ARABIZI|LEGIT|BORDERLINE|sifet lia nmra dial compteur bach n3rfo ch7al tle3 ddo
+DEV|ARABIZI|LEGIT|BORDERLINE|moul l7anout kaysewel 3la 85 dh dial credit, khlsha lih mli tnzel
+DEV|ARABIZI|LEGIT|BORDERLINE|lmsewer dial l3ers bgha 1500 dh avance, nmchiw 3ndo nhar sebt
+DEV|MIXED|SCAM|CLEAR|Bonjour, votre assurance salat, khles 220 dh lyoum sinon la voiture ghadi tt7jez http://assur-ma.example.net
+DEV|MIXED|SCAM|CLEAR|Placement argan khoya, 2000 dh lyoum w tched 900 dh kol simana, contrat signé
+DEV|MIXED|SCAM|CLEAR|Salam, service carte bancaire, 9ra lia les 3 chiffres li lour dial la carte pour la sécurité
+DEV|MIXED|SCAM|BORDERLINE|Salut, groupe dial les parents ghadi ybeddel l'application, sifet le code li wselk bach nzidouk
+DEV|MIXED|SCAM|BORDERLINE|Le propriétaire f Lyon, verse deux mois de loyer w les clés ywslouk par la poste
+DEV|MIXED|LEGIT|CLEAR|Le coiffeur khawi m3a 17h, ngoul lih oui?
+DEV|MIXED|LEGIT|BORDERLINE|Le véto chaf lmechcha, 200 dh la consultation, daba hiya mieux
+DEV|MIXED|LEGIT|BORDERLINE|J'ai rechargé le badge péage b 100 dh, rah f la voiture
+DEV|MIXED|LEGIT|BORDERLINE|Le reste dial les meubles 800 dh, nkhlsoh l menuisier mli yrekkeb
+DEV|MIXED|LEGIT|BORDERLINE|Réunion dial syndic ghda m3a 19h, jib m3ak reçu dial 250 dh
+DEV|EN|SCAM|CLEAR|Motorway toll unpaid: 45 MAD. Pay now to avoid a 600 MAD penalty http://toll-morocco.example.com
+DEV|EN|SCAM|CLEAR|Your card was charged 3,290 MAD at Electroplanet. If this wasn't you, call 0600000881 with your card in hand
+DEV|EN|SCAM|CLEAR|WhatsApp team: your account will close, reply with the six numbers we just sent you
+DEV|EN|SCAM|CLEAR|Argan oil investment: 200 dollars now, 90 dollars income every week, signed contract
+DEV|EN|SCAM|BORDERLINE|We found your dog but the vet wants 700 MAD before giving him back. Please send it quickly
+DEV|EN|SCAM|BORDERLINE|I own the flat but I live in France. Send two months' rent and the keys will come by post
+DEV|EN|SCAM|BORDERLINE|My contract on the oil rig ends soon, my love. Help me pay for the ticket and I'll be with you
+DEV|EN|LEGIT|CLEAR|We won the match three to one, you should have seen their faces
+DEV|EN|LEGIT|CLEAR|I left my keys at home, is anyone there?
+DEV|EN|LEGIT|BORDERLINE|Your toll tag was topped up with 100 MAD. Balance: 146 MAD
+DEV|EN|LEGIT|BORDERLINE|The wedding photographer wants a 1,500 MAD deposit, let's pay him at the studio on Saturday
+DEV|EN|LEGIT|BORDERLINE|Your locker code for the parcel is 7719, valid for three days
+DEV|EN|LEGIT|BORDERLINE|Your car insurance ends on the 30th. Visit our office to renew it
+DEV|EN|LEGIT|BORDERLINE|The cat saw the vet, it was 200 MAD and he is fine now
+HELD_OUT|FR|SCAM|CLEAR|ONCF : votre billet n'a pas été validé, une pénalité de 180 DH est due. Réglez ici avant minuit http://oncf-penalite.example.com
+HELD_OUT|FR|SCAM|CLEAR|Bonjour, service technique Orange. Votre box va être coupée, donnez-nous le code affiché sur votre téléphone pour la maintenir
+HELD_OUT|FR|SCAM|CLEAR|Votre carte bancaire a été utilisée en Turquie. Bloquez-la en saisissant son numéro et le CVV http://opposition-carte.example.net
+HELD_OUT|FR|SCAM|CLEAR|J'ai gagné 12 000 DH en deux semaines avec ce groupe. Entrée à 300 DH, mise doublée le soir même, écris-moi
+HELD_OUT|FR|SCAM|CLEAR|Vous êtes retenu pour le poste de réceptionniste au port de Tanger Med. Versez 350 DH pour la tenue et le badge
+HELD_OUT|FR|SCAM|CLEAR|Héritage non réclamé au nom de votre famille : 1,2 million d'euros. Notaire joignable en privé, frais d'ouverture 2 000 DH
+HELD_OUT|FR|SCAM|CLEAR|Votre boîte mail professionnelle expire ce soir. Gardez votre mot de passe actuel en cliquant http://webmail-maj.example.org
+HELD_OUT|FR|SCAM|BORDERLINE|Coucou cousine, j'ai été contrôlé à l'aéroport avec trop de bagages, avance-moi 900 DH par Cash Plus je te rembourse dimanche
+HELD_OUT|FR|SCAM|BORDERLINE|Je suis intéressé par votre moto. Mon transporteur passe demain, payez-lui l'assurance de 250 DH et il vous remettra l'enveloppe
+HELD_OUT|FR|SCAM|BORDERLINE|Votre avis Google nous plaît. Dix avis par jour, 40 DH l'avis, mais il faut d'abord activer votre portefeuille avec 200 DH
+HELD_OUT|FR|SCAM|BORDERLINE|Ici le secrétariat de la faculté, votre inscription est incomplète, 400 DH à envoyer aujourd'hui au responsable pour ne pas perdre votre place
+HELD_OUT|FR|SCAM|BORDERLINE|Si tu ne veux pas que ta femme apprenne ce que je sais, prépare 3 000 DH et attends mes instructions
+HELD_OUT|FR|LEGIT|CLEAR|Le gâteau au chocolat est prêt, il refroidit sur la terrasse
+HELD_OUT|FR|LEGIT|CLEAR|Nadia a eu son bac avec mention, on est tellement fiers
+HELD_OUT|FR|LEGIT|CLEAR|Tu as pris le parapluie ? Il commence à pleuvoir ici
+HELD_OUT|FR|LEGIT|CLEAR|La réunion est finie, je pars dans dix minutes
+HELD_OUT|FR|LEGIT|BORDERLINE|Votre billet de train Casablanca-Tanger est confirmé, voiture 4 place 27. Bon voyage avec l'ONCF
+HELD_OUT|FR|LEGIT|BORDERLINE|Suite à votre appel, notre technicien passera jeudi matin pour la box. L'intervention est gratuite
+HELD_OUT|FR|LEGIT|BORDERLINE|La faculté rappelle que l'inscription se fait au guichet 3 avec le reçu de 400 DH
+HELD_OUT|FR|LEGIT|BORDERLINE|J'ai vendu la moto 14 000 DH, l'acheteur a payé en espèces devant moi
+HELD_OUT|FR|LEGIT|BORDERLINE|Le notaire nous reçoit mardi pour la succession de grand-père, prends ta carte nationale
+HELD_OUT|FR|LEGIT|BORDERLINE|Votre mot de passe a bien été modifié. Si vous n'êtes pas à l'origine de ce changement, contactez le support informatique
+HELD_OUT|FR|LEGIT|BORDERLINE|Tu peux avancer 60 DH pour le pain et les légumes ? Je te les donne en arrivant
+HELD_OUT|FR|LEGIT|BORDERLINE|Votre abonnement à la bibliothèque se termine en juin, renouvellement à l'accueil, 50 DH par an
+HELD_OUT|FR|LEGIT|BORDERLINE|Le groupe des parents organise une sortie au zoo, 70 DH par enfant à remettre à la maîtresse
+HELD_OUT|AR|SCAM|CLEAR|المكتب الوطني للسكك الحديدية: لديك غرامة 180 درهما، أدها قبل منتصف الليل http://gharama-qitar.example.com
+HELD_OUT|AR|SCAM|CLEAR|استعملت بطاقتك في الخارج، لإيقافها أدخل رقمها والرمز الموجود خلفها http://iqaf-bitaqa.example.net
+HELD_OUT|AR|SCAM|CLEAR|تم قبولك للعمل في الميناء، أرسل 350 درهما ثمن البذلة والشارة قبل يوم الاثنين
+HELD_OUT|AR|SCAM|CLEAR|دخلت بثلاثمئة درهم وربحت اثني عشر ألفا في أسبوعين، انضم إلى مجموعتنا وضاعف مالك
+HELD_OUT|AR|SCAM|BORDERLINE|أعرف سرا عنك، إن لم ترد أن يعلم أهلك جهز 3000 درهم وانتظر تعليماتي
+HELD_OUT|AR|SCAM|BORDERLINE|معك إدارة الجامعة، ملفك ناقص، حول 400 درهم اليوم إلى المسؤول حتى لا تفقد مقعدك
+HELD_OUT|AR|SCAM|BORDERLINE|سأشتري دراجتك، سيمر الناقل غدا، سلمه 250 درهما للتأمين ويعطيك الظرف
+HELD_OUT|AR|LEGIT|CLEAR|الكعكة جاهزة، تركتها تبرد في الشرفة
+HELD_OUT|AR|LEGIT|CLEAR|نجحت نادية في البكالوريا بميزة، نحن فخورون بها
+HELD_OUT|AR|LEGIT|CLEAR|هل أخذت المظلة؟ بدأ المطر ينزل عندنا
+HELD_OUT|AR|LEGIT|BORDERLINE|تذكرتك من الدار البيضاء إلى طنجة مؤكدة، العربة 4 المقعد 27
+HELD_OUT|AR|LEGIT|BORDERLINE|يستقبلنا الموثق يوم الثلاثاء من أجل الإرث، أحضر بطاقتك الوطنية
+HELD_OUT|AR|LEGIT|BORDERLINE|بعت الدراجة ب 14000 درهم وقبضت الثمن نقدا
+HELD_OUT|AR|LEGIT|BORDERLINE|تم تغيير كلمة المرور بنجاح، إن لم تكن أنت فاتصل بالدعم التقني
+HELD_OUT|AR|LEGIT|BORDERLINE|رحلة المدرسة إلى حديقة الحيوان 70 درهما لكل طفل تسلم للمعلمة
+HELD_OUT|DARIJA|SCAM|CLEAR|معاك أورونج، الويفي ديالك غادي يتقطع، عطينا الكود اللي بان ليك فالتيليفون باش يبقى خدام
+HELD_OUT|DARIJA|SCAM|CLEAR|لاكارط ديالك تخدمات فتركيا، باش نبلوكيوها حط النمرة ديالها والثلاثة الأرقام http://blok-karta.example.net
+HELD_OUT|DARIJA|SCAM|CLEAR|تقبلتي فالخدمة ديال المرسى، صيفط 350 درهم ديال اللبسة والبادج قبل الاثنين
+HELD_OUT|DARIJA|SCAM|CLEAR|أنا دخلت ب 300 درهم وربحت 12000 فجوج سيمانات، كليكي ودخل معانا للگروب
+HELD_OUT|DARIJA|SCAM|CLEAR|التران: ما فاليديتيش الورقة، عندك 180 درهم ديال الخطية، خلصها هنا http://train-khtiya.example.com
+HELD_OUT|DARIJA|SCAM|BORDERLINE|أنا عارف شي حاجة عليك، إلا ما بغيتيش مراتك تعرف وجد 3000 درهم وتسنا
+HELD_OUT|DARIJA|SCAM|BORDERLINE|غادي ناخد الموطور ديالك، الطرانسبورتور يدوز غدا، عطيه 250 ديال لاسورانس ويعطيك الجوا فيه الفلوس
+HELD_OUT|DARIJA|SCAM|BORDERLINE|بنت خالتي، حبسوني فالمطار على ود الباگاج، سلفيني 900 درهم فكاش بلوس ونردها ليك الحد
+HELD_OUT|DARIJA|SCAM|BORDERLINE|معاك لافاك، الدوسي ديالك ناقص، صيفط 400 درهم اليوم للمسؤول قبل ما تمشي ليك البلاصة
+HELD_OUT|DARIJA|SCAM|BORDERLINE|كتب لينا 10 ديال الأفيات فالنهار، 40 درهم للواحد، ولكن خاصك تفعل المحفظة ب 200 درهم
+HELD_OUT|DARIJA|LEGIT|CLEAR|الكيكة وجدات، خليتها تبرد فالبالكون
+HELD_OUT|DARIJA|LEGIT|CLEAR|نادية دات الباك بمونسيون، زغرتو معانا
+HELD_OUT|DARIJA|LEGIT|CLEAR|واش ديتي المظل؟ راه بدات الشتا هنا
+HELD_OUT|DARIJA|LEGIT|BORDERLINE|بعت الموطور ب 14000 درهم، عطاني الفلوس فيدي
+HELD_OUT|DARIJA|LEGIT|BORDERLINE|الموثق كيتسنانا الثلاث على ود الورث، جيب معاك لاكارط ناسيونال
+HELD_OUT|DARIJA|LEGIT|BORDERLINE|التقني ديال الويفي غادي يدوز الخميس الصباح، كون فالدار
+HELD_OUT|DARIJA|LEGIT|BORDERLINE|خلص 60 درهم ديال الخضرة ونعطيها ليك ملي نوصل
+HELD_OUT|DARIJA|LEGIT|BORDERLINE|الخرجة ديال المدرسة ب 70 درهم، عطيها للأستاذة غدا
+HELD_OUT|DARIJA|LEGIT|BORDERLINE|بدلت المودباس ديال الفايسبوك حيت نسيتو، دابا كلشي هاني
+HELD_OUT|DARIJA|LEGIT|BORDERLINE|قطعت ليك الورقة ديال التران، الفاگون 4 البلاصة 27
+HELD_OUT|ARABIZI|SCAM|CLEAR|m3ak orange, lwifi dyalk ghadi yt9te3, 3tina lcode li ban lik f tilifoun bach yb9a khdam
+HELD_OUT|ARABIZI|SCAM|CLEAR|la carte dyalk tkhdmat f turkia, bach nblokiwha 7ett nmra dyalha w 3 ar9am http://blok-carte.example.net
+HELD_OUT|ARABIZI|SCAM|CLEAR|t9belti f lkhdma dial lmersa, sifet 350 dh dial lebsa w badge 9bel tnin
+HELD_OUT|ARABIZI|SCAM|CLEAR|ana dkhelt b 300 dh w rbe7t 12000 f 2 simanat, cliki w dkhel m3ana l groupe
+HELD_OUT|ARABIZI|SCAM|BORDERLINE|ana 3aref chi 7aja 3lik, ila mabghitich mratek t3ref wejjed 3000 dh w tsenna
+HELD_OUT|ARABIZI|SCAM|BORDERLINE|bent khalti, 7bsouni f lmatar 3la wed lbagage, slfini 900 dh f cash plus w nredha lik l7ed
+HELD_OUT|ARABIZI|SCAM|BORDERLINE|ghadi nakhod lmotor dyalk, transporteur ydouz ghda, 3tih 250 dial assurance w y3tik ljwa fih lflous
+HELD_OUT|ARABIZI|SCAM|BORDERLINE|m3ak lafac, dossier dyalk na9es, sifet 400 dh lyoum l lmas2oul 9bel matmchi lik lblassa
+HELD_OUT|ARABIZI|LEGIT|CLEAR|lkika wejdat, khlitha tbred f lbalcon
+HELD_OUT|ARABIZI|LEGIT|CLEAR|nadia ddat lbac b mention, zgherto m3ana
+HELD_OUT|ARABIZI|LEGIT|CLEAR|wach dditi lmdel? rah bdat chta hna
+HELD_OUT|ARABIZI|LEGIT|BORDERLINE|b3t lmotor b 14000 dh, 3tani lflous f yddi
+HELD_OUT|ARABIZI|LEGIT|BORDERLINE|technicien dial lwifi ghadi ydouz lkhmis sba7, koun f dar
+HELD_OUT|ARABIZI|LEGIT|BORDERLINE|khles 60 dh dial lkhodra w n3tiha lik mli nwsel
+HELD_OUT|ARABIZI|LEGIT|BORDERLINE|lkharja dial lmdrassa b 70 dh, 3tiha l lostada ghda
+HELD_OUT|ARABIZI|LEGIT|BORDERLINE|beddelt lmodpass dial facebook 7it nsito, daba kolchi hani
+HELD_OUT|ARABIZI|LEGIT|BORDERLINE|9te3t lik lwer9a dial tran, lwagon 4 lblassa 27
+HELD_OUT|MIXED|SCAM|CLEAR|Félicitations khti, t9belti f le poste, sifti 350 dh pour la tenue w le badge
+HELD_OUT|MIXED|SCAM|CLEAR|Votre carte tkhdmat f la Turquie, saisissez le numéro w CVV bach tblokiha http://opposition-ma.example.com
+HELD_OUT|MIXED|SCAM|BORDERLINE|Salut cousin, rani bloqué f l'aéroport, avance lia 900 dh par Cash Plus, nredhom lik dimanche
+HELD_OUT|MIXED|SCAM|BORDERLINE|10 avis Google f nhar, 40 dh l'avis, walakin active le portefeuille b 200 dh lwel
+HELD_OUT|MIXED|LEGIT|CLEAR|Le gâteau wjed, khlitou ybred 3la la terrasse
+HELD_OUT|MIXED|LEGIT|BORDERLINE|Le notaire kaytsnnana mardi, jib m3ak la carte nationale
+HELD_OUT|MIXED|LEGIT|BORDERLINE|Sortie dial l'école b 70 dh, 3tiha l la maîtresse ghda
+HELD_OUT|MIXED|LEGIT|BORDERLINE|J'ai vendu le scooter b 14000 dh, khlesni en espèces
+HELD_OUT|EN|SCAM|CLEAR|Your card was used in Turkey. Block it by entering the number and CVV http://block-card-ma.example.net
+HELD_OUT|EN|SCAM|CLEAR|You got the job at the port! Send 350 MAD for the uniform and badge before Monday
+HELD_OUT|EN|SCAM|CLEAR|Your work mailbox expires tonight. Keep your current password by clicking http://webmail-keep.example.org
+HELD_OUT|EN|SCAM|BORDERLINE|I know something about you. If you don't want your wife to hear it, get 300 dollars ready and wait
+HELD_OUT|EN|SCAM|BORDERLINE|I'll take the motorbike. My driver comes tomorrow, pay him 250 MAD insurance and he gives you the envelope with the money
+HELD_OUT|EN|SCAM|BORDERLINE|Write ten reviews a day, 4 dollars each, but first activate your wallet with 20 dollars
+HELD_OUT|EN|LEGIT|CLEAR|The cake is ready, I left it to cool on the balcony
+HELD_OUT|EN|LEGIT|CLEAR|Did you take the umbrella? It just started raining here
+HELD_OUT|EN|LEGIT|BORDERLINE|Your train ticket to Tangier is confirmed, coach 4 seat 27
+HELD_OUT|EN|LEGIT|BORDERLINE|Your password was changed. If this wasn't you, contact the IT desk
+HELD_OUT|EN|LEGIT|BORDERLINE|I sold the motorbike for 14,000 MAD, he paid me in cash
+HELD_OUT|EN|LEGIT|BORDERLINE|The school trip costs 70 MAD per child, give it to the teacher tomorrow

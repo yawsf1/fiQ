@@ -1,0 +1,135 @@
+import { Client, button, expect, heading, newPerson, someone, test, words } from './support'
+
+test('a visitor gets an answer without an account', async ({ page }) => {
+  await page.goto('/')
+  await button(page, 'a code sent by mistake').click()
+  await expect(page.getByText('Never share the code')).toBeVisible()
+})
+
+test('submit text, read the result, find it in history, send it twice, delete it', async ({ page, context }) => {
+  await newPerson(new Client(context.request))
+  const text = `${words(5)} khoya sifti liya lcode li jak daba darori`
+  await page.goto('/check')
+  for (const again of [false, true]) {
+    await page.goto('/check')
+    await page.getByLabel('What you received').fill(text)
+    await button(page, 'Check').click()
+    await expect(page).toHaveURL(/\/results\//)
+    await expect(page.getByText('This looks like a scam')).toBeVisible({ timeout: 20_000 })
+    await expect(page.getByText('Never share the code')).toBeVisible()
+    await expect(page.getByText('already checked')).toHaveCount(again ? 1 : 0)
+  }
+  await page.getByRole('link', { name: 'History' }).first().click()
+  await expect(page.getByText(text)).toHaveCount(2)
+  await page.getByText(text).first().click()
+  await button(page, 'Delete').click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Delete' }).click()
+  await expect(page).toHaveURL(/\/history/)
+  await expect(page.getByText(text)).toHaveCount(1)
+})
+
+test('the box recognises links, numbers and bank accounts', async ({ page, context }) => {
+  await newPerson(new Client(context.request))
+  await page.goto('/check')
+  const box = page.getByLabel('What you received')
+  const kind = page.getByRole('combobox', { name: 'Checking as' })
+  await box.fill('https://amana-colis.example/payer')
+  await expect(kind).toHaveText('Link')
+  await box.fill('06 00 00 00 23')
+  await expect(kind).toHaveText('Phone number')
+  await box.fill('999780000000000000001755')
+  await expect(kind).toHaveText('Bank account (RIB)')
+  await button(page, 'Check').click()
+  await expect(page.getByText(/RIB is not valid/)).toBeVisible()
+  await box.fill('999780000000000000001754')
+  await button(page, 'Check').click()
+  await expect(page.getByText(/Reported by \d+ people/)).toBeVisible({ timeout: 20_000 })
+})
+
+test('a screenshot is read, a voice note is typed by the person', async ({ page, browser }) => {
+  const { page: mine } = await someone(browser)
+  await page.setViewportSize({ width: 900, height: 420 })
+  await page.setContent(
+    '<body style="font:34px Arial;padding:30px;background:#fff;color:#000">AMANA : votre colis est bloque.<br>Payez les frais de 19 DH maintenant :<br>https://amana-suivi.example/payer<br>sinon il sera retourne.</body>',
+  )
+  const image = await page.screenshot()
+  await mine.goto('/check')
+  await mine.locator('input[type=file]').first().setInputFiles({ name: 'sms.png', mimeType: 'image/png', buffer: image })
+  await expect(mine.getByAltText('The image to check')).toBeVisible()
+  await button(mine, 'Check').click()
+  await expect(mine.getByText('This looks like a scam')).toBeVisible({ timeout: 40_000 })
+  await expect(mine.locator('blockquote').filter({ hasText: /colis/i })).toBeVisible()
+
+  // A one-second silent WAV: speech recognition needs an AI key, so fiQ asks the person instead of failing.
+  const wav = Buffer.alloc(44 + 16000)
+  wav.write('RIFF', 0)
+  wav.writeUInt32LE(36 + 16000, 4)
+  wav.write('WAVEfmt ', 8)
+  wav.writeUInt32LE(16, 16)
+  wav.writeUInt16LE(1, 20)
+  wav.writeUInt16LE(1, 22)
+  wav.writeUInt32LE(8000, 24)
+  wav.writeUInt32LE(16000, 28)
+  wav.writeUInt16LE(2, 32)
+  wav.writeUInt16LE(16, 34)
+  wav.write('data', 36)
+  wav.writeUInt32LE(16000, 40)
+  await mine.goto('/check')
+  await mine.locator('input[type=file]').nth(1).setInputFiles({ name: 'note.wav', mimeType: 'audio/wav', buffer: wav })
+  await button(mine, 'Check').click()
+  await expect(heading(mine, 'What does the voice note say?')).toBeVisible({ timeout: 20_000 })
+  await mine.getByLabel('In your words').fill('Mama ana bedelt numero, sifti liya 1500 dh daba 3afak')
+  await button(mine, 'Check').click()
+  await expect(mine.getByText('This looks like a scam')).toBeVisible({ timeout: 20_000 })
+})
+
+test('files that only pretend to be images are refused', async ({ page, context }) => {
+  await newPerson(new Client(context.request))
+  await page.goto('/check')
+  await page
+    .locator('input[type=file]')
+    .first()
+    .setInputFiles({ name: 'evil.png', mimeType: 'image/png', buffer: Buffer.from('<svg onload=alert(1)>') })
+  await button(page, 'Check').click()
+  await expect(page.getByRole('alert')).toBeVisible()
+  await expect(page).toHaveURL(/\/check/)
+})
+
+test('losing the connection keeps the text and says what happened', async ({ page, context }) => {
+  await newPerson(new Client(context.request))
+  await page.goto('/check')
+  await page.getByLabel('What you received').fill('A message worth keeping')
+  await page.route('**/api/v1/submissions/**', (r) => r.abort())
+  await button(page, 'Check').click()
+  await expect(page.getByText(/No connection/)).toBeVisible()
+  await expect(page.getByLabel('What you received')).toHaveValue('A message worth keeping')
+  await page.unroute('**/api/v1/submissions/**')
+  await button(page, 'Check').click()
+  await expect(page).toHaveURL(/\/results\//)
+})
+
+test('the landing page catches "send 100, take 1000" in Arabizi', async ({ page }) => {
+  await page.goto('/')
+  await page.getByLabel('The message you received').fill('siftli 100dh 9bl mn 23:00 f had site https://ldjslkjd.com/ bach takhd 1000dh')
+  await button(page, 'Is it a scam?').click()
+  await expect(page.locator('#check')).toContainText('Promises more money back than you send', { timeout: 30_000 })
+  await expect(page.locator('#check')).toContainText('Do not pay')
+})
+
+test('the navigation bar counts checks, and deleting one does not give it back', async ({ page, context }) => {
+  const client = new Client(context.request)
+  await newPerson(client)
+  await page.goto('/check')
+  await expect(page.getByRole('button', { name: /^0 of 20 checks used/ })).toBeVisible()
+  await page.getByLabel('What you received').fill('Rendez-vous demain à 10h devant la mairie avec les enfants')
+  await button(page, 'Check').click()
+  await expect(page).toHaveURL(/\/results\//)
+  const used = page.getByRole('button', { name: /^1 of 20 checks used/ })
+  await expect(used).toBeVisible()
+  await used.click()
+  await expect(page.getByText('19 checks left')).toBeVisible()
+  const id = page.url().split('/').pop()!
+  await client.ok('DELETE', `/api/v1/submissions/${id}`)
+  await page.goto('/history')
+  await expect(used).toBeVisible()
+})

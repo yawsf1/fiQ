@@ -1,0 +1,22 @@
+jenkins:
+  systemMessage: "fiQ continuous integration"
+  numExecutors: 1
+  securityRealm:
+    local: {allowsSignup: false, users: [{id: admin, password: "${JENKINS_PASSWORD}"}]}
+  authorizationStrategy:
+    loggedInUsersCanDoAnything: {allowAnonymousRead: false}
+jobs:
+  - script: >
+      pipelineJob('fiq') {
+        definition {
+          cpsScm {
+            scm {
+              git {
+                remote { url('file:///source') }
+                branch('*/main')
+              }
+            }
+            scriptPath('Jenkinsfile')
+          }
+        }
+      }

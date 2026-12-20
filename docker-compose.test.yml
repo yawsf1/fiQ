@@ -1,0 +1,18 @@
+# Throwaway infrastructure for integration tests: separate project, in-memory data, no fixed secrets shared with .env.
+name: fiq-test
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg17-bookworm
+    environment: {POSTGRES_USER: fiq, POSTGRES_PASSWORD: test-only, POSTGRES_DB: fiq, DB_SERVICE_PASSWORD: test-only}
+    command: ["postgres", "-c", "fsync=off", "-c", "shared_buffers=64MB"]
+    tmpfs: [/var/lib/postgresql/data]
+    volumes: ["./infra/postgres/init.sh:/docker-entrypoint-initdb.d/init.sh:ro"]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U fiq -d fiq"], interval: 1s, retries: 40}
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "", "--requirepass", "test-only"]
+    healthcheck: {test: ["CMD", "redis-cli", "-a", "test-only", "ping"], interval: 1s, retries: 30}
+  rabbitmq:
+    image: rabbitmq:4.4-alpine
+    environment: {RABBITMQ_DEFAULT_USER: fiq, RABBITMQ_DEFAULT_PASS: test-only}
+    healthcheck: {test: ["CMD", "rabbitmq-diagnostics", "-q", "check_port_connectivity"], interval: 3s, timeout: 10s, retries: 30}

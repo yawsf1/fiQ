@@ -1,0 +1,17 @@
+# A second entrance for the end-to-end tests: same services and data, higher rate limits, its own port.
+# The entrance on FIQ_PORT is neither restarted nor changed.  Used by scripts/test.sh e2e.
+services:
+  gateway-e2e:
+    extends: {file: docker-compose.yml, service: gateway}
+    image: fiq/gateway
+    environment: {FIQ_RATE_LIMIT_FACTOR: "50"}
+    networks: !override {internal: {}, e2e: {aliases: [gateway]}}
+  web-e2e:
+    extends: {file: docker-compose.yml, service: web}
+    image: fiq/web
+    ports: !override ["127.0.0.1:8089:8080"]
+    networks: !override [e2e, e2e-edge]
+    depends_on: !override {gateway-e2e: {condition: service_healthy}}
+networks:
+  e2e: {internal: true}
+  e2e-edge: {}

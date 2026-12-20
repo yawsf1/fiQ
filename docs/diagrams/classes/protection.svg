@@ -1,0 +1,428 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 918 1303" width="918" height="1303"><rect width="918" height="1303" fill="#f6f9fc"/><svg x="0" y="0" width="918" height="1144"
+ viewBox="0.00 0.00 918.00 1144.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(4 1140)">
+
+<!-- ma.fiq.protection.Dto$Evidence -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="430.5,-30 430.5,-123 545.5,-123 545.5,-30 430.5,-30"/>
+<polygon fill="#e0edfd" stroke="transparent" points="431,-89.5 431,-122.5 546,-122.5 546,-89.5 431,-89.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="431,-89.5 431,-122.5 546,-122.5 546,-89.5 431,-89.5"/>
+<text text-anchor="start" x="470" y="-109.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="464.5" y="-99.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Evidence</text>
+<polygon fill="none" stroke="#9fb2cc" points="431,-29.5 431,-89.5 546,-89.5 546,-29.5 431,-29.5"/>
+<text text-anchor="start" x="437" y="-75.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: UUID</text>
+<text text-anchor="start" x="437" y="-63.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; type: EvidenceType</text>
+<text text-anchor="start" x="437" y="-51.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; detail: String</text>
+<text text-anchor="start" x="437" y="-39.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; happenedAt: Instant</text>
+</g>
+<!-- ma.fiq.protection.Dto$EvidenceType -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="723,-215 723,-296 910,-296 910,-215 723,-215"/>
+<polygon fill="#d9f1e7" stroke="transparent" points="723.5,-262.5 723.5,-295.5 910.5,-295.5 910.5,-262.5 723.5,-262.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="723.5,-262.5 723.5,-295.5 910.5,-295.5 910.5,-262.5 723.5,-262.5"/>
+<text text-anchor="start" x="800" y="-282.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«enum»</text>
+<text text-anchor="start" x="781" y="-272.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">EvidenceType</text>
+<polygon fill="none" stroke="#9fb2cc" points="723.5,-214.5 723.5,-262.5 910.5,-262.5 910.5,-214.5 723.5,-214.5"/>
+<text text-anchor="start" x="729.5" y="-248.1" font-family="Helvetica,sans-Serif" font-size="10.50">TRANSACTION, MESSAGE, PHONE</text>
+<text text-anchor="start" x="729.5" y="-236.1" font-family="Helvetica,sans-Serif" font-size="10.50">LINK, ACCOUNT, SCREENSHOT</text>
+<text text-anchor="start" x="729.5" y="-224.1" font-family="Helvetica,sans-Serif" font-size="10.50">OTHER</text>
+</g>
+<!-- ma.fiq.protection.Dto$Evidence&#45;&gt;ma.fiq.protection.Dto$EvidenceType -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M554.68,-92.57C586.89,-101.86 625.62,-115.17 658,-132.5 699.75,-154.85 741.76,-188.34 771.88,-214.73"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="554.44,-92.51 549.29,-94.17 545.77,-90.06 550.92,-88.4 554.44,-92.51"/>
+<text text-anchor="middle" x="768.88" y="-206.73" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.protection.Dto$EvidenceRequest -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="430.5,-393 430.5,-474 545.5,-474 545.5,-393 430.5,-393"/>
+<polygon fill="#e0edfd" stroke="transparent" points="431,-440.5 431,-473.5 546,-473.5 546,-440.5 431,-440.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="431,-440.5 431,-473.5 546,-473.5 546,-440.5 431,-440.5"/>
+<text text-anchor="start" x="470" y="-460.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="443" y="-450.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">EvidenceRequest</text>
+<polygon fill="none" stroke="#9fb2cc" points="431,-392.5 431,-440.5 546,-440.5 546,-392.5 431,-392.5"/>
+<text text-anchor="start" x="437" y="-426.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; type: EvidenceType</text>
+<text text-anchor="start" x="437" y="-414.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; detail: String</text>
+<text text-anchor="start" x="437" y="-402.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; happenedAt: Instant</text>
+</g>
+<!-- ma.fiq.protection.Dto$EvidenceRequest&#45;&gt;ma.fiq.protection.Dto$EvidenceType -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M554.46,-420.01C586.78,-411.81 625.67,-399.57 658,-382.5 701.33,-359.62 744.21,-323.96 774.25,-296.25"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="554.26,-420.05 550.61,-424.05 545.53,-422.21 549.18,-418.22 554.26,-420.05"/>
+<text text-anchor="middle" x="771.25" y="-299.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.protection.Dto$Inbox -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="49.5,-524 49.5,-593 203.5,-593 203.5,-524 49.5,-524"/>
+<polygon fill="#e0edfd" stroke="transparent" points="49.5,-559.5 49.5,-592.5 203.5,-592.5 203.5,-559.5 49.5,-559.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="49.5,-559.5 49.5,-592.5 203.5,-592.5 203.5,-559.5 49.5,-559.5"/>
+<text text-anchor="start" x="108" y="-579.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="111.5" y="-569.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Inbox</text>
+<polygon fill="none" stroke="#9fb2cc" points="49.5,-523.5 49.5,-559.5 203.5,-559.5 203.5,-523.5 49.5,-523.5"/>
+<text text-anchor="start" x="55.5" y="-545.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; items: List&lt;NotificationView&gt;</text>
+<text text-anchor="start" x="55.5" y="-533.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; unread: int</text>
+</g>
+<!-- ma.fiq.protection.Dto$NotificationView -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="410,-494 410,-623 566,-623 566,-494 410,-494"/>
+<polygon fill="#e0edfd" stroke="transparent" points="410,-589.5 410,-622.5 566,-622.5 566,-589.5 410,-589.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="410,-589.5 410,-622.5 566,-622.5 566,-589.5 410,-589.5"/>
+<text text-anchor="start" x="469.5" y="-609.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="445.5" y="-599.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">NotificationView</text>
+<polygon fill="none" stroke="#9fb2cc" points="410,-493.5 410,-589.5 566,-589.5 566,-493.5 410,-493.5"/>
+<text text-anchor="start" x="416" y="-575.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: UUID</text>
+<text text-anchor="start" x="416" y="-563.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; template: String</text>
+<text text-anchor="start" x="416" y="-551.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; category: String</text>
+<text text-anchor="start" x="416" y="-539.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; params: Map&lt;String, String&gt;</text>
+<text text-anchor="start" x="416" y="-527.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; link: String</text>
+<text text-anchor="start" x="416" y="-515.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; read: boolean</text>
+<text text-anchor="start" x="416" y="-503.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; at: Instant</text>
+</g>
+<!-- ma.fiq.protection.Dto$Inbox&#45;&gt;ma.fiq.protection.Dto$NotificationView -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M212.8,-558.5C272.64,-558.5 352,-558.5 409.94,-558.5"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="212.74,-558.5 208.24,-561.5 203.74,-558.5 208.24,-555.5 212.74,-558.5"/>
+<text text-anchor="middle" x="407.94" y="-550.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">*</text>
+</g>
+<!-- ma.fiq.protection.Dto$IncidentRequest -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="68.5,-274 68.5,-367 184.5,-367 184.5,-274 68.5,-274"/>
+<polygon fill="#e0edfd" stroke="transparent" points="68.5,-333.5 68.5,-366.5 184.5,-366.5 184.5,-333.5 68.5,-333.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="68.5,-333.5 68.5,-366.5 184.5,-366.5 184.5,-333.5 68.5,-333.5"/>
+<text text-anchor="start" x="108" y="-353.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="84" y="-343.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">IncidentRequest</text>
+<polygon fill="none" stroke="#9fb2cc" points="68.5,-273.5 68.5,-333.5 184.5,-333.5 184.5,-273.5 68.5,-273.5"/>
+<text text-anchor="start" x="74.5" y="-319.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; scenario: Scenario</text>
+<text text-anchor="start" x="74.5" y="-307.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; occurredAt: Instant</text>
+<text text-anchor="start" x="74.5" y="-295.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; amountMad: Integer</text>
+<text text-anchor="start" x="74.5" y="-283.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; submissionId: UUID</text>
+</g>
+<!-- ma.fiq.protection.Dto$Scenario -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="318,-268 318,-373 658,-373 658,-268 318,-268"/>
+<polygon fill="#d9f1e7" stroke="transparent" points="318,-339.5 318,-372.5 658,-372.5 658,-339.5 318,-339.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="318,-339.5 318,-372.5 658,-372.5 658,-339.5 318,-339.5"/>
+<text text-anchor="start" x="471" y="-359.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«enum»</text>
+<text text-anchor="start" x="465" y="-349.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Scenario</text>
+<polygon fill="none" stroke="#9fb2cc" points="318,-291.5 318,-339.5 658,-339.5 658,-291.5 318,-291.5"/>
+<text text-anchor="start" x="324" y="-325.1" font-family="Helvetica,sans-Serif" font-size="10.50">MONEY_SENT, BANK_DETAILS_SHARED, CODE_SHARED</text>
+<text text-anchor="start" x="324" y="-313.1" font-family="Helvetica,sans-Serif" font-size="10.50">LINK_OPENED, FILE_DOWNLOADED, PERSONAL_DATA_SHARED</text>
+<text text-anchor="start" x="324" y="-301.1" font-family="Helvetica,sans-Serif" font-size="10.50">CONTACTED_SUSPECT</text>
+<polygon fill="none" stroke="#9fb2cc" points="318,-267.5 318,-291.5 658,-291.5 658,-267.5 318,-267.5"/>
+<text text-anchor="start" x="324" y="-277.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ steps: List&lt;String&gt;</text>
+</g>
+<!-- ma.fiq.protection.Dto$IncidentRequest&#45;&gt;ma.fiq.protection.Dto$Scenario -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M194.01,-320.5C229.03,-320.5 273.73,-320.5 317.61,-320.5"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="193.86,-320.5 189.36,-323.5 184.86,-320.5 189.36,-317.5 193.86,-320.5"/>
+<text text-anchor="middle" x="314.61" y="-312.5" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.protection.Dto$IncidentSummary -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="72.5,-387 72.5,-504 180.5,-504 180.5,-387 72.5,-387"/>
+<polygon fill="#e0edfd" stroke="transparent" points="72.5,-470.5 72.5,-503.5 180.5,-503.5 180.5,-470.5 72.5,-470.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="72.5,-470.5 72.5,-503.5 180.5,-503.5 180.5,-470.5 72.5,-470.5"/>
+<text text-anchor="start" x="108" y="-490.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="81.5" y="-480.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">IncidentSummary</text>
+<polygon fill="none" stroke="#9fb2cc" points="72.5,-386.5 72.5,-470.5 180.5,-470.5 180.5,-386.5 72.5,-386.5"/>
+<text text-anchor="start" x="78.5" y="-456.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: UUID</text>
+<text text-anchor="start" x="78.5" y="-444.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; scenario: Scenario</text>
+<text text-anchor="start" x="78.5" y="-432.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; status: String</text>
+<text text-anchor="start" x="78.5" y="-420.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; stepsDone: int</text>
+<text text-anchor="start" x="78.5" y="-408.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; stepsTotal: int</text>
+<text text-anchor="start" x="78.5" y="-396.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; createdAt: Instant</text>
+</g>
+<!-- ma.fiq.protection.Dto$IncidentSummary&#45;&gt;ma.fiq.protection.Dto$Scenario -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M189.2,-424.05C229.6,-410 284.26,-390.99 335.73,-373.1"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="189.05,-424.1 185.78,-428.41 180.55,-427.06 183.81,-422.74 189.05,-424.1"/>
+<text text-anchor="middle" x="332.73" y="-376.1" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.protection.Dto$IncidentView -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="56.5,0 56.5,-165 196.5,-165 196.5,0 56.5,0"/>
+<polygon fill="#e0edfd" stroke="transparent" points="56.5,-131.5 56.5,-164.5 196.5,-164.5 196.5,-131.5 56.5,-131.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="56.5,-131.5 56.5,-164.5 196.5,-164.5 196.5,-131.5 56.5,-131.5"/>
+<text text-anchor="start" x="108" y="-151.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="93" y="-141.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">IncidentView</text>
+<polygon fill="none" stroke="#9fb2cc" points="56.5,0.5 56.5,-131.5 196.5,-131.5 196.5,0.5 56.5,0.5"/>
+<text text-anchor="start" x="62.5" y="-117.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: UUID</text>
+<text text-anchor="start" x="62.5" y="-105.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; scenario: Scenario</text>
+<text text-anchor="start" x="62.5" y="-93.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; status: String</text>
+<text text-anchor="start" x="62.5" y="-81.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; occurredAt: Instant</text>
+<text text-anchor="start" x="62.5" y="-69.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; amountMad: Integer</text>
+<text text-anchor="start" x="62.5" y="-57.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; notes: String</text>
+<text text-anchor="start" x="62.5" y="-45.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; submissionId: UUID</text>
+<text text-anchor="start" x="62.5" y="-33.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; steps: List&lt;Step&gt;</text>
+<text text-anchor="start" x="62.5" y="-21.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; evidence: List&lt;Evidence&gt;</text>
+<text text-anchor="start" x="62.5" y="-9.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; createdAt: Instant</text>
+</g>
+<!-- ma.fiq.protection.Dto$IncidentView&#45;&gt;ma.fiq.protection.Dto$Evidence -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M206.17,-81.19C273.87,-80.06 369.91,-78.45 430.31,-77.45"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="205.81,-81.19 201.36,-84.27 196.82,-81.34 201.26,-78.27 205.81,-81.19"/>
+<text text-anchor="middle" x="428.31" y="-69.45" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">*</text>
+</g>
+<!-- ma.fiq.protection.Dto$IncidentView&#45;&gt;ma.fiq.protection.Dto$Scenario -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M204.31,-133.65C221.06,-146.19 238.19,-160.16 253,-174.5 286.65,-207.1 280.19,-229.83 318,-257.5 322.93,-261.11 328.09,-264.53 333.41,-267.77"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="203.88,-133.34 198.48,-133.08 196.65,-127.99 202.05,-128.25 203.88,-133.34"/>
+<text text-anchor="middle" x="330.41" y="-259.77" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.protection.Dto$Step -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="441,-143 441,-248 535,-248 535,-143 441,-143"/>
+<polygon fill="#e0edfd" stroke="transparent" points="441,-214.5 441,-247.5 535,-247.5 535,-214.5 441,-214.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="441,-214.5 441,-247.5 535,-247.5 535,-214.5 441,-214.5"/>
+<text text-anchor="start" x="469.5" y="-234.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="476" y="-224.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Step</text>
+<polygon fill="none" stroke="#9fb2cc" points="441,-142.5 441,-214.5 535,-214.5 535,-142.5 441,-142.5"/>
+<text text-anchor="start" x="447" y="-200.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; code: String</text>
+<text text-anchor="start" x="447" y="-188.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; title: String</text>
+<text text-anchor="start" x="447" y="-176.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; detail: String</text>
+<text text-anchor="start" x="447" y="-164.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; urgent: boolean</text>
+<text text-anchor="start" x="447" y="-152.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; done: boolean</text>
+</g>
+<!-- ma.fiq.protection.Dto$IncidentView&#45;&gt;ma.fiq.protection.Dto$Step -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M205.4,-106.99C277.17,-129.55 381.28,-162.27 440.74,-180.96"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="205.4,-106.99 200.21,-108.5 196.82,-104.29 202.01,-102.77 205.4,-106.99"/>
+<text text-anchor="middle" x="438.74" y="-172.96" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">*</text>
+</g>
+<!-- ma.fiq.protection.Dto$PlanPreview -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="72.5,-185 72.5,-254 180.5,-254 180.5,-185 72.5,-185"/>
+<polygon fill="#e0edfd" stroke="transparent" points="72.5,-220.5 72.5,-253.5 180.5,-253.5 180.5,-220.5 72.5,-220.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="72.5,-220.5 72.5,-253.5 180.5,-253.5 180.5,-220.5 72.5,-220.5"/>
+<text text-anchor="start" x="108" y="-240.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="95" y="-230.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">PlanPreview</text>
+<polygon fill="none" stroke="#9fb2cc" points="72.5,-184.5 72.5,-220.5 180.5,-220.5 180.5,-184.5 72.5,-184.5"/>
+<text text-anchor="start" x="78.5" y="-206.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; scenario: Scenario</text>
+<text text-anchor="start" x="78.5" y="-194.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; steps: List&lt;Step&gt;</text>
+</g>
+<!-- ma.fiq.protection.Dto$PlanPreview&#45;&gt;ma.fiq.protection.Dto$Scenario -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M189.38,-236.89C225.11,-246.92 271.96,-260.08 317.87,-272.98"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="189.21,-236.84 184.07,-238.51 180.55,-234.4 185.69,-232.73 189.21,-236.84"/>
+<text text-anchor="middle" x="314.87" y="-264.98" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.protection.Dto$PlanPreview&#45;&gt;ma.fiq.protection.Dto$Step -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M189.91,-215.33C261.44,-210.56 377.01,-202.84 440.88,-198.58"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="189.53,-215.36 185.24,-218.65 180.55,-215.96 184.84,-212.67 189.53,-215.36"/>
+<text text-anchor="middle" x="438.88" y="-190.58" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">*</text>
+</g>
+<!-- ma.fiq.protection.IncidentService -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="336.5,-923 336.5,-1136 639.5,-1136 639.5,-923 336.5,-923"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="337,-1109.5 337,-1135.5 640,-1135.5 640,-1109.5 337,-1109.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="337,-1109.5 337,-1135.5 640,-1135.5 640,-1109.5 337,-1109.5"/>
+<text text-anchor="start" x="448.5" y="-1121.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">IncidentService</text>
+<polygon fill="none" stroke="#9fb2cc" points="337,-1066.5 337,-1109.5 640,-1109.5 640,-1066.5 337,-1066.5"/>
+<text text-anchor="start" x="343" y="-1096.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; URGENT: Set&lt;String&gt;</text>
+<text text-anchor="start" x="343" y="-1085.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; jdbc: JdbcClient</text>
+<text text-anchor="start" x="343" y="-1075.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; messages: MessageSource</text>
+<polygon fill="none" stroke="#9fb2cc" points="337,-922.5 337,-1066.5 640,-1066.5 640,-922.5 337,-922.5"/>
+<text text-anchor="start" x="343" y="-1052.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ preview(Scenario): PlanPreview</text>
+<text text-anchor="start" x="343" y="-1040.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ create(UUID, IncidentRequest): IncidentView</text>
+<text text-anchor="start" x="343" y="-1028.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ list(UUID): List&lt;IncidentSummary&gt;</text>
+<text text-anchor="start" x="343" y="-1016.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ get(UUID, UUID): IncidentView</text>
+<text text-anchor="start" x="343" y="-1004.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ update(UUID, UUID, IncidentUpdate): IncidentView</text>
+<text text-anchor="start" x="343" y="-992.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ step(UUID, UUID, String, boolean): IncidentView</text>
+<text text-anchor="start" x="343" y="-980.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ status(UUID, UUID, boolean): IncidentView</text>
+<text text-anchor="start" x="343" y="-968.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ addEvidence(UUID, UUID, EvidenceRequest): IncidentView</text>
+<text text-anchor="start" x="343" y="-956.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ removeEvidence(UUID, UUID, UUID): IncidentView</text>
+<text text-anchor="start" x="343" y="-944.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ delete(UUID, UUID): void</text>
+<text text-anchor="start" x="343" y="-932.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ summary(UUID, String, UUID): String</text>
+</g>
+<!-- ma.fiq.protection.NotificationListener -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="42,-662.5 42,-748.5 211,-748.5 211,-662.5 42,-662.5"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="42.5,-722.5 42.5,-748.5 211.5,-748.5 211.5,-722.5 42.5,-722.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="42.5,-722.5 42.5,-748.5 211.5,-748.5 211.5,-722.5 42.5,-722.5"/>
+<text text-anchor="start" x="75.5" y="-734.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">NotificationListener</text>
+<polygon fill="none" stroke="#9fb2cc" points="42.5,-686.5 42.5,-722.5 211.5,-722.5 211.5,-686.5 42.5,-686.5"/>
+<text text-anchor="start" x="48.5" y="-708.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; inbox: Inbox</text>
+<text text-anchor="start" x="48.5" y="-696.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; notifications: NotificationService</text>
+<polygon fill="none" stroke="#9fb2cc" points="42.5,-662.5 42.5,-686.5 211.5,-686.5 211.5,-662.5 42.5,-662.5"/>
+<text text-anchor="start" x="48.5" y="-672.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ notify(Message): void</text>
+</g>
+<!-- ma.fiq.protection.NotificationService -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="402.5,-699.5 402.5,-903.5 573.5,-903.5 573.5,-699.5 402.5,-699.5"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="403,-877.5 403,-903.5 574,-903.5 574,-877.5 403,-877.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="403,-877.5 403,-903.5 574,-903.5 574,-877.5 403,-877.5"/>
+<text text-anchor="start" x="439.5" y="-889.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">NotificationService</text>
+<polygon fill="none" stroke="#9fb2cc" points="403,-771.5 403,-877.5 574,-877.5 574,-771.5 403,-771.5"/>
+<text text-anchor="start" x="409" y="-864.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; log: Logger</text>
+<text text-anchor="start" x="409" y="-853.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; jdbc: JdbcClient</text>
+<text text-anchor="start" x="409" y="-843.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; json: JsonMapper</text>
+<text text-anchor="start" x="409" y="-832.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; messages: MessageSource</text>
+<text text-anchor="start" x="409" y="-822.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; appUrl: String</text>
+<text text-anchor="start" x="409" y="-811.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: Channel</text>
+<text text-anchor="start" x="409" y="-801.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; SLOT: Pattern</text>
+<text text-anchor="start" x="409" y="-790.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; TEMPLATE: String</text>
+<text text-anchor="start" x="409" y="-780.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; ROOSTER: ClassPathResource</text>
+<polygon fill="none" stroke="#9fb2cc" points="403,-699.5 403,-771.5 574,-771.5 574,-699.5 403,-699.5"/>
+<text text-anchor="start" x="409" y="-757.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ deliver(Notify): void</text>
+<text text-anchor="start" x="409" y="-745.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ inbox(UUID): Inbox</text>
+<text text-anchor="start" x="409" y="-733.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ unread(UUID): int</text>
+<text text-anchor="start" x="409" y="-721.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ read(UUID, UUID): void</text>
+<text text-anchor="start" x="409" y="-709.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ readAll(UUID): void</text>
+</g>
+<!-- ma.fiq.protection.NotificationListener&#45;&gt;ma.fiq.protection.NotificationService -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M211.33,-727.89C266.34,-742.57 338.28,-761.79 394.88,-776.9"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="402.41,-778.91 394.29,-780.24 398.76,-778.04 395.14,-777.07 395.16,-776.98 395.19,-776.88 398.81,-777.85 396.04,-773.72 402.41,-778.91 402.41,-778.91"/>
+<text text-anchor="middle" x="399.41" y="-770.91" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.common.events.Inbox -->
+<g class="node">
+
+<polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="533,-679.5 443,-679.5 443,-643.5 533,-643.5 533,-679.5"/>
+<text text-anchor="middle" x="488" y="-659.1" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::Inbox</text>
+</g>
+<!-- ma.fiq.protection.NotificationListener&#45;&gt;ma.fiq.common.events.Inbox -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M211.33,-695.24C280.63,-686.76 376.83,-674.98 435.34,-667.82"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="442.99,-666.89 435.95,-671.15 439.28,-667.44 435.56,-667.9 435.54,-667.8 435.53,-667.7 439.25,-667.24 435.13,-664.45 442.99,-666.89 442.99,-666.89"/>
+<text text-anchor="middle" x="439.99" y="-658.89" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.protection.NotificationService$Channel -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="748,-773 748,-830 885,-830 885,-773 748,-773"/>
+<polygon fill="#ffc247" stroke="transparent" points="748.5,-796.5 748.5,-829.5 885.5,-829.5 885.5,-796.5 748.5,-796.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="748.5,-796.5 748.5,-829.5 885.5,-829.5 885.5,-796.5 748.5,-796.5"/>
+<text text-anchor="start" x="794" y="-816.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«interface»</text>
+<text text-anchor="start" x="795.5" y="-806.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Channel</text>
+<polygon fill="none" stroke="#9fb2cc" points="748.5,-772.5 748.5,-796.5 885.5,-796.5 885.5,-772.5 748.5,-772.5"/>
+<text text-anchor="start" x="754.5" y="-782.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ send(Notify, String): void</text>
+</g>
+<!-- ma.fiq.protection.NotificationService&#45;&gt;ma.fiq.protection.NotificationService$Channel -->
+<g class="edge">
+
+<path fill="none" stroke="#9fb2cc" d="M579.6,-801.5C632.86,-801.5 699.08,-801.5 747.79,-801.5"/>
+<ellipse fill="none" stroke="#9fb2cc" cx="576.51" cy="-801.5" rx="3" ry="3"/>
+</g>
+<!-- ma.fiq.protection.ProtectionController -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="0,-857.5 0,-1111.5 253,-1111.5 253,-857.5 0,-857.5"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="0.5,-1085.5 0.5,-1111.5 253.5,-1111.5 253.5,-1085.5 0.5,-1085.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="0.5,-1085.5 0.5,-1111.5 253.5,-1111.5 253.5,-1085.5 0.5,-1085.5"/>
+<text text-anchor="start" x="74.5" y="-1097.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">ProtectionController</text>
+<polygon fill="none" stroke="#9fb2cc" points="0.5,-1049.5 0.5,-1085.5 253.5,-1085.5 253.5,-1049.5 0.5,-1049.5"/>
+<text text-anchor="start" x="6.5" y="-1071.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; incidents: IncidentService</text>
+<text text-anchor="start" x="6.5" y="-1059.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; notifications: NotificationService</text>
+<polygon fill="none" stroke="#9fb2cc" points="0.5,-857.5 0.5,-1049.5 253.5,-1049.5 253.5,-857.5 0.5,-857.5"/>
+<text text-anchor="start" x="6.5" y="-1035.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ preview(Scenario): PlanPreview</text>
+<text text-anchor="start" x="6.5" y="-1023.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ list(): List&lt;IncidentSummary&gt;</text>
+<text text-anchor="start" x="6.5" y="-1011.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ create(IncidentRequest): IncidentView</text>
+<text text-anchor="start" x="6.5" y="-999.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ get(UUID): IncidentView</text>
+<text text-anchor="start" x="6.5" y="-987.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ update(UUID, IncidentUpdate): IncidentView</text>
+<text text-anchor="start" x="6.5" y="-975.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ delete(UUID): void</text>
+<text text-anchor="start" x="6.5" y="-963.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ step(UUID, String, StepRequest): IncidentView</text>
+<text text-anchor="start" x="6.5" y="-951.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ resolve(UUID): IncidentView</text>
+<text text-anchor="start" x="6.5" y="-939.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ reopen(UUID): IncidentView</text>
+<text text-anchor="start" x="6.5" y="-927.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ evidence(UUID, EvidenceRequest): IncidentView</text>
+<text text-anchor="start" x="6.5" y="-915.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ removeEvidence(UUID, UUID): IncidentView</text>
+<text text-anchor="start" x="6.5" y="-903.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ summary(UUID): ResponseEntity&lt;String&gt;</text>
+<text text-anchor="start" x="6.5" y="-891.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ inbox(): Inbox</text>
+<text text-anchor="start" x="6.5" y="-879.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ read(UUID): void</text>
+<text text-anchor="start" x="6.5" y="-867.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ readAll(): void</text>
+</g>
+<!-- ma.fiq.protection.ProtectionController&#45;&gt;ma.fiq.protection.IncidentService -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M253.24,-1000.24C277.65,-1003.3 303.54,-1006.54 328.84,-1009.7"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="336.32,-1010.64 328.46,-1013.06 332.58,-1010.27 328.86,-1009.81 328.88,-1009.71 328.89,-1009.61 332.61,-1010.07 329.3,-1006.36 336.32,-1010.64 336.32,-1010.64"/>
+<text text-anchor="middle" x="333.32" y="-1002.64" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.protection.ProtectionController&#45;&gt;ma.fiq.protection.NotificationService -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M253.24,-920.5C300.04,-896.67 352.22,-870.11 395.39,-848.13"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="402.24,-844.65 397.09,-851.06 398.94,-846.44 395.6,-848.14 395.56,-848.05 395.51,-847.96 398.85,-846.26 394.03,-845.04 402.24,-844.65 402.24,-844.65"/>
+<text text-anchor="middle" x="399.24" y="-836.65" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+</g>
+</svg>
+<text x="8" y="1188" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#0c1c36">Types sans relation directe (requêtes, réponses, démarrage)</text><svg x="0" y="1204" width="637" height="89"
+ viewBox="0.00 0.00 637.00 89.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(4 85)">
+
+<!-- ma.fiq.protection.Dto$IncidentUpdate -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="270,0 270,-81 386,-81 386,0 270,0"/>
+<polygon fill="#e0edfd" stroke="transparent" points="270,-47.5 270,-80.5 386,-80.5 386,-47.5 270,-47.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="270,-47.5 270,-80.5 386,-80.5 386,-47.5 270,-47.5"/>
+<text text-anchor="start" x="309.5" y="-67.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="288.5" y="-57.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">IncidentUpdate</text>
+<polygon fill="none" stroke="#9fb2cc" points="270,0.5 270,-47.5 386,-47.5 386,0.5 270,0.5"/>
+<text text-anchor="start" x="276" y="-33.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; occurredAt: Instant</text>
+<text text-anchor="start" x="276" y="-21.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; amountMad: Integer</text>
+<text text-anchor="start" x="276" y="-9.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; notes: String</text>
+</g>
+<!-- ma.fiq.protection.ProtectionConfig -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="0,-19 0,-81 256,-81 256,-19 0,-19"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="0,-55 0,-81 256,-81 256,-55 0,-55"/>
+<polygon fill="none" stroke="#9fb2cc" points="0,-55 0,-81 256,-81 256,-55 0,-55"/>
+<text text-anchor="start" x="84" y="-66.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">ProtectionConfig</text>
+<polygon fill="none" stroke="#9fb2cc" points="0,-19 0,-55 256,-55 256,-19 0,-19"/>
+<text text-anchor="start" x="6" y="-40.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ notificationQueue(): Declarables</text>
+<text text-anchor="start" x="6" y="-28.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ demoNotifications(JdbcClient): ApplicationRunner</text>
+</g>
+<!-- ma.fiq.protection.Dto$StepRequest -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="541,-24 541,-81 629,-81 629,-24 541,-24"/>
+<polygon fill="#e0edfd" stroke="transparent" points="541,-47.5 541,-80.5 629,-80.5 629,-47.5 541,-47.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="541,-47.5 541,-80.5 629,-80.5 629,-47.5 541,-47.5"/>
+<text text-anchor="start" x="566.5" y="-67.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="551.5" y="-57.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">StepRequest</text>
+<polygon fill="none" stroke="#9fb2cc" points="541,-23.5 541,-47.5 629,-47.5 629,-23.5 541,-23.5"/>
+<text text-anchor="start" x="547" y="-33.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; done: boolean</text>
+</g>
+<!-- ma.fiq.protection.ProtectionApplication -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="400,-31 400,-81 527,-81 527,-31 400,-31"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="400.5,-55 400.5,-81 527.5,-81 527.5,-55 400.5,-55"/>
+<polygon fill="none" stroke="#9fb2cc" points="400.5,-55 400.5,-81 527.5,-81 527.5,-55 400.5,-55"/>
+<text text-anchor="start" x="407.5" y="-66.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">ProtectionApplication</text>
+<polygon fill="none" stroke="#9fb2cc" points="400.5,-31 400.5,-55 527.5,-55 527.5,-31 400.5,-31"/>
+<text text-anchor="start" x="406.5" y="-41.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ main(String[]): void</text>
+</g>
+</g>
+</svg>
+</svg>

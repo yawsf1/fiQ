@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-parent</artifactId>
+    <version>4.2.1</version>
+    <relativePath/>
+  </parent>
+  <groupId>ma.fiq</groupId>
+  <artifactId>fiq-backend</artifactId>
+  <version>1.0.0</version>
+  <packaging>pom</packaging>
+  <modules>
+    <module>common</module>
+    <module>gateway</module>
+    <module>identity</module>
+    <module>account</module>
+    <module>submission</module>
+    <module>intelligence</module>
+    <module>trust</module>
+    <module>protection</module>
+  </modules>
+  <properties>
+    <java.version>21</java.version>
+    <skipUnit>false</skipUnit>
+    <spring-cloud.version>2026.0.1</spring-cloud.version>
+    <spring-ai.version>2.1.1</spring-ai.version>
+    <springdoc.version>3.3.0</springdoc.version>
+    <resilience4j.version>2.4.0</resilience4j.version>
+  </properties>
+  <dependencyManagement>
+    <dependencies>
+      <dependency><groupId>org.springframework.cloud</groupId><artifactId>spring-cloud-dependencies</artifactId><version>${spring-cloud.version}</version><type>pom</type><scope>import</scope></dependency>
+      <dependency><groupId>org.springframework.ai</groupId><artifactId>spring-ai-bom</artifactId><version>${spring-ai.version}</version><type>pom</type><scope>import</scope></dependency>
+      <dependency><groupId>ma.fiq</groupId><artifactId>common</artifactId><version>${project.version}</version></dependency>
+      <dependency><groupId>ma.fiq</groupId><artifactId>common</artifactId><version>${project.version}</version><type>test-jar</type></dependency>
+      <dependency><groupId>org.springdoc</groupId><artifactId>springdoc-openapi-starter-webmvc-api</artifactId><version>${springdoc.version}</version></dependency>
+      <dependency><groupId>io.github.resilience4j</groupId><artifactId>resilience4j-circuitbreaker</artifactId><version>${resilience4j.version}</version></dependency>
+      <dependency><groupId>io.github.resilience4j</groupId><artifactId>resilience4j-micrometer</artifactId><version>${resilience4j.version}</version></dependency>
+    </dependencies>
+  </dependencyManagement>
+  <dependencies>
+    <dependency><groupId>org.projectlombok</groupId><artifactId>lombok</artifactId><optional>true</optional></dependency>
+    <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-test</artifactId><scope>test</scope></dependency>
+  </dependencies>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId>
+        <configuration>
+          <parameters>true</parameters>
+          <compilerArgs><arg>-Xlint:all,-processing,-serial,-classfile,-this-escape</arg><arg>-Werror</arg></compilerArgs>
+          <annotationProcessorPaths><path><groupId>org.projectlombok</groupId><artifactId>lombok</artifactId><version>${lombok.version}</version></path></annotationProcessorPaths>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>com.diffplug.spotless</groupId><artifactId>spotless-maven-plugin</artifactId><version>3.12.0</version>
+        <configuration><java>
+          <includes><include>src/**/*.java</include></includes>
+          <removeUnusedImports/><trimTrailingWhitespace/><endWithNewline/><importOrder><order>\#,</order></importOrder>
+        </java></configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId><artifactId>maven-surefire-plugin</artifactId>
+        <configuration><skipTests>${skipUnit}</skipTests><argLine>-Xmx384m -XX:+EnableDynamicAgentLoading -XX:TieredStopAtLevel=1 -XX:+UseSerialGC</argLine></configuration>
+      </plugin>
+      <plugin>
+        <!-- *IT classes need PostgreSQL, Redis and RabbitMQ: scripts/test.sh starts them. -->
+        <groupId>org.apache.maven.plugins</groupId><artifactId>maven-failsafe-plugin</artifactId>
+        <configuration>
+          <argLine>-Xmx512m -XX:+EnableDynamicAgentLoading -XX:TieredStopAtLevel=1 -XX:+UseSerialGC</argLine>
+          <classesDirectory>${project.build.outputDirectory}</classesDirectory>
+        </configuration>
+        <executions><execution><goals><goal>integration-test</goal><goal>verify</goal></goals></execution></executions>
+      </plugin>
+    </plugins>
+  </build>
+  <profiles>
+    <profile>
+      <!-- Collects the jars of each module and writes one classpath file per service; the Dockerfile merges them,
+           so the service images share a single dependency layer. -->
+      <id>dist</id>
+      <build><plugins><plugin>
+        <groupId>org.apache.maven.plugins</groupId><artifactId>maven-dependency-plugin</artifactId>
+        <executions>
+          <execution><id>libs</id><phase>package</phase><goals><goal>copy-dependencies</goal></goals>
+            <configuration><includeScope>runtime</includeScope><excludeGroupIds>ma.fiq</excludeGroupIds><outputDirectory>${project.build.directory}/lib</outputDirectory></configuration></execution>
+          <execution><id>cp</id><phase>package</phase><goals><goal>build-classpath</goal></goals>
+            <configuration><includeScope>runtime</includeScope><excludeGroupIds>ma.fiq</excludeGroupIds><prefix>/app/lib</prefix><outputFile>${maven.multiModuleProjectDirectory}/target/dist/cp/${project.artifactId}.cp</outputFile></configuration></execution>
+        </executions>
+      </plugin></plugins></build>
+    </profile>
+  </profiles>
+</project>

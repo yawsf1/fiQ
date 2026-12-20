@@ -1,0 +1,41 @@
+server:
+  port: ${PORT:8080}
+  shutdown: graceful
+  # The bundled nginx is the only client and always overwrites X-Forwarded-*.
+  forward-headers-strategy: native
+spring:
+  application.name: gateway
+  threads.virtual.enabled: true
+  lifecycle.timeout-per-shutdown-phase: 20s
+  servlet.multipart: {max-file-size: 8MB, max-request-size: 9MB}
+  data.redis:
+    host: ${REDIS_HOST:localhost}
+    port: ${REDIS_PORT:6379}
+    password: ${REDIS_PASSWORD:}
+    timeout: 1s
+  http.clients: {connect-timeout: 2s, read-timeout: 30s}
+management:
+  endpoints.web.exposure.include: health,prometheus
+  endpoint.health: {probes.enabled: true, show-details: never}
+  tracing.sampling.probability: ${TRACING_SAMPLING:0}
+  opentelemetry.tracing.export.otlp.endpoint: ${OTLP_ENDPOINT:http://localhost:4318/v1/traces}
+  otlp.metrics.export.enabled: false
+  metrics.tags.application: gateway
+  metrics.distribution.percentiles-histogram.http.server.requests: true
+logging.structured.format.console: ${LOG_FORMAT:}
+fiq:
+  resource-server: false
+  internal-secret: ${INTERNAL_JWT_SECRET}
+  app-url: ${FIQ_APP_URL:http://localhost:8088}
+  secure-cookies: ${FIQ_SECURE_COOKIES:false}
+  rate-limit-factor: ${FIQ_RATE_LIMIT_FACTOR:1}
+  demo: ${FIQ_DEMO:false}
+  guests: ${FIQ_GUESTS:${FIQ_DEMO:false}}
+  oidc: {client-id: "${FIQ_OIDC_CLIENT_ID:}", client-secret: "${FIQ_OIDC_CLIENT_SECRET:}", issuer: "${FIQ_OIDC_ISSUER:}"}
+  services:
+    identity: ${IDENTITY_URL:http://identity:8080}
+    account: ${ACCOUNT_URL:http://account:8080}
+    submission: ${SUBMISSION_URL:http://submission:8080}
+    intelligence: ${INTELLIGENCE_URL:http://intelligence:8080}
+    trust: ${TRUST_URL:http://trust:8080}
+    protection: ${PROTECTION_URL:http://protection:8080}

@@ -1,0 +1,208 @@
+name: fiq
+
+x-service: &service
+  restart: unless-stopped
+  networks: [internal]
+  init: true
+  mem_limit: 480m
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  read_only: true
+  tmpfs: ["/tmp:size=96m"]
+  logging: {driver: json-file, options: {max-size: 5m, max-file: "2"}}
+
+x-env: &env
+  DB_HOST: postgres
+  DB_SERVICE_PASSWORD: ${DB_SERVICE_PASSWORD:?Run ./scripts/setup.sh first}
+  REDIS_HOST: redis
+  REDIS_PASSWORD: ${REDIS_PASSWORD:?}
+  RABBIT_HOST: rabbitmq
+  RABBIT_PASSWORD: ${RABBIT_PASSWORD:?}
+  INTERNAL_JWT_SECRET: ${INTERNAL_JWT_SECRET:?}
+  FIQ_PEPPER: ${FIQ_PEPPER:?}
+  FIQ_DEMO: ${FIQ_DEMO:-false}
+  FIQ_APP_URL: ${FIQ_APP_URL:-http://localhost:8088}
+  TRACING_SAMPLING: ${TRACING_SAMPLING:-0}
+  OTLP_ENDPOINT: http://jaeger:4318/v1/traces
+  LOG_FORMAT: ${LOG_FORMAT:-}
+
+x-data: &data
+  postgres: {condition: service_healthy}
+  redis: {condition: service_healthy}
+  rabbitmq: {condition: service_healthy}
+
+services:
+  web:
+    build: ./frontend
+    image: fiq/web
+    restart: unless-stopped
+    ports: ["127.0.0.1:${FIQ_PORT:-8088}:8080"]
+    networks: [edge, internal]
+    depends_on: {gateway: {condition: service_healthy}}
+    mem_limit: 64m
+    read_only: true
+    tmpfs: ["/tmp:size=32m"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck: {test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/healthz"], interval: 10s, timeout: 3s, retries: 5}
+
+  gateway:
+    <<: *service
+    build: {context: ./backend, target: service, args: {SERVICE: gateway}}
+    image: fiq/gateway
+    # "edge" gives the OIDC client a way out; the browser still only reaches nginx.
+    networks: [internal, edge]
+    environment:
+      <<: *env
+      FIQ_SECURE_COOKIES: ${FIQ_SECURE_COOKIES:-false}
+      FIQ_RATE_LIMIT_FACTOR: ${FIQ_RATE_LIMIT_FACTOR:-1}
+      FIQ_GUESTS: ${FIQ_GUESTS:-${FIQ_DEMO:-false}}
+      FIQ_OIDC_CLIENT_ID: ${FIQ_OIDC_CLIENT_ID:-}
+      FIQ_OIDC_CLIENT_SECRET: ${FIQ_OIDC_CLIENT_SECRET:-}
+      FIQ_OIDC_ISSUER: ${FIQ_OIDC_ISSUER:-}
+    depends_on: {redis: {condition: service_healthy}, identity: {condition: service_healthy}, account: {condition: service_healthy}}
+
+  identity:
+    <<: *service
+    build: {context: ./backend, target: service, args: {SERVICE: identity}}
+    image: fiq/identity
+    environment: {<<: *env, FIQ_DEMO_PASSWORD: "${FIQ_DEMO_PASSWORD:-}"}
+    depends_on: *data
+
+  account:
+    <<: *service
+    build: {context: ./backend, target: service, args: {SERVICE: account}}
+    image: fiq/account
+    environment: *env
+    depends_on: *data
+
+  submission:
+    <<: *service
+    build: {context: ./backend, target: submission}
+    image: fiq/submission
+    mem_limit: 640m
+    # The only service besides the gateway that talks to the outside: AI providers and reported links.
+    networks: [internal, edge]
+    environment:
+      <<: *env
+      AI_ENABLED: ${AI_ENABLED:-true}
+      AI_TIMEOUT: ${AI_TIMEOUT:-12s}
+      AI_QUESTIONS_PER_PERSON: ${AI_QUESTIONS_PER_PERSON:-10}
+      AI_QUESTIONS_BY_VISITORS: ${AI_QUESTIONS_BY_VISITORS:-150}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      GROQ_SPEECH_MODEL: ${GROQ_SPEECH_MODEL:-whisper-large-v3-turbo}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      OPENROUTER_MODEL: ${OPENROUTER_MODEL:-openai/gpt-oss-20b:free}
+      FIQ_FOLLOW_LINKS: ${FIQ_FOLLOW_LINKS:-true}
+      SAFE_BROWSING_API_KEY: ${SAFE_BROWSING_API_KEY:-}
+      SAFE_BROWSING_TIMEOUT: ${SAFE_BROWSING_TIMEOUT:-1500ms}
+      OMP_THREAD_LIMIT: "2"
+    depends_on: *data
+
+  intelligence:
+    <<: *service
+    build: {context: ./backend, target: service, args: {SERVICE: intelligence}}
+    image: fiq/intelligence
+    networks: [internal, edge]
+    environment:
+      <<: *env
+      EMBEDDING_BASE_URL: ${EMBEDDING_BASE_URL:-}
+      EMBEDDING_API_KEY: ${EMBEDDING_API_KEY:-}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-}
+    depends_on: *data
+
+  trust:
+    <<: *service
+    build: {context: ./backend, target: service, args: {SERVICE: trust}}
+    image: fiq/trust
+    environment: *env
+    depends_on: *data
+
+  protection:
+    <<: *service
+    build: {context: ./backend, target: service, args: {SERVICE: protection}}
+    image: fiq/protection
+    networks: [internal, edge]
+    environment:
+      <<: *env
+      MAIL_HOST: ${MAIL_HOST:-mailpit}
+      MAIL_PORT: ${MAIL_PORT:-1025}
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+      MAIL_AUTH: ${MAIL_AUTH:-false}
+      MAIL_STARTTLS: ${MAIL_STARTTLS:-false}
+      MAIL_FROM: ${MAIL_FROM:-fiQ <no-reply@fiq.test>}
+    depends_on: *data
+
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg17-bookworm
+    restart: unless-stopped
+    networks: [internal]
+    command: ["postgres", "-c", "shared_buffers=96MB", "-c", "max_connections=120", "-c", "shared_preload_libraries=pg_stat_statements"]
+    environment: {POSTGRES_USER: fiq, POSTGRES_DB: fiq, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?}", DB_SERVICE_PASSWORD: "${DB_SERVICE_PASSWORD:?}"}
+    volumes: ["postgres:/var/lib/postgresql/data", "./infra/postgres/init.sh:/docker-entrypoint-initdb.d/init.sh:ro"]
+    mem_limit: 384m
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U fiq -d fiq -h 127.0.0.1"], interval: 5s, timeout: 3s, retries: 20}
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    networks: [internal]
+    command: ["sh", "-c", "exec redis-server --requirepass \"$$REDIS_PASSWORD\" --maxmemory 96mb --maxmemory-policy volatile-lru --appendonly yes"]
+    environment: {REDIS_PASSWORD: "${REDIS_PASSWORD:?}", REDISCLI_AUTH: "${REDIS_PASSWORD:?}"}
+    volumes: ["redis:/data"]
+    mem_limit: 128m
+    healthcheck: {test: ["CMD", "redis-cli", "ping"], interval: 5s, timeout: 3s, retries: 20}
+
+  rabbitmq:
+    image: rabbitmq:4.4-alpine
+    hostname: rabbitmq
+    restart: unless-stopped
+    networks: [internal]
+    environment: {RABBITMQ_DEFAULT_USER: fiq, RABBITMQ_DEFAULT_PASS: "${RABBIT_PASSWORD:?}", RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS: "+S 2:2"}
+    volumes: ["rabbitmq:/var/lib/rabbitmq", "./infra/rabbitmq-plugins:/etc/rabbitmq/enabled_plugins:ro"]
+    mem_limit: 320m
+    healthcheck: {test: ["CMD", "rabbitmq-diagnostics", "-q", "check_port_connectivity"], interval: 15s, timeout: 10s, retries: 10, start_period: 40s}
+
+  mailpit:
+    image: axllent/mailpit:latest
+    restart: unless-stopped
+    networks: [internal, edge]
+    ports: ["127.0.0.1:${MAILPIT_PORT:-8025}:8025"]
+    environment: {MP_MAX_MESSAGES: "500"}
+    mem_limit: 64m
+
+  prometheus:
+    profiles: [monitoring]
+    image: prom/prometheus:v3.5.0
+    networks: [internal]
+    volumes: ["./infra/prometheus:/etc/prometheus:ro", "prometheus:/prometheus"]
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.retention.time=3d"]
+    mem_limit: 256m
+
+  grafana:
+    profiles: [monitoring]
+    image: grafana/grafana-oss:12.1.0
+    networks: [internal, edge]
+    ports: ["127.0.0.1:${GRAFANA_PORT:-3000}:3000"]
+    environment: {GF_SECURITY_ADMIN_PASSWORD: "${GRAFANA_PASSWORD:?}", GF_ANALYTICS_REPORTING_ENABLED: "false", GF_ANALYTICS_CHECK_FOR_UPDATES: "false"}
+    volumes: ["./infra/grafana/provisioning:/etc/grafana/provisioning:ro", "./infra/grafana/dashboards:/var/lib/grafana/dashboards:ro"]
+    mem_limit: 256m
+
+  jaeger:
+    profiles: [monitoring]
+    image: jaegertracing/jaeger:2.10.0
+    networks: [internal, edge]
+    ports: ["127.0.0.1:16686:16686"]
+    mem_limit: 256m
+
+networks:
+  edge: {}
+  internal: {internal: true}
+
+volumes:
+  postgres: {}
+  redis: {}
+  rabbitmq: {}
+  prometheus: {}

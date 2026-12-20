@@ -1,0 +1,8 @@
+spring:
+  application.name: intelligence
+  config.import: classpath:fiq-service.yml
+fiq:
+  embeddings:
+    base-url: ${EMBEDDING_BASE_URL:}
+    api-key: ${EMBEDDING_API_KEY:}
+    model: ${EMBEDDING_MODEL:}

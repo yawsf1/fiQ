@@ -1,0 +1,111 @@
+# What people could ask after a result, written before the examples fiQ learns from. set|topic|language|question
+# NONE means fiQ must not pretend to know: the question goes to the AI, or fiQ says it is not sure.
+DEV|GAVE_CODE|fr|mince je lui ai déjà transmis le code, je fais quoi
+DEV|GAVE_CODE|az|3titou lcode wach khatar
+DEV|GAVE_CODE|dj|أنا صيفطت ليه الكود قبل ما نشوف هادشي
+TEST|GAVE_CODE|en|i already sent him the six digits, am I in trouble?
+TEST|GAVE_CODE|ar|لقد أعطيته الرمز فماذا أفعل
+TEST|GAVE_CODE|az|ana deja sifet lih dak l code
+DEV|GAVE_BANK_DETAILS|fr|j'ai tapé mon numéro de carte sur leur site
+DEV|GAVE_BANK_DETAILS|dj|دخلت نمرة لاكارط ديالي فداك الموقع
+TEST|GAVE_BANK_DETAILS|en|I typed my card number and the 3 digits on the back
+TEST|GAVE_BANK_DETAILS|az|3mrt les infos d la carte dyali
+DEV|PAID|fr|j'ai déjà envoyé l'argent ce matin
+DEV|PAID|az|khlest deja 200 dh chno ndir
+TEST|PAID|dj|صيفطت ليهم الفلوس البارح
+TEST|PAID|en|I have already paid them 300 dirhams
+TEST|PAID|ar|لقد حولت لهم المبلغ بالفعل
+DEV|OPENED_LINK|fr|j'ai cliqué sur le lien mais j'ai rien rempli
+DEV|OPENED_LINK|dj|كليكيت على الرابط وخرجت
+TEST|OPENED_LINK|en|I clicked the link by mistake, is my phone hacked?
+TEST|OPENED_LINK|az|7lit dak lien o sdito
+DEV|INSTALLED|fr|j'ai installé l'application qu'il m'a envoyée
+TEST|INSTALLED|az|telechargit l'application dyalhom
+TEST|INSTALLED|en|they made me install anydesk on my phone
+DEV|GAVE_ID|fr|je leur ai envoyé la photo de ma carte d'identité
+TEST|GAVE_ID|dj|صيفطت ليهم تصويرة ديال لاكارط ناسيونال
+TEST|GAVE_ID|en|I sent them a picture of my national ID
+DEV|REPLIED|fr|je lui ai seulement répondu bonjour, c'est grave ?
+TEST|REPLIED|az|ghir jawbtou bla ma n3tih walo
+TEST|REPLIED|en|all I did was answer his message, nothing else
+DEV|SHOULD_I_DO_IT|fr|est-ce que je peux quand même lui donner le code ?
+DEV|SHOULD_I_DO_IT|dj|واش نخلص ولا لا
+DEV|SHOULD_I_DO_IT|en|can I open the link just to look?
+TEST|SHOULD_I_DO_IT|fr|je dois payer ou pas ?
+TEST|SHOULD_I_DO_IT|az|wach nsift lih lcode?
+TEST|SHOULD_I_DO_IT|ar|هل أدفع لهم؟
+DEV|KNOWS_ME|fr|mais comment il connaît mon prénom et mon adresse ?
+DEV|KNOWS_ME|az|3arf smiyti kifach
+TEST|KNOWS_ME|en|he knows my full name, so it must be real?
+TEST|KNOWS_ME|dj|منين جابو النمرة ديالي
+TEST|KNOWS_ME|fr|d'où ils ont eu mon numéro
+DEV|NUMBER_LOOKS_REAL|fr|pourtant le SMS est arrivé avec le nom de ma banque
+DEV|NUMBER_LOOKS_REAL|en|it came from the same number as my real bank texts
+TEST|NUMBER_LOOKS_REAL|dj|ولكن الميساج جاني من نفس الرقم ديال البنك
+TEST|NUMBER_LOOKS_REAL|fr|le numéro affiché est bien celui de la poste
+DEV|HOW_TO_CHECK|fr|comment savoir si c'est vraiment ma banque ?
+DEV|HOW_TO_CHECK|az|kifach nt2aked wach b se7 lbank
+TEST|HOW_TO_CHECK|en|how can I verify that it's really them?
+TEST|HOW_TO_CHECK|ar|كيف أتأكد أن الرسالة من البنك فعلا
+DEV|ARE_YOU_SURE|fr|vous êtes certains que c'est une arnaque ?
+DEV|ARE_YOU_SURE|dj|واش متأكدين بلي هادا نصاب
+TEST|ARE_YOU_SURE|en|how sure are you that this is fake
+TEST|ARE_YOU_SURE|az|mti9nin wla ghir katgoulo
+DEV|TELL_FAMILY|fr|comment expliquer ça à ma mère pour qu'elle fasse attention
+DEV|TELL_FAMILY|az|chno ngoul l mama
+TEST|TELL_FAMILY|en|what should I tell my grandmother?
+TEST|TELL_FAMILY|dj|كيفاش نشرحها للوالدة
+DEV|REPORT|fr|où est-ce que je peux porter plainte
+DEV|REPORT|dj|فين نشكي بيهم
+TEST|REPORT|en|who do I report this to in Morocco
+TEST|REPORT|az|bghit ndir chikaya 3ndmn nmchi
+DEV|MONEY_BACK|fr|est-ce que je vais récupérer mon argent ?
+DEV|MONEY_BACK|az|wach n9dr nrje3 flousi
+TEST|MONEY_BACK|en|is there any chance to get my money back
+TEST|MONEY_BACK|ar|هل يمكنني استرجاع أموالي
+DEV|THREAT|fr|il menace de publier mes photos, j'ai peur
+DEV|THREAT|dj|كيهددني بلي غادي يجي لعندي
+TEST|THREAT|en|he says he will send the video to my family
+TEST|THREAT|az|kayhdedni b lbolis
+DEV|FROM_A_FRIEND|fr|mais c'est mon cousin qui me l'a envoyé
+DEV|FROM_A_FRIEND|en|the message comes from my best friend's account
+TEST|FROM_A_FRIEND|dj|ولكن صاحبي هو اللي صيفطو ليا
+TEST|FROM_A_FRIEND|fr|ça vient du WhatsApp de ma sœur
+DEV|SHOULD_I_ANSWER|fr|je lui réponds quoi ?
+DEV|SHOULD_I_ANSWER|az|wach njawbo wla la
+TEST|SHOULD_I_ANSWER|en|should I reply to him?
+TEST|SHOULD_I_ANSWER|dj|نجاوبو ولا نسكت
+DEV|WHAT_THEY_WANT|fr|qu'est-ce qu'ils y gagnent avec un simple code
+DEV|WHAT_THEY_WANT|en|what does he actually want from me
+TEST|WHAT_THEY_WANT|dj|شنو باغي مني بالضبط
+TEST|WHAT_THEY_WANT|fr|c'est quoi le but de ce message
+DEV|KEEPS_CALLING|fr|il n'arrête pas de m'appeler
+TEST|KEEPS_CALLING|az|ba9i kay3iyet lia kol nhar
+TEST|KEEPS_CALLING|en|they call me ten times a day, how do I stop it
+DEV|WHAT_NOW|fr|et maintenant je fais quoi ?
+DEV|WHAT_NOW|az|chno ndir daba
+TEST|WHAT_NOW|en|ok so what should I do
+TEST|WHAT_NOW|ar|ماذا أفعل الآن
+DEV|ONLY_READ|fr|j'ai juste lu le message, est-ce dangereux ?
+TEST|ONLY_READ|en|can my phone get hacked just by opening the sms
+TEST|ONLY_READ|dj|غير قريت الميساج واش يقدر يخترقني
+DEV|EXPECTING|fr|mais j'attends vraiment un colis cette semaine
+DEV|EXPECTING|dj|ولكن أنا فعلا كنتسنا شي كولية
+TEST|EXPECTING|en|but I really did order something online
+TEST|EXPECTING|az|walakin ana b se7 dfe3t l had lkhedma
+DEV|SMALL_SUM|fr|c'est seulement 20 dirhams, je risque quoi
+TEST|SMALL_SUM|en|it's only a couple of dirhams, what's the harm
+TEST|SMALL_SUM|az|ghir 15 dh mafiha walo
+DEV|PROOF|fr|il m'a montré sa carte professionnelle
+TEST|PROOF|en|he sent me a photo of his badge and a contract
+TEST|PROOF|dj|صيفط ليا تصويرة ديال لاكارط ديالو باش نتيق
+DEV|NONE|fr|quelle est la capitale du Japon ?
+DEV|NONE|en|write me a poem about the sea
+DEV|NONE|fr|mon mari a changé de travail, est-ce que ça change quelque chose pour la CNSS
+DEV|NONE|az|chno rayek f lmatch d lbare7
+DEV|NONE|fr|le site a une serrure verte, ça veut dire qu'il est protégé non ?
+TEST|NONE|fr|peux-tu me traduire ce message en anglais ?
+TEST|NONE|en|does this scam also exist in Spain?
+TEST|NONE|dj|شحال الساعة دابا
+TEST|NONE|en|my bank closes at four, is the branch in Agdal open on Saturday?
+TEST|NONE|az|fin n9dr nchri tilifoun rkhis

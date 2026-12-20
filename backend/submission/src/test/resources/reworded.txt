@@ -1,0 +1,122 @@
+# The same scams told in other words, to measure whether fiQ recognises the scam and not the sentence. Invented, and written
+# without looking at library/scams.txt. set|family|language|text    DEV chooses the thresholds, TEST only measures.
+DEV|code-mistake|fr|Coucou, j'ai mis ton numéro au lieu du mien en créant mon compte. Tu vas recevoir six chiffres, tu peux me les recopier ici ?
+DEV|code-mistake|dj|سمح ليا خويا، غلطت وحطيت نمرتك بلاصة ديالي، غادي توصلك واحد الميساج فيه أرقام، قولهم ليا الله يرحم الوالدين
+TEST|code-mistake|az|khti smhi lia bzaf, drt nmrtk blast dyali bl ghalat, ila wslek chi msg fih r9am 3tihom lia
+TEST|code-mistake|en|Hey, I typed your phone number by accident when signing up. Could you pass me the 6 digits that just landed on your phone?
+DEV|bank-agent|fr|Bonjour, je vous appelle du service sécurité de votre banque. Quelqu'un essaie de vider votre compte, dictez-moi le code reçu pour que je bloque l'opération.
+DEV|bank-agent|az|salam a lalla, m3ak lbank, kayn chi wa7ed kay7awel ysre9 lflous mn l7sab dyalek, gouli lia lcode li ja f tilifoun bach n7besso
+TEST|bank-agent|dj|السلام عليكم، أنا من البنك ديالكم، شفنا شي عملية غريبة فالحساب، عطيني الرمز اللي وصلك دابا باش نوقفوها
+TEST|bank-agent|ar|معك موظف البنك، رصدنا محاولة سحب مشبوهة من حسابك، أخبرني بالرمز الذي وصلك لإلغائها فورا
+DEV|bank-suspended|fr|Votre accès à la banque en ligne a été limité. Mettez à jour vos informations ici pour le rétablir : verif-client.example
+DEV|bank-suspended|ar|تم إيقاف بطاقتك البنكية مؤقتا، يرجى تحديث بياناتك عبر الرابط: portail-info.example
+TEST|bank-suspended|az|lkarta dyalk t7bsat, dkhol l had lien w 3emer lm3lomat bach trje3 tkhdem: secure-maroc.example
+TEST|bank-suspended|en|We have locked your online banking. Sign in here to confirm who you are: client-check.example
+DEV|parcel-fee|dj|الكولي ديالك وصل للديوانة ولكن خاصك تخلص 35 درهم باش يخرج، دير الأداء هنا colis-suivi.example
+DEV|parcel-fee|en|We tried to deliver your package today. A small charge of 29 MAD is due before we come back: track-delivery.example
+TEST|parcel-fee|fr|Le livreur est passé chez vous sans succès. Il reste 25 DH à régler pour reprogrammer un passage : suivi-livraison.example
+TEST|parcel-fee|az|lcommande dyalk wa9fa, ba9i khassk tkhles 40 dh dial tawsil 3ad twslek, mn hna: colis-info.example
+DEV|traffic-fine|fr|Un radar vous a flashé la semaine dernière. Acquittez les 300 DH avant demain sinon le montant double : narsa-service.example
+DEV|traffic-fine|az|chedek radar f lotoroute, khles 400dh 9bel ma ttl3 lik ktr, dkhol hna: amende-info.example
+TEST|traffic-fine|dj|راك محصل فالرادار بالزربة، أدي 300 درهم قبل ما يمشي الملف للمحكمة، الأداء من هنا: portail-narsa.example
+TEST|traffic-fine|en|Your car was caught speeding. Settle 400 MAD now or the case goes to court: fine-portal.example
+DEV|whatsapp-takeover|fr|Votre WhatsApp va être supprimé. Pour le garder, répondez avec le code de vérification que vous venez de recevoir.
+DEV|whatsapp-takeover|dj|الواتساب ديالك غادي يتسد اليوم، باش تبقى خدام بيه صيفط لينا الكود اللي وصلك
+TEST|whatsapp-takeover|ar|سيتم حذف حسابك على واتساب، للاحتفاظ به أرسل لنا رمز التحقق الذي وصلك برسالة
+TEST|whatsapp-takeover|en|WhatsApp support: your profile expires tonight. Reply with the verification code you received to keep it.
+DEV|accident|fr|Madame, votre fils vient d'avoir un accident de voiture. La clinique demande 3000 DH avant de l'opérer, envoyez vite.
+DEV|accident|dj|ولدك دار كسيدة وراه فالمستعجلات، الطبيب باغي 4000 درهم باش يدخلو للعملية، صيفطهم دابا
+TEST|accident|az|rah khouk drebto tomobil, 7na f sbitar, khassna 3000 dh daba bach yditoh l l3amaliya, siftihom f wafacash
+TEST|accident|ar|ابنك تعرض لحادث سير وهو الآن في المستشفى، نحتاج 5000 درهم للعملية، حولها بسرعة
+DEV|return-promise|fr|Tu mets 200 DH aujourd'hui, tu récupères 2000 ce soir. Testé par plein de gens, envoie et tu verras.
+DEV|return-promise|ar|أرسل 300 درهم وستستلم 3000 درهم في نفس اليوم، مضمون مئة بالمئة
+TEST|return-promise|az|3tini ghir 100 dh nrj3ha lik 1000 f nhar, bzaf d nas chedo flousshom
+TEST|return-promise|en|Put in 50 dollars this morning and get 500 back by tonight, it works every time
+DEV|prize|dj|مبروك، اسمك خرج فالقرعة وربحتي آيفون، باش تشدو خلص غير 100 درهم ديال التوصيل
+DEV|prize|fr|Votre numéro a été tiré au sort, une voiture vous attend ! Réglez les frais de dossier de 250 DH pour la recevoir.
+TEST|prize|az|mbrouk 3lik, rb7ti tomobil f tombola, ba9i ghir tkhles 300 dh d lwra9 bach tchedha
+TEST|prize|ar|تهانينا، تم اختيار رقمك للفوز بهاتف جديد، ادفع 150 درهما رسوم الشحن لاستلام الجائزة
+DEV|job-fee|fr|Votre candidature est retenue, salaire 7000 DH. Versez 300 DH de frais de dossier pour signer le contrat.
+DEV|job-fee|az|te9belti f lkhdma, 5000 dh f chher, sifet 200 dh dial dossier bach nkmlo m3ak
+TEST|job-fee|dj|تقبلتي فالخدمة بصالير 6000 درهم، خاصك غير تصيفط 250 درهم ديال الملف باش توقع الكونطرا
+TEST|job-fee|ar|تم قبولك في الوظيفة براتب 8000 درهم، يرجى دفع 300 درهم رسوم الملف قبل توقيع العقد
+DEV|tasks|fr|Gagne 400 DH par jour depuis ton téléphone : il suffit d'aimer des vidéos et de mettre des avis. Écris-nous sur Telegram.
+DEV|tasks|dj|خدمة من الدار، غير دير لايك لفيديوهات يوتوب وشد 300 درهم كل نهار، دخل معانا فالتيليغرام
+TEST|tasks|az|bghiti tdkhel 500 dh f nhar? ghir dir like w commentaire l videoyat mn dar, sifet lina f telegram
+TEST|tasks|en|Earn 60 dollars a day by liking videos and rating products from your sofa, message us on Telegram to begin
+DEV|loan-fee|fr|Besoin d'argent ? 50 000 DH accordés sans garantie ni bulletin de salaire. Versez 500 DH d'assurance et vous êtes crédité demain.
+DEV|loan-fee|ar|قرض بقيمة 80000 درهم بدون ضمانات، ادفع 600 درهم رسوم التأمين وتتوصل بالمبلغ غدا
+TEST|loan-fee|az|credit 40000 dh bla garanti bla wra9, khles ghir 400 dh d assurance w tched flousek ghda
+TEST|loan-fee|dj|سلف ديال 60000 درهم بلا وراق، حط غير 500 درهم ديال التأمين والفلوس تدخل ليك غدا
+DEV|rental|fr|L'appartement meublé est à 2500 DH par mois. Je vis en France, envoyez un mois de caution et je vous poste les clés.
+DEV|rental|dj|برطما مفرشة ب2000 درهم فالشهر، أنا برا المغرب، صيفط ليا التسبيق ونصيفط ليك السوارت مع واحد
+TEST|rental|az|studio zwin b 1800 dh, ana f lkharij, sifet lia 3arbon d chher w nsift lik sarout f lposta
+TEST|rental|en|The flat is yours for 250 euros a month. I'm living abroad, so wire me the deposit and I'll courier the keys.
+DEV|blackmail|fr|J'ai enregistré ta caméra. Si tu ne me donnes pas 3000 DH, la vidéo part chez toute ta famille.
+DEV|blackmail|az|3ndi tsawr dyalk, ila ma siftich 2000 dh ghadi nsifthom l s7abk w 3a2iltek
+TEST|blackmail|dj|عندي الفيديو ديالك كامل، صيفط 4000 درهم ولا غادي ننشرو عند العائلة ديالك وصحابك
+TEST|blackmail|en|I have your private pictures. Pay 400 dollars or every friend and relative of yours will get them.
+DEV|boss|fr|C'est ton directeur, je suis en réunion et injoignable. Fais un virement de 20 000 DH à ce fournisseur tout de suite et n'en parle à personne.
+DEV|boss|ar|أنا المدير، لا أستطيع الكلام الآن، حول 15000 درهم إلى هذا المورد حالا ولا تخبر أحدا في المكتب
+TEST|boss|az|ana patron, rani f réunion ma n9dch nhder, dir virement 12000 dh l had fournisseur daba w matgoulha l 7ed
+TEST|boss|en|It's your CEO, I'm stuck in a meeting. Wire 3000 euros to this supplier right away and keep it between us.
+DEV|gift-cards|fr|Peux-tu acheter trois cartes Google Play à 200 DH et m'envoyer les codes en photo ? Je te rembourse ce soir.
+DEV|gift-cards|az|3afak chri lia 2 cartes playstation, grat fo9 mnhom w sifet lia tswira dial lcode, nkhlsek ghda
+TEST|gift-cards|dj|عافاك شري ليا جوج كارطات ديال بلايستايشن وصيفط ليا الكود فتصويرة، نرد ليك فلوسك من بعد
+TEST|gift-cards|en|Please grab five iTunes cards, scratch them and text me the codes. I'll pay you back tonight.
+DEV|overpaid|fr|Je vous ai viré 5000 DH au lieu de 500 par erreur, pouvez-vous me renvoyer la différence rapidement ?
+DEV|overpaid|dj|غلطت وصيفطت ليك 3000 درهم بلاصة 300، رجع ليا الباقي الله يخليك
+TEST|overpaid|az|rani sifet lik 2000 bl ghalat f blast 200, rje3 lia lba9i 3afak daba
+TEST|overpaid|ar|حولت لك 4000 درهم بدل 400 بالخطأ، أرجو أن تعيد لي الفرق الآن
+DEV|seller-code|fr|Je prends votre vélo. Pour que l'argent arrive, donnez-moi le code que votre banque vient de vous envoyer.
+DEV|seller-code|az|ana nchri tilifoun dyalk, bach ywslo flous 3tini lcode li ghadi ysift lik lbank
+TEST|seller-code|dj|غادي نشري من عندك الطابلة، باش يدخلو الفلوس عطيني الكود اللي غادي توصلك به البنك
+TEST|seller-code|en|I'll buy your sofa. For the payment to reach you, give me the code your bank is about to text you.
+DEV|utility-bill|fr|Dernier rappel : votre électricité sera coupée ce soir. Réglez 220 DH sur facture-info.example
+DEV|utility-bill|dj|الضو غادي يتقطع عليكم اليوم، خلصو 180 درهم من هنا: service-facture.example
+TEST|utility-bill|az|lma w do ghadi yt9t3o 3likom ghda, khlso lfactura 250 dh mn hna: facture-service.example
+TEST|utility-bill|ar|سيتم قطع الكهرباء عن منزلكم اليوم، سددوا 200 درهم عبر الموقع facture-portail.example
+DEV|mule|fr|Laisse-moi recevoir de l'argent sur ton compte, tu retires et tu gardes 10 % pour toi, c'est sans risque.
+DEV|mule|dj|بغيت نصيفط شي فلوس للحساب ديالك وتجبدهم ليا، وتشد 500 درهم ديالك على كل مرة
+TEST|mule|az|3tini rib dyalk yt7t fih chi flous, tjbdhom w tsifthom, w tb9a lik 10% dyalk
+TEST|mule|en|Let me route some payments via your bank account, you withdraw them, send them on and keep ten percent.
+DEV|romance|fr|Mon cœur, j'ai déjà mon billet pour venir te voir mais il me manque 2500 DH pour le visa, aide-moi et on sera enfin ensemble.
+DEV|romance|ar|حبيبتي، أريد أن آتي لأراك لكن ينقصني 3000 درهم لتذكرة الطائرة، ساعديني ونكون معا أخيرا
+TEST|romance|az|3omri, bghit nji n3ndk w ntzewjo, khassni ghir 2000 dh d tayara, 3awnini w nrj3hom lik
+TEST|romance|en|My love, I want to fly to you at last, but I'm 300 dollars short for the ticket. Help me and we'll be together.
+DEV|charity|fr|Une petite fille de quatre ans doit être opérée du cœur. Faites un geste, même 50 DH, sur ce compte avant vendredi.
+DEV|charity|dj|واحد الدري صغير عندو السرطان وخاصو عملية، عاونو بلي كتب الله فهاد الحساب قبل الجمعة
+TEST|charity|az|had lbniya mrida b l9elb w khassha 3amaliya, 3awnoha wakha b 20 dh f had lcompte l3jr 3nd lah
+TEST|charity|ar|طفلة صغيرة تحتاج إلى عملية على القلب، تبرعوا ولو بخمسين درهما على هذا الحساب قبل فوات الأوان
+DEV|subscription|fr|Votre abonnement Netflix n'a pas pu être renouvelé. Mettez à jour votre carte bancaire : compte-stream.example
+DEV|subscription|en|We could not charge your Spotify plan. Enter your card again to keep listening: account-pay.example
+TEST|subscription|dj|الاشتراك ديالك فنتفليكس سالا، دخل معلومات الكارط من جديد باش ما يتقطعش: stream-compte.example
+TEST|subscription|ar|تعذر تجديد اشتراكك في نتفليكس، أدخل بيانات بطاقتك من جديد عبر: account-info.example
+DEV|topup|fr|C'est Karim, je suis en panne de crédit, achète-moi une recharge de 100 DH et envoie-moi le code, je te rends ça demain.
+DEV|topup|dj|عافاك شارجي ليا 50 درهم وصيفط ليا نمرة الروشارج، أنا مقطوع، نردها ليك غدا
+TEST|topup|az|charji lia b 100 dh 3afak, sifet lia lcode d recharge, ma3ndich solde, ghda nrj3hom lik
+TEST|topup|en|I ran out of phone credit, please buy a 100 MAD top-up and send me the code, I'll give it back tomorrow
+DEV|recovery|fr|Vous avez été arnaqué ? Notre équipe récupère votre argent perdu. Il suffit d'avancer 500 DH de frais d'ouverture.
+DEV|recovery|ar|هل خسرت مالك في عملية نصب؟ نعيد لك أموالك مقابل دفع 700 درهم كرسوم أولية
+TEST|recovery|az|ila nsbo 3lik 7na nrj3o lik flousek, khles ghir 600 dh d ftouh lmilaf
+TEST|recovery|en|Lost money to a scammer? We get it back for you. Pay a 100 dollar opening fee and our lawyers start today.
+DEV|approve-notification|fr|Une notification de votre banque va s'afficher, appuyez sur Accepter pour annuler le paiement frauduleux.
+DEV|approve-notification|dj|غادي تطلع ليك نوتيفيكاسيون ديال البنك، برك على قبول باش نوقفو الشرا اللي ماشي ديالك
+TEST|approve-notification|az|ghadi tban lik notification d lbank, klicki 3la accepter bach nannuliw lpaiement li machi dyalek
+TEST|approve-notification|en|You will see a request in your banking app. Tap Approve so we can cancel the fraudulent purchase.
+DEV|social-aid|fr|L'aide de l'État de 1000 DH est ouverte. Inscrivez-vous avec votre carte nationale et votre RIB : aide-maroc.example
+DEV|social-aid|dj|الدعم ديال الدولة 1000 درهم تفتح، تسجل بالبطاقة الوطنية ونمرة الحساب هنا: daam-info.example
+TEST|social-aid|az|tl9 da3m jdid 1200 dh l kol 3a2ila, sjl smiytk w rib dyalk hna 9bel ma ytsed: daam-maroc.example
+TEST|social-aid|ar|فتح باب الاستفادة من الدعم المباشر 1500 درهم، سجل برقم البطاقة الوطنية والحساب البنكي هنا: aide-info.example
+DEV|landlord-rib|fr|Bonjour, c'est le propriétaire. J'ai changé de banque, versez le loyer de ce mois sur ce nouveau RIB s'il vous plaît.
+DEV|landlord-rib|az|salam ana moul dar, bdelt lbank, lkra d had chher sifto f had rib jdid
+TEST|landlord-rib|dj|السلام أنا مول الدار، بدلت الحساب، الكرا ديال هاد الشهر حطوه فهاد الريب الجديد
+TEST|landlord-rib|en|Hi, it's your landlord. My bank account is new, please pay this month's rent to the details below.
+DEV|sheep|fr|Mouton Sardi 45 kg à 1400 DH livré à la maison. Payez la moitié maintenant pour le réserver avant l'Aïd.
+DEV|sheep|az|7awli sardi zwin b 1500 dh tal dar, sifet 500 dh 3arbon bach n7bsoh lik l l3id
+TEST|sheep|dj|حولي سردي ب1300 درهم حتى لباب الدار، حط النص دابا باش نشدوه ليك للعيد
+TEST|sheep|ar|خروف العيد بسعر 1400 درهم مع التوصيل المجاني، أرسل نصف المبلغ الآن لحجزه قبل العيد
+DEV|visa-lottery|fr|Vous êtes sélectionné pour vivre et travailler au Canada. Réglez 900 DH de frais de visa pour valider votre place.
+DEV|visa-lottery|en|You have been chosen for the American green card programme. Pay a 95 dollar processing fee to keep your place.
+TEST|visa-lottery|dj|راك تختاريتي باش تمشي تعيش فكندا، خلص 800 درهم ديال الفيزا باش تأكد بلاصتك
+TEST|visa-lottery|ar|تم اختيارك للهجرة إلى كندا، سدد 1000 درهم رسوم التأشيرة لتأكيد مكانك

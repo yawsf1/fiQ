@@ -1,0 +1,540 @@
+# Ordinary messages, many of them about money, codes, parcels and banks. They teach the model what is NOT a scam.
+# Never stored in the database. Same format as scams.txt.
+
+@ real-code | NONE
+fr: ({bank} : |)(Votre code de vérification est|Code de confirmation :) {code}. Ne le (communiquez|partagez) (à personne|jamais), (même à votre banque|nous ne vous le demanderons jamais|)
+fr: {code} est votre code (WhatsApp|Google|Facebook|Glovo). Ne partagez ce code avec personne
+fr: ({bank} : |)utilisez le code {code} pour (valider votre achat de {big} DH chez Marjane|vous connecter). Valable 5 minutes
+ar: رمز التحقق الخاص بك هو {code}. (لا تشاركه مع أي شخص|لا تطلعه على أحد) (صالح لمدة 5 دقائق|)
+ar: ({bankar}: |)الرمز {code} لتأكيد عملية الأداء ب{big} درهم. لن نطلبه منك أبدا
+dj: الكود ديالك هو {code}، (ما تعطيه لحتى واحد|ما تشاركوش مع حتى شي حد)
+az: lcode dyalk howa {code}, (ma t3tih l 7ta wa7d|matcharkoch m3a 7ta wa7d)
+en: Your verification code is {code}. (Do not share it with anyone|Never share this code) (It expires in 10 minutes|)
+
+@ bank-notice | NONE
+fr: ({bank} : |)(paiement|retrait) de {big} DH (par carte|au guichet de {city}) le {day}/{month}. Solde disponible : {big}0 DH
+fr: ({bank} : |)(votre virement de|virement reçu de) {big} DH (a été exécuté|est disponible sur votre compte). (Consultez votre application|Merci de votre confiance|)
+fr: Votre (agence|conseiller) vous (rappelle|confirme) votre rendez-vous du {day}/{month} à {h}h (à l'agence de {city}|)
+fr: {bank} : l'agence (sera fermée|change d'horaires) le {day}/{month}. Vos opérations restent disponibles dans l'application
+ar: ({bankar}: |)تم (سحب|أداء) مبلغ {big} درهم ببطاقتكم يوم {day}/{month}. الرصيد المتوفر {big}0 درهم
+ar: (تم إيداع راتبكم|توصلتم بتحويل) بمبلغ {big} درهم. يمكنكم الاطلاع على الرصيد في تطبيق البنك
+ar: تنبيه من {bankar}: (لا تشاركوا|لن نطلب منكم أبدا) (الرمز السري|رمز التأكيد) عبر الهاتف أو الرسائل
+dj: (دخلات|وصلات) الخلصة ديالك، {big} درهم، تقدر تشوفها فالتطبيق ديال البنك
+az: (dekhlat|weslat) lkhelsa, chefha f l'application dial {bank}
+en: {bank}: card payment of {big} MAD at Carrefour on {day}/{month}. Available balance {big}0 MAD
+fr: Votre carte bancaire est prête, (vous pouvez la retirer à l'agence|passez la récupérer) (avec votre CIN|aux heures d'ouverture)
+fr: Votre nouvelle carte arrive à expiration en {month}/27, la nouvelle vous attend en agence
+
+@ real-delivery | NONE
+fr: (Amana : |)votre colis {code} (est arrivé à l'agence de {city}|sera livré demain entre {h}h et 18h). (Présentez votre CIN pour le retirer|Aucun paiement en ligne n'est demandé|)
+fr: (Bonjour, |)(c'est le livreur|je suis le livreur Glovo), je suis (en bas|devant la porte|à l'adresse), (vous pouvez descendre|vous êtes là) ?
+fr: Votre commande {code} a été (expédiée|livrée). (Merci pour votre achat|Suivez-la dans votre espace client|Paiement à la livraison : {big} DH)
+ar: (وصل طردكم|طلبكم رقم {code} وصل) إلى وكالة البريد ب{cityar}، (يرجى إحضار البطاقة الوطنية|يمكنكم استلامه غدا)
+dj: (السلام، |)أنا مول التوصيل، (راني حدا الدار|راني لتحت)، (واش كاين شي حد|نزل خود الكوموند) (، {big} درهم عند الاستلام|)
+dj: الطرد ديالك وصل ل{cityar}، جيب معاك لاكارط ناسيونال وخودو من لابوسط
+az: salam ana livreur, (rani 7da dar|rani lte7t), (nzel|wach kayn chi wa7d) (, {big} dh 3nd lista9bal|)
+az: lcolis dyalk wsel l {city}, jib m3ak lcin w khodo mn lagence
+en: Your parcel (arrives tomorrow|is ready at the {city} post office). Bring your ID, nothing to pay online
+
+@ friends-money | NONE
+fr: (Je t'ai fait|Je viens de te faire) un virement de {big} DH (pour les courses|pour le loyer|pour ma part), dis-moi si tu l'as reçu
+fr: (Tu me dois|N'oublie pas) {amt} DH (du resto|du taxi|pour le cadeau) (hier|de samedi|), (quand tu peux|pas pressé|on voit ça demain)
+fr: Merci pour les {amt} DH, (bien reçu|je te les rends vendredi quand on se voit)
+fr: (Le plombier|L'électricien|Le peintre) est passé, (j'ai payé|ça a coûté) {amt} DH, (tout marche|c'est réparé)
+ar: (وصلني التحويل|توصلت بالمبلغ)، (شكرا لك|بارك الله فيك)، {big} درهم
+dj: (صيفطت ليك|خليت ليك|عطيت لمحمد) {amt} درهم (ديال القهوة|ديال الكرا|اللي تسالتي ليا)، (شوف واش وصلات|قول ليا ملي توصلك)
+dj: (رد ليا|ما تنساش) {amt} درهم (ديال البارح|اللي عطيتك) (ملي نتلاقاو|ملي تكون عندك|)
+dj: شحال (خلصتي|درتي) ف(الضو|الما|الكرا) هاد الشهر؟ أنا (جاتني|خلصت) {amt} درهم
+az: (sift lik|khlit lik) {amt} dh (dial l9ahwa|dial lkra|dial lbar7), (chouf wach weslat|goul lia mli tweslek)
+az: (red lia|matnsach) {amt} dh (li tsalti mni|dial lbar7) (mli ntla9aw|mli tkoun 3ndk|nhar sebt)
+az: khlst {amt} dh f (lhanout|marjane|taxi) w (khdit|jbdt) {big} dh mn (lguichet|lbank)
+az: ch7al (khlsti|jatk) f (ddo|lkra|lma) had chher? ana {amt} dh
+mx: Merci khoya, (wslni|bien reçu) le virement dial {big} dh
+en: (I sent|Just transferred) you {amt} MAD for (dinner|the rent|the taxi), let me know when it (arrives|lands)
+en: Thanks for the {amt} MAD, I'll give it back when I see you on Friday
+
+@ family-help | NONE
+fr: (Maman|Papa), (je rentre tard|j'arrive dans 20 minutes|je suis bien arrivé), (garde-moi à manger|ne t'inquiète pas|bisous)
+fr: Maman j'ai changé de numéro, (appelle-moi quand tu peux|je passe te voir ce soir|le voici, enregistre-le)
+fr: (Ton frère|Mamie) est à l'hôpital (pour un contrôle|), (rien de grave|visite de 14h à 16h), (on y va ensemble|appelle maman)
+ar: (أمي|أبي)، (وصلت بخير|سأتأخر قليلا|أنا في الطريق)، (لا تقلق|نلتقي مساء إن شاء الله)
+dj: (ماما|با) (راني جاي|وصلت بيخير|غادي نتعطل شويا)، (خلي ليا لعشا|ما تخلعيش|نشوفكم مع العشية)
+dj: ماما هادي النمرة الجديدة ديالي، (سجليها عندك|عيطي ليا ملي تسالي|العشية نجي عندك)
+dj: (الوالدة|جدة) فالسبيطار (دارت التحاليل|خرجات مزيانة)، (الزيارة من 2 ل4|عيط ليها)
+az: mama (rani jaya|rani jay|wslt bikhir), (khelli lia l3cha|matkhafich|nchoufkom l3chiya)
+az: hadi nmrti jdida (sejelha|), (3yet lia mli tsali|ghda ndouz 3ndk)
+az: (lwalida|jedda) f sbitar (dart les analyses|khrjat mzyana), (ziyara mn 2 l 4|3yet liha)
+en: (Mum|Dad), I (landed safely|will be late), (don't wait up|see you tonight)
+
+@ daily-chat | NONE
+fr: On se (voit|retrouve) (demain|samedi|ce soir) à {h}h (devant la gare|au café|chez moi) ?
+fr: (Tu peux|Peux-tu) (m'envoyer le cours|ramener du pain|appeler le garage|me rappeler) (stp|quand tu peux|avant {h}h) ?
+fr: (Joyeux anniversaire|Aïd moubarak|Bonne année|Ramadan karim) (à toi et ta famille|mon ami|) !
+ar: (عيد مبارك|رمضان كريم|جمعة مباركة) (لكم وللعائلة|تقبل الله منا ومنكم|)
+ar: (نلتقي|موعدنا) (غدا|يوم السبت) على الساعة {h} (في المقهى|أمام المحطة|إن شاء الله)
+dj: (فين|واش) (وصلتي|كاين|جاي) ؟ (راني كنتسناك|حنا فالقهوة|جيب معاك الخبز)
+dj: (غدا|العشية|نهار السبت) (نتلاقاو|نمشيو) (للقهوة|للبحر|عند خالتي) (مع {h}|إن شاء الله|)
+dj: (عواشر مبروكة|العيد مبارك|صحة الفطور|مبروك عليكم النجاح) (عليكم وعلى العائلة|خويا|الله يفرحكم)
+dj: عافاك (صيفط ليا|عطيني) (الدرس ديال الماط|التصاور ديال العرس|النمرة ديال الطبيب|لوكاليزاسيون)
+az: (fin|wach) (wslti|jay|kayn)? (rani kantsnak|7na f l9ahwa|jib m3ak lkhobz)
+az: (ghda|l3chiya|nhar sebt) (ntla9aw|nmchiw) (l l9ahwa|l lb7er|3nd khalti) (m3a {h}|nchalah|)
+az: (3wacher mabrouka|3id mobarak|mabrouk njah) (3likom|khoya|lah yfer7kom)
+az: 3afak (sifet lia|3tini) (dars dial maths|tsawr dial l3ers|nmra dial tbib|localisation)
+az: chno (bghiti takol|derti lyoum|ban lik f lmatch) (lyoum|lbar7|)?
+mx: Salam, (réunion|cours) (m3a {h}h|ghda sbah), (matnsach|n'oublie pas) (le rapport|lpc)
+en: (Are we still on|See you) (tomorrow|on Saturday) at {h} (at the café|in front of the station)?
+en: Can you send me the (photos|notes|address) (when you can|tonight)? Thanks
+
+@ work-school | NONE
+fr: (La réunion|Le cours|L'examen) (est reporté|est déplacé) à {h}h (en salle {day}|lundi), (merci de prévenir les autres|le document est en pièce jointe)
+fr: Votre candidature (pour le poste de {job} |)a bien été reçue. (Nous reviendrons vers vous|Entretien le {day}/{month} à {h}h dans nos locaux)
+fr: (Recrutement|Nous recrutons) : {job} à {city}, CDI, expérience 2 ans. Envoyez votre CV à {mail}. (Aucun frais|Entretien sur place)
+fr: Votre salaire de {monthname} a été viré. Le bulletin de paie est dans l'espace RH
+ar: (تم تأجيل|سيبدأ) (الاجتماع|الامتحان|الدرس) (إلى الساعة {h}|يوم الاثنين)، (المرجو الحضور|شكرا لكم)
+ar: توصلنا بطلبكم لوظيفة {jobar}، المقابلة يوم {day}/{month} بمقر الشركة
+dj: (الأستاذ|المدير) قال (ما كاينش قراية غدا|الاجتماع مع {h})، (قول لصحابك|جيب معاك الوراق)
+dj: كاينة خدمة فالقهوة اللي حدانا، دوز شوف مول المحل وجيب معاك السيفي
+az: (lprof|lmodir) gal (makaynch 9raya ghda|réunion m3a {h}), (goul l s7abek|jib m3ak lwra9)
+az: kayna khdma f restaurant 7dana, douz chouf moul lma7al w jib lcv
+en: Your application was received. Interview on {day}/{month} at our {city} office, bring your CV
+en: The (meeting|exam) moves to {h} on Monday, the document is attached
+
+@ shops | NONE
+fr: {shop} : (-20%|-50%|2 achetés 1 offert) (ce week-end|jusqu'au {day}/{month}) (en magasin|dans tous nos magasins). (Stop au 3636|Venez nombreux|)
+fr: {shop} : votre commande est prête, (retrait en magasin|total {big} DH à régler sur place)
+fr: Votre forfait (a été renouvelé|arrive à échéance le {day}/{month}). (Rechargez depuis l'application|Merci de votre fidélité)
+ar: {shop}: تخفيضات (20|50) في المئة (نهاية هذا الأسبوع|إلى غاية {day}/{month}) في جميع متاجرنا
+dj: {shop} دايرين (تخفيضات|سولد) هاد السيمانة، (بغيتي نمشيو|شفت واحد السباط زوين ب{amt} درهم)
+az: {shop} dayrin (solde|promo) had simana, (nmchiw|cheft sebbat zwin b {amt} dh)
+fr: (Votre recharge de {amt} DH|Recharge de {amt} DH) a été effectuée. (Bonus valable 7 jours|Solde : {big} DH)
+en: {shop}: up to 50% off this weekend in all our stores
+
+@ selling | NONE
+fr: (Bonjour, |)(la voiture|le canapé|l'appartement) est-(il|elle) (toujours disponible|négociable) ? Je peux (passer le voir|venir) (demain|samedi)
+fr: Je vends (mon vélo|un canapé|mon PC) {big} DH, (visible à {city}|à venir chercher), (paiement en main propre|on peut l'essayer)
+fr: Appartement à louer à {city}, {big} DH par mois, visites (samedi matin|sur rendez-vous), (contrat chez l'adoul|agence agréée)
+ar: (هل السيارة ما زالت|هل الشقة ما زالت) متوفرة؟ (يمكنني زيارتها غدا|أود رؤيتها)
+dj: (واش الطوموبيل باقا|واش البرطما مازال كاينة)؟ (نقدر نجي نشوفها|شحال الثمن الأخير)
+dj: كنبيع (بيكالة|سدادر|تلاجة) ب{big} درهم، (اللي بغاها يجي يشوفها|الخلاص يد بيد)
+az: (wach tomobil ba9a|wach lappart mazal kayna)? (n9der nji nchoufha|ch7al taman lakher)
+az: kanbi3 (bikala|frigo|sdader) b {big} dh, (li bghaha yji ychoufha|lkhlas yed b yed)
+en: Is the (car|flat) still available? I can come and see it (tomorrow|on Saturday)
+
+@ official-info | NONE
+fr: (CNSS|Commune de {city}|Ministère de la Santé) : (campagne de vaccination|nouveaux horaires|inscription ouverte) (du {day} au 30/{month}|). (Renseignements au guichet|Gratuit, aucune démarche en ligne)
+fr: {util} : coupure (d'eau|d'électricité) programmée le {day}/{month} de {h}h à 17h dans votre quartier pour travaux
+fr: Votre facture (d'eau|d'électricité|internet) de {amt} DH est disponible, (échéance le {day}/{month}|payable en agence ou dans l'application)
+ar: ({util}: |)سيتم قطع (الماء|الكهرباء) يوم {day}/{month} بسبب أشغال الصيانة في حيكم
+ar: (وزارة التربية الوطنية|الجماعة): (تعلن عن بداية التسجيل|نتائج الامتحان متوفرة) (في المؤسسات|بالمقر)
+dj: غدا (الما|الضو) غادي يتقطع ف(الحومة|الدرب) من {h} حتى ل5، (عمرو القراعي|علمو الجيران)
+az: ghda (lma|ddo) ghadi yt9te3 f l7ouma mn {h} 7ta l 5, (3mro l9ra3i|goulo l jiran)
+fr: Rappel : rendez-vous à la préfecture le {day}/{month} pour votre carte nationale, apportez deux photos
+en: Planned water cut on {day}/{month} from {h} to 17:00 in your district
+
+@ health | NONE
+fr: (Dr {name}|Cabinet dentaire|Laboratoire) : (rendez-vous confirmé|vos résultats sont prêts) (le {day}/{month} à {h}h|). (Appelez le cabinet pour annuler|Apportez votre carnet)
+ar: (عيادة الدكتور {name}|المختبر): (موعدكم يوم {day}/{month}|نتائج التحاليل جاهزة)، (المرجو الحضور قبل 10 دقائق|شكرا)
+dj: (الموعد ديال الطبيب|التحاليل) (غدا مع {h}|وجدو)، (ما تنساش الدفتر|دوز جيبهم)
+az: (rendez-vous dial tbib|les analyses) (ghda m3a {h}|wjdo), (matnsach ldaftar|douz jibhom)
+en: Reminder: dentist appointment on {day}/{month} at {h}. Call us to change it
+
+@ warnings | NONE
+fr: (Attention|Méfiez-vous), (des gens se font passer pour la banque|une arnaque au colis circule|de faux SMS d'amende circulent) : ne (donnez jamais votre code|cliquez pas sur les liens)
+ar: (احذروا|تنبيه): (رسائل مزيفة تنتشر|محتالون ينتحلون صفة البنك)، لا (تعطوا الرمز لأحد|تضغطوا على الروابط)
+dj: (ردو البال|عنداكم)، كاين (ناس كيعيطو بسمية البنك|ميساجات ديال النصب)، ما (تعطيوهم حتى كود|تكليكيوش على الروابط)
+az: (reddo lbal|3ndakom), kayn (nas kay3yto b smiyt la banque|des messages dial nasb), ma (t3tiwhomch lcode|tclikiwch 3la les liens)
+en: Careful, (fake bank messages are going around|someone is sending fake parcel texts). Don't (share your code|open the link)
+
+@ travel-events | NONE
+fr: (Votre train|Votre vol) pour {city} (part à {h}h|a 10 minutes de retard). (Bon voyage|Voie {day}|)
+fr: J'ai (pris|acheté) les billets du (match|concert) (au guichet|sur le site officiel), {amt} DH (chacun|la place), on se retrouve (là-bas|à l'entrée)
+ar: (قطاركم|رحلتكم) إلى {cityar} (على الساعة {h}|متأخرة 10 دقائق)، رحلة سعيدة
+dj: خديت (التيكيات ديال الماتش|تران ديال {h}) من (لاكار|الشباك)، (نتلاقاو تما|{amt} درهم للواحد)
+az: khdit (tikiyat dial lmatch|tran dial {h}) mn (lagare|guichet), (ntla9aw temma|{amt} dh l wa7d)
+en: My train to {city} leaves at {h}, I bought the tickets at the station for {amt} MAD
+
+@ real-giving | NONE
+fr: (Merci pour votre don|Votre don de {amt} DH a bien été reçu). (Le reçu est à votre disposition au siège|L'association vous remercie)
+dj: (غدا|نهار الجمعة) كنوجدو قفة رمضان فالجمعية، (اللي بغا يعاون يجي|محتاجين المتطوعين)
+az: ghda kanwejdo 9offa dial ramadan f ljam3iya, (li bgha y3awn yji|m7tajin lmotatawi3in)
+ar: الجمعية تشكركم على حضوركم (اليوم المفتوح|حملة التبرع بالدم) يوم السبت
+fr: Don du sang samedi (à la mosquée|au centre de transfusion de {city}) de 9h à 17h, venez avec votre CIN
+
+@ savings-talk | NONE
+fr: (J'ai ouvert|Je pense ouvrir) un compte épargne (à l'agence|avec ma banque), (le taux est de 2,5%|le conseiller m'a tout expliqué)
+fr: Le crédit de la maison (est passé|a été accepté), (on signe chez le notaire mardi|la mensualité est de {big} DH)
+dj: (الكريدي ديال الدار|الكريدي ديال الطوموبيل) (داز|سالا الحمد لله)، (كنخلص|كنت كنخلص) {big} درهم فالشهر
+az: lcrédit dial dar (daz|sala), (kankhles|knt kankhles) {big} dh f chher
+fr: Tu as vu le prix (du bitcoin|de l'or) aujourd'hui ? (Incroyable|Je préfère ne pas y toucher)
+en: We finally got the mortgage, we sign at the notary on Tuesday, {big} MAD a month
+
+# More ways of saying ordinary things, each built differently.
+
+@ friends-money | NONE
+fr: J'ai avancé les {amt} DH du cadeau, tu me les donnes quand on se croise
+fr: On divise par quatre, ça fait {amt} DH par personne, je récupère tout samedi
+fr: Le loyer de ce mois est passé, j'ai gardé la quittance dans le tiroir
+fr: T'inquiète, garde les {amt} DH, tu m'avais payé le café la dernière fois
+fr: Le mécanicien a changé les freins, {big} DH avec la main d'œuvre, elle roule bien maintenant
+fr: Je passe au distributeur avant de venir, il te faut combien ?
+ar: دفعت ثمن الهدية {amt} درهم، أعطني نصيبك حين نلتقي
+ar: أصلحت السيارة ب{big} درهم وهي الآن تعمل جيدا
+ar: قسمنا المصاريف، نصيب كل واحد {amt} درهم، نجمعها يوم السبت
+ar: لا داعي أن ترد لي {amt} درهم، أنت دفعت المرة الماضية
+dj: خلصت {amt} درهم عند الحلاق وجيت
+dj: صلحت التلاجة ب{big} درهم وراها خدامة دابا مزيان
+dj: قسمناها على 4، جات {amt} درهم للراس، عطيها ليا نهار السبت
+dj: خلي عندك {amt} درهم، نتا خلصتي القهوة المرة اللي فاتت
+dj: مشيت للكيشي جبدت {big} درهم وشريت الحوايج ديال العيد
+dj: الصباغ سالا، عطيتو {big} درهم وبقا ليه {amt} نكملها ليه غدا
+az: khlst {amt} dh 3nd l7ella9 w jit
+az: sle7t tlaja b {big} dh w rah khdama daba mzyan
+az: 9smnaha 3la 4, jat {amt} dh l rass, 3tiha lia nhar sebt
+az: khelli 3ndk {amt} dh, nta khlsti l9ahwa lmerra li fatet
+az: mchit l guichet jbdt {big} dh w chrit l7wayj dial l3id
+az: ssba3 sala, 3titou {big} dh w b9a lih {amt} nkmlha lih ghda
+mx: J'ai payé l'électricien {amt} dh, matnsach tdir ta part
+en: Keep the {amt} MAD, you paid for coffee last time
+en: The mechanic fixed the brakes for {big} MAD, the car runs fine now
+en: Split four ways it's {amt} MAD each, I'll collect on Saturday
+
+@ warnings | NONE
+fr: Maman, si quelqu'un t'appelle et demande un code, raccroche tout de suite
+fr: J'ai reçu un message qui dit que j'ai gagné une voiture, c'est une arnaque évidemment, je l'ai supprimé
+fr: Ta voisine s'est fait avoir par un faux livreur, elle a perdu {big} DH, fais attention à toi
+ar: أمي، إذا اتصل بك أحد وطلب رمزا فأغلقي الهاتف
+ar: وصلتني رسالة تقول إنني ربحت سيارة، إنها خدعة طبعا وقد حذفتها
+ar: جارتنا تعرضت للنصب وخسرت {big} درهم، انتبهي
+dj: ماما إلا عيط ليك شي واحد وطلب منك الكود قطعي عليه
+dj: جاني ميساج كيقول ليا ربحتي طوموبيل، هادشي نصب، مسحتو
+dj: جارتنا نصبو عليها فـ{big} درهم، ردي البال راه بزاف ديال النصابة
+dj: ما تيقش فهاد الميساجات ديال الكادوات، كلهم نصب
+az: mama ila 3yet lik chi wa7d w tleb mnk lcode 9et3i 3lih
+az: jani message kaygoul lia rbe7ti tomobil, hadchi nasb, ms7tou
+az: jartna nsbo 3liha f {big} dh, reddi lbal rah bzaf dial nssaba
+az: mati9ch f had les messages dial lcadeauat, kolhom nasb
+en: Mum, if anyone calls asking for a code, just hang up
+en: I got a text saying I won a car, obviously a scam, I deleted it
+
+@ bank-notice | NONE
+fr: Achat de {big} DH chez Electroplanet avec votre carte finissant par 2210. Vous n'êtes pas à l'origine ? Appelez le numéro au dos de votre carte
+fr: J'ai perdu ma carte, j'ai appelé la banque et ils l'ont bloquée, la nouvelle arrive dans une semaine
+ar: ضاعت بطاقتي فاتصلت بالبنك وأوقفوها، ستصل الجديدة بعد أسبوع
+ar: كشف حسابكم لشهر {month} متوفر في التطبيق، لا نطلب منكم أي رمز
+dj: ضاعت ليا الكارط، عيطت للبنك وحبسوها، الجديدة غادي تجي من هنا لسيمانة
+dj: الكارط الجديدة واجدة فالوكالة، غدا ندوز نجيبها
+az: da3t lia la carte, 3yt l lbanka w 7bsoha, jdida ghadi tji mn hna l simana
+az: la carte jdida wajda f l'agence, ghda ndouz njibha
+en: I lost my card, called the bank and they blocked it, the new one comes next week
+en: Your statement is ready in the app. We will never ask for your password
+
+@ real-delivery | NONE
+fr: Le livreur a laissé le colis chez le gardien, j'ai payé {amt} DH à la réception
+ar: ترك عامل التوصيل الطرد عند الحارس ودفعت له {amt} درهم عند الاستلام
+dj: الليفرور خلى الكوموند عند العساس، خلصتو {amt} درهم ملي جا
+az: livreur khella lcommande 3nd l3essas, khlstou {amt} dh mli ja
+en: The courier left the parcel with the caretaker, I paid {amt} MAD cash on delivery
+
+@ health | NONE
+fr: L'opération de papa s'est bien passée, il sort lundi, on peut le voir cet après-midi
+fr: La mutuelle a remboursé {big} DH sur les lunettes, c'est déjà sur le compte
+ar: نجحت عملية أبي والحمد لله، سيخرج يوم الاثنين ويمكننا زيارته
+dj: العملية ديال الوالد دازت مزيان الحمد لله، غادي يخرج نهار الاثنين
+dj: خديت الدوا من الفرمسيان ب{amt} درهم، كل 8 سوايع حبة
+az: l3amaliya dial lwalid dazt mzyan l7amdollah, ghadi ykhrj nhar tnin
+az: khdit dwa mn lfarmasyan b {amt} dh, kol 8 swaye3 7ebba
+en: Dad's surgery went well, he comes home on Monday, we can visit this afternoon
+
+@ daily-chat | NONE
+fr: Tu me dis quand tu es en bas, je descends les sacs
+fr: C'est quoi déjà le nom du film dont tu parlais hier ?
+fr: Le bébé dort enfin, appelle plutôt vers {h}h
+ar: ما اسم الفيلم الذي تحدثت عنه أمس؟
+ar: الجو جميل اليوم، ما رأيك أن نخرج قليلا
+ar: نام الصغير أخيرا، اتصل بي بعد الساعة {h}
+dj: شنو سميتو داك الفيلم اللي هضرتي عليه البارح؟
+dj: الدري نعس عاد، عيط ليا من بعد {h}
+dj: الجو زوين اليوم، يالاه نخرجو شويا
+dj: طيبت الطاجين، ما تعطلش راه غادي يبرد
+dj: توحشتكم بزاف، سلم على كاع اللي فالدار
+az: chno smiyto dak lfilm li hdrti 3lih lbar7?
+az: dderri n3es 3ad, 3yet lia mn be3d {h}
+az: ljaw zwin lyoum, yallah nkhrjo chwiya
+az: tyebt tajine, matt3etelch rah ghadi ybred
+az: tw7chtkom bzaf, sellem 3la ga3 li f dar
+mx: Appelle-moi mli tkoun libre, 3ndi chi haja ngoul lik
+mx: Bon courage f l'examen a khti, lah ywf9ek
+en: What was the name of that film you mentioned yesterday?
+en: The baby is finally asleep, call after {h}
+
+@ work-school | NONE
+fr: Merci de rendre les badges à l'accueil avant vendredi
+fr: Le client a validé le devis de {big}0 DH, on commence lundi
+ar: وافق الزبون على العرض ب{big}0 درهم، نبدأ يوم الاثنين
+ar: المرجو إعادة الكتب إلى المكتبة قبل يوم الجمعة
+dj: الكليان وافق على الدوفي ديال {big}0 درهم، غادي نبداو نهار الاثنين
+dj: المعلمة بغات كل واحد يجيب {amt} درهم ديال الخرجة المدرسية
+az: lclient wafe9 3la devis dial {big}0 dh, ghadi nbdaw nhar tnin
+az: lmo3allima bghat kol wa7d yjib {amt} dh dial sortie
+en: The client approved the {big}0 MAD quote, we start on Monday
+
+@ selling | NONE
+fr: Je garde la table pour vous jusqu'à dimanche, venez la voir et on parle du prix sur place
+ar: أحتفظ لك بالطاولة حتى الأحد، تعال لتراها ونتفق على الثمن
+dj: خليت ليك الطبلة حتى للحد، جي شوفها ونتفاهمو على الثمن
+dj: جا واحد شاف الطوموبيل وعطاني فيها {big}0 درهم، مازال ما قررت
+az: khlit lik tabla 7ta l 7ed, ji choufha w ntfahmo 3la taman
+az: ja wa7d chaf tomobil w 3tani fiha {big}0 dh, mazal ma 9rrt
+en: I'll hold the table for you until Sunday, come and see it and we'll agree on a price
+
+@ family-help | NONE
+fr: Ton oncle a eu un petit accrochage, personne n'est blessé, il attend le constat
+ar: عمك تعرض لحادث بسيط والحمد لله لم يصب أحد
+dj: عمك دار واحد الكسيدة صغيرة، ما وقع والو الحمد لله، كيتسنى الكونسطا
+az: 3emmek dar wa7d ksida sghira, maw9e3 walo l7amdollah, kaytsenna lconstat
+en: Your uncle had a small bump with the car, nobody is hurt, he's waiting for the report
+
+@ savings-talk | NONE
+fr: Le placement proposé par ma banque donne 3 % par an, rien d'extraordinaire
+ar: عرض البنك يعطي 3 في المئة في السنة، ليس مغريا
+dj: البنك كتعطي غير 3% فالعام، خلي الفلوس فالكونط أحسن
+az: lbanka kat3ti ghir 3% f l3am, khelli lflous f lcompte 7sen
+
+# Third edition: the honest twins of the tricks above.
+
+@ warnings | NONE
+fr: (Attention|Faites attention), (un faux livreur|un faux conseiller|quelqu'un) (appelle|écrit) pour demander (un code|la carte), (ne répondez pas|raccrochez|ne donnez rien)
+fr: (Ne cliquez pas sur|Méfiez-vous de) (ce lien|le faux concours {brand}) qui circule sur WhatsApp, c'est (une arnaque|un piège)
+fr: (On m'a appelé|J'ai reçu un message) (de la part de la banque|pour un soi-disant colis), (j'ai raccroché|j'ai bloqué le numéro|je n'ai rien payé)
+fr: La (police|DGSSI|banque) (met en garde|alerte) contre des (messages|appels) qui (réclament un code|promettent des gains)
+ar: (حذرت|تحذر) (الشرطة|البنوك|السلطات) من (رسائل|مكالمات) تطلب (رمز التأكيد|معلومات البطاقة)، (لا ترسلوه لأي شخص|تجاهلوها)
+ar: (انتبهوا|احذروا)، (الرابط المنتشر|مسابقة {brand} المتداولة) على واتساب (احتيال|مزيف)، لا تفتحوه
+ar: (اتصل بي|راسلني) شخص يدعي أنه من البنك وطلب الرمز، (أغلقت الخط|لم أعطه شيئا|حظرته)
+dj: (رد بالك|ردو البال) من (داك الرابط|هاد الميساج|داك النمرة) اللي كيدور فواتساب، (راه كذوب|راه نصب|ما تحلوهش)
+dj: (رد بالك|عنداك)، (راه جا ليا|وصلني) ميساج كيقول (ربحتي|ربحت) (طوموبيل|كادو)، (هادشي غير نصب|راه نصابة|ما تجاوبهمش)
+dj: (عيطو ليا|صيفطو ليا) من البنك و(بغاو|طلبو) (الكود|لاكارط)، (ما عطيتهمش|قطعت عليهم|بلوكيتهم)
+az: (red balek|redo lbal) mn (dak lien|had lmessage|dak nmra) li kaydour f whatsapp, (rah kdoub|rah nasb|mat7elohch)
+az: (red balek|3endak), (rah ja lia|wselni) message kaygoul (rbe7ti|rb7t) (tomobil|cadeau), (hadchi ghir nasb|rah nassaba|matjawbhomch)
+az: (3yto lia|sifto lia) mn lbanka w (bghaw|telbo) (lcode|la carte), (ma3titohomch|9t3t 3lihom|bloquithom)
+mx: Attention khti, (kayn|rah kayn) un faux message dial {bank}, (matcliqich|ne clique pas) sur le lien
+en: (Careful|Be careful), someone is sending fake ({brand} gift links|bank messages) on WhatsApp. (Don't open them|Ignore them)
+en: A man called (pretending to be|claiming he was) from my bank and asked for the code. I (hung up|gave him nothing)
+
+@ household | NONE
+fr: (Il reste|J'ai laissé) (du tajine|de la soupe|du gâteau) (au frigo|sur la table), (réchauffe-le|sers-toi|garde-m'en un peu)
+fr: (Le plombier|Le menuisier|La femme de ménage) demande {amt} DH, (je le paie maintenant|tu peux t'en occuper|on paie à la fin)
+fr: (J'ai payé|J'ai réglé) (le syndic|l'électricité|l'école) {amt} DH, le reçu est (dans le tiroir|sur la table|à la maison)
+fr: (Achète|N'oublie pas d'acheter) (une recharge de 20 DH pour maman|du lait et du pain|une carte de bus), (son téléphone est vide|il n'y en a plus)
+fr: (Le code|Le code de la porte) de (l'immeuble|la résidence) a changé, c'est {h}71, (dis-le à ta mère|note-le)
+fr: (Change|Pense à changer) (le mot de passe du wifi|le mot de passe de la box), (les voisins l'utilisent|il est trop simple)
+ar: (اشتريت|أحضرت) (الأدوية|الخضر) (لوالدك|للبيت) ب {amt} درهم، (سأمر عليكم الليلة|سأتركها عند الجيران)
+ar: (رمز باب العمارة تغير|غيرنا كلمة سر الويفي)، أصبح {h}71، أخبر (أمك|أخاك)
+ar: (الجو بارد|السماء تمطر) اليوم، (خذ معطفك|لا تنس المظلة)
+dj: (الولاد نعسو|الدري ناعس)، (ما تدقش الباب|دخل بشوية) ملي تجي
+dj: (شنو|آش) (نطيبو|ناكلو) (غدا|اليوم)، (كسكس ولا طاجين|عدس ولا لوبية)؟
+dj: (الشتا كطيح|البرد بزاف)، (سوق بشوية|لبس مزيان|رد البال فالطريق)
+dj: (الكود|الكود ديال الباب) ديال (العمارة|الويفي) تبدل، ولا {h}71، (قولها لمك|سجلو عندك)
+dj: (عطي|خلي) (للعساس|لمولات الخبز|للجارة) {amt} درهم (ديال الطوموبيل|ديال الشهر|) (وقول ليها شكرا|ملي تخرج)
+dj: (مول الكوموند|الليفرور) غادي (يوصل|يدوز) (مع العشية|غدا)، خلي ليه {amt} درهم عند (الجارة|العساس)
+dj: (البلومبي|الكهربائي|النجار) (جا|دوز اليوم)، (خدا|طلب) {amt} درهم، (كلشي مزيان|باقي غادي يرجع غدا)
+dj: شري معاك (روشارج ب20 درهم|كارطة ديال طوبيس) (لماما|للدري)، (تيليفونها سالا|سالات ليه)
+az: (lwlad n3so|derri na3es), (matde99ch lbab|dkhel bchwiya) mli tji
+az: (chno|ach) (ntaybo|naklo) (ghda|lyoum), (ksksou wla tajine|3des wla loubia)?
+az: (chta katti7|lberd bzaf), (sou9 bchwiya|lbes mzyan|red lbal f tri9)
+az: lcode dial (bab l3imara|wifi) tbeddel, wella {h}71, (goulha l mok|sejlo 3ndk)
+az: (3ti|khelli) l (l3essas|ljara) {amt} dh (dial tomobil|dial chher|) (w goul liha chokran|mli tkhrej)
+az: (moul lcommande|livreur) ghadi (ywsel|ydouz) (m3a l3chiya|ghda), khelli lih {amt} dh 3nd (ljara|l3essas)
+az: (lplombier|najjar) (ja|daz) lyoum, (khda|tleb) {amt} dh, (kolchi mzyan|ba9i ghadi yrje3 ghda)
+az: (jbt|chrit) lik (dwa|lkhodra) (mn lpharmacie|mn souk) b {amt} dh, (khlli lflous 7ta l ghda|matkhlsnich)
+mx: (N'oublie pas|matnsach) (d'acheter|tchri) carte recharge 20 dh l (mama|khouya), tilifounha sala
+mx: J'ai payé (le syndic|l'école) {amt} dh lyoum, (reçu 3ndi|le reçu) f dar
+mx: Le (train|bus) m3ettel {day} minutes, (ma tzrebch|ghadi nt3ettel chwiya)
+en: The (kids are|baby is) asleep, please (don't ring the bell|come in quietly)
+en: The (plumber|painter) wants {amt} MAD, (should I pay him now|can you pay him)?
+en: The (door|wifi) code changed to {h}71, please tell (your mother|the others)
+en: (Did you watch|Have you seen) the (match|film) last night? (What a goal|I loved it)
+
+@ memberships | NONE
+fr: (Inscription|Adhésion) (au club|à la salle|au cours d'anglais) : {big} DH (pour le trimestre|par an), à payer (au secrétariat|à l'accueil|sur place)
+fr: (La caution|L'avance) de {big} DH (sera rendue|est remboursée) après (l'état des lieux|la remise des clés), (samedi à l'appartement|devant témoin)
+fr: Votre devis (pour la cuisine|pour les fenêtres) est de {big} DH, acompte de 30 % à la signature (au showroom|à l'atelier)
+fr: Les frais (de scolarité|de cantine) ({big} DH|) sont à régler (à l'administration|au guichet) avant le {day}/{month}
+fr: (Auto-école|Permis) : {big} DH (en trois fois|), première leçon (lundi|samedi) à {h}h
+ar: (تبدأ|ستبدأ) (دورة الحاسوب|حصص السباحة|دروس اللغة) يوم الاثنين، رسم التسجيل {amt} درهم يؤدى في (مكتب الجمعية|النادي)
+ar: واجبات (التمدرس|النقل المدرسي) {big} درهم، (تؤدى|الوصل متوفر) في الإدارة
+dj: (تسجلت ف|دخلت ل)(الأوطو إيكول|لاصال|الكلوب)، {big} درهم كنخلصها على (ثلاثة ديال المرات|جوج مرات)
+dj: (التسجيل ف|الواجب ديال) (المدرسة|النادي) {amt} درهم، (كتخلص تما|خلصو عند السكرتيرة)
+az: (tsejlt f|dkhelt l) (l'auto école|la salle|lclub), {big} dh kankhlsha 3la (3|2) dial lmrrat
+az: (tsjil f|lwajib dial) (lmdrassa|lclub) {amt} dh, (katkhles tema|khlso 3nd secrétaire)
+mx: Salam prof, wach n9der nkhlles les cours (f dernier séance|f lekher dial chher)? {amt} dh (déjà 3ndi|)
+en: Membership is {big} MAD a (term|year), pay at the front desk on your first day
+
+@ bank-notice | NONE
+fr: ({bank} : |)votre paiement (par carte |)de {amt} DH chez (Carrefour|Marjane|Zara) a été (accepté|refusé) le {day} à {h}h
+fr: Votre demande (de carte|de crédit|de chéquier) a été acceptée, (votre conseiller vous attend|passez signer) en agence (avec une pièce d'identité|)
+ar: تم خصم {amt} درهم من بطاقتك لدى (صيدلية|متجر) (النخيل|السلام)، الرصيد {big} درهم
+dj: (عطاني|سرفات ليا) البنك (كريدي|{big} درهم ديال الكريدي)، (غادي نخلصو|كنخلص) ف{day} شهر
+az: lbanka (3tatni|serfat lia) (credit|{big} dh dial lcredit), (ghadi nkhlso|kankhles) f {day} chher
+en: Your card payment of {amt} MAD at (Carrefour|the pharmacy) was approved
+
+@ friends-money | NONE
+fr: Je t'ai (rendu|remboursé) les {amt} DH (par virement|) (ce matin|hier), (vérifie quand tu peux|dis-moi si c'est bon)
+fr: (J'ai réglé|J'ai avancé) (internet|la facture), {amt} DH, (tu me rends la moitié|on partage) (en fin de mois|quand tu veux)
+ar: (هل يمكنك أن تقرضني|سلفني) {amt} درهم إلى (آخر الشهر|السبت)؟ (سأمر عليك مساء|أعيدها عندما نلتقي)
+dj: (سلفني|سلف ليا) {amt} درهم حتى (للسبت|لراس الشهر)، (ندوز عندك|نجي ناخدها) (للحانوت|للدار)
+az: (sellefni|sellef lia) {amt} dh 7ta (l sebt|l ras chher), (ndouz 3ndk|nji nakhodha) (l7anout|l dar)
+dj: جمعنا {big} درهم (للمرحوم|للعرس|للكادو ديال الأستاذة)، اللي بغا يزيد (يعطيها للحاج|يجيبها معاه)
+az: jme3na {big} dh (l l3ers|l cadeau dial lprof), li bgha yzid (ye3tiha l karim|yjibha m3ah)
+fr: On (a collecté|collecte) pour le cadeau de (Salma|la maîtresse), donne ta part (au bureau|à Nadia) (quand tu viens|)
+en: I paid you back the {amt} MAD this morning, (check when you can|tell me if it arrived)
+
+@ real-delivery | NONE
+fr: Votre colis est (au point relais|à l'agence) (du quartier|de {city}) jusqu'au {day}, (venez avec votre pièce d'identité|horaires 9h-18h)
+ar: سيصل (عون التوصيل|طلبكم) بين الثالثة والخامسة، الأداء (نقدا|) عند التسليم {amt} درهم
+mx: Votre colis wsel l'agence {city}, jibo m3akom la CIN (avant samedi|)
+en: The courier comes between 3 and 5, {amt} MAD in cash on delivery
+
+@ work-school | NONE
+fr: Pour l'entretien, venez (jeudi|lundi) à {h}h à notre siège avec votre CV et vos diplômes
+fr: (Le directeur|Ta responsable) demande (le rapport|les photos du chantier), (envoie-le par mail|apporte-le demain)
+fr: (Mon frère|Ma cousine) cherche du travail comme (chauffeur|comptable), si tu entends parler d'une place (dis-le-moi|préviens-moi)
+ar: (ابنك|ابنتك) (حصل|حصلت) على (أعلى نقطة|نقطة ممتازة) في (الرياضيات|العلوم)، هنيئا لكم
+dj: (المدير|الشاف) بغا (الرابور|الوراق) غدا، (صيفطو ليه فالإيميل|جيبو معاك)
+en: Your (payslip|timetable) is on the portal, (the office|reception) can print it for you
+
+@ official-info | NONE
+fr: {util} : coupure (d'eau|de courant) (jeudi|lundi) de {h}h à 17h (rue des Orangers|dans le quartier) pour travaux. Merci de votre compréhension
+ar: المرجو إحضار (صورة من البطاقة الوطنية|شهادة السكنى) إلى (المقاطعة|الجماعة) (لاستلام جواز السفر|لسحب الوثيقة)
+ar: آخر أجل لأداء (الضريبة على السيارات|الرسوم) نهاية يناير، الأداء لدى الوكالات المعتمدة
+dj: خاصك تجيب (شهادة السكنى|جوج تصاور) للمقاطعة باش تاخد (لاكارط ناسيونال|الباسبور)
+az: khassk tjib (chahadat sokna|2 tsawr) l mo9ata3a bach takhod (lacarte nationale|passeport)
+
+@ games-phones | NONE
+fr: (Mon fils|Le petit) veut une (carte PlayStation|manette) pour son anniversaire, (tu en as vu en magasin|combien ça coûte) ?
+fr: Mon téléphone est (cassé|en réparation), (appelle sur le fixe|je lis mes messages ce soir), je le récupère {day}/{month}
+dj: التيليفون ديالي (تقادات ليه الباطري|عند المصلح)، (عيط للدار|نجاوبك العشية)
+az: tilifoun dyali (salat lih batri|3nd réparateur), (3yet l dar|njawbek l3chiya)
+en: My phone is being repaired, (call the landline|I'll read messages tonight)
+
+@ investing-news | NONE
+fr: (Le cours de l'or|Le bitcoin) a (baissé|monté) de {day} % (cette semaine|hier), (tu as vu|j'en parlais avec mon père)
+fr: (Mon conseiller|La banque) propose un plan d'épargne à 3 % par an, (on en parle dimanche|je vais comparer)
+ar: (ارتفع|انخفض) سعر الذهب هذا الأسبوع، (هل تابعت الأخبار|قال أبي ننتظر)
+dj: الذهب (طلع|هبط) هاد السيمانة، (خلينا نتسناو|العرسان مساكن)
+az: dheb (tle3|hbet) had simana, (khellina ntsnaw|chefti lakhbar)
+en: Gold went (up|down) this week, (did you see the news|my father is waiting to buy)
+
+# Honest messages the model still mistook for scams when their kind was hidden from it.
+
+@ job-ads | NONE
+fr: (Cherche|On recherche) (un serveur|une vendeuse|un cuisinier) pour (notre restaurant|notre boutique) à {city}, (se présenter avec CV|passer nous voir) (l'après-midi|entre 10h et 12h)
+fr: (Offre d'emploi|Poste à pourvoir) : {job}, contrat CDI, salaire selon expérience. Candidature par e-mail à {mail}, (aucun frais n'est demandé|réponse sous dix jours)
+fr: Suite à votre entretien, nous avons le plaisir de vous proposer le poste. (Le contrat est à signer dans nos bureaux|Merci d'apporter vos documents lundi)
+ar: (مطلوب|نبحث عن) {jobar} للعمل ب{cityar}، (عقد دائم|دوام كامل)، (أرسل السيرة الذاتية|احضر) إلى (مقر الشركة|{mail})
+dj: (مطعم|محل) ف{cityar} محتاج {jobar}، (اللي مهتم يدوز|جيب السيفي) (للمحل|العشية) (ويسول على المدير|)
+az: (restaurant|lma7al) f {city} khasso (serveur|vendeuse), li mhtem ydouz l lma7al (b lcv|w ysewel 3la lmodir)
+en: (We are hiring|Vacancy): {job} in {city}, permanent contract. Send your CV to {mail}, (no fee|interviews on site)
+
+@ received | NONE
+fr: (J'ai bien reçu|Bien reçu) (le virement|ton virement|les {big} DH), (merci beaucoup|c'est parfait)
+fr: Nous avons bien reçu votre (paiement|règlement) de {big} DH. (Aucune action n'est nécessaire|La facture acquittée est jointe)
+ar: (وصلني|توصلت ب)(المبلغ|التحويل|الأجرة)، (شكرا جزيلا|الله يحفظك)
+ar: لقد (توصلنا بأدائكم|استلمنا المبلغ) {big} درهم، (لا حاجة لأي إجراء|شكرا لثقتكم)
+dj: (وصلوني|دخلو ليا) (الفلوس|{amt} درهم)، (الله يخلف|شكرا خويا|تبارك الله عليك)
+dj: (حولت|دفعت) (ليك|لمول الدار) (الفلوس ديال الكرا|الواجب ديال هاد الشهر)، (شوف الحساب|هاهو الوصل)
+az: (weslouni|dkhlo lia) (lflous|{amt} dh), (lah ykhlef|chokran khoya)
+az: (7ewelt|sift) (lik|l moul dar) (lflous dial lkra|lwajib dial had chher), (chouf lcompte|hahowa lwesl)
+az: sir (l wafacash|l cash plus) (jbed|jib) {amt} dh li (sift lik khouk|siftat lik lwalida)
+en: We received your payment of {big} MAD. (No action is needed|Your receipt is attached)
+en: (Got it|The money arrived), thanks for the {amt} MAD
+
+@ small-requests | NONE
+fr: (Tu peux m'envoyer|Envoie-moi) (les {amt} DH du taxi|ma part du resto) (en rentrant|quand tu es chez toi) ?
+fr: (Envoie-moi|Donne-moi) (le numéro du médecin|l'adresse du garage|les photos d'hier|ta position) (stp|quand tu peux)
+ar: (أرسل لي|ابعث لي) (رقم الطبيب|صور العرس|عنوان المحل|موقعك) (من فضلك|حين تستطيع)
+dj: (صيفط ليا|عافاك صيفط) (النمرة ديال (البلومبي|المعلم)|التصاور ديال البارح|العنوان|البلاصة فين نتا)
+dj: (شحال|بشحال) (خلصتي|جاتك) (الفاتورة|الما|الضو)؟ أنا (جاتني|خلصت) {amt} درهم
+az: (sifet lia|3afak sifet) (nmra dial (lplombier|lm3ellem)|tsawr dial lbar7|l'adresse|lblassa fin nta)
+az: (ch7al|bch7al) (khlsti|jatk) (lfactura|lma|ddo)? ana (jatni|khlst) {amt} dh
+en: (Can you send me|Please send) (the {amt} MAD for the taxi|my half of dinner) when you get home?
+en: (Send me|Can I have) the (doctor's number|photos from yesterday|address) please
+
+@ second-hand | NONE
+fr: (Frigo|Machine à laver|Table) à vendre, {big} DH, (à voir sur place|venez l'essayer), (paiement à la remise|en espèces)
+ar: (ثلاجة|دراجة|طاولة) للبيع ب {big} درهم، (يمكن معاينتها في البيت|الأداء عند الاستلام)
+dj: (عندي|كنبيع) (فريكو|ماشينة|طبلة) ب {big} درهم، (دوز شوفها|جي جربها)، (الفلوس ملي تديها|يد بيد)
+az: (3ndi|kanbi3) (machine|tabla|lit) b {big} dh, (douz choufha|ji jerrebha), (lflous mli teddiha|lkhlas yed b yed)
+en: (Fridge|Bike|Table) for sale, {big} MAD, come and (see|try) it, cash when you pick it up
+
+@ links-fun | NONE
+fr: (Regarde|Mate) cette vidéo, (trop drôle|j'ai pleuré de rire) https://www.youtube.com/watch
+dj: (شوف|تفرج ف) هاد الفيديو (قتلني بالضحك|زوين بزاف) https://www.youtube.com/watch
+az: (chof|tferrej f) had (video|lmatch) (kat9tel b dhk|zwina bzaf) https://www.youtube.com/watch
+en: Watch this, it's so funny https://www.youtube.com/watch
+
+# Fourth edition: honest twins.
+
+@ car-life | NONE
+fr: (Votre badge de péage|Votre carte autoroute) a été rechargé de {amt} DH. Solde : {big} DH
+fr: J'ai rechargé (le badge péage|la carte de bus) de {amt} DH, (il est|elle est) dans la voiture
+fr: Votre (contrat d'assurance|assurance auto) se termine le {day}/{month}, passez (à l'agence|au cabinet) pour le renouveler
+ar: تم شحن بطاقة (الطريق السيار|النقل) بمبلغ {amt} درهم، الرصيد {big} درهم
+ar: ينتهي تأمين سيارتكم نهاية الشهر، (يسعدنا استقبالكم في الوكالة|مروا لتجديده)
+dj: شارجيت (لاكارط ديال لوطوروت|الباص ديال الطرام) ب {amt} درهم، (راه فالطوموبيل|خليتو فالدار)
+dj: لاسورانس ديال الطوموبيل غادي تسالي، دوز للمكتب (تجددها|نجددوها)، {big} درهم
+az: charjit (la carte dial lotoroute|lpass dial tram) b {amt} dh, (rah f tomobil|khlito f dar)
+az: l'assurance dial tomobil ghadi tsali, douz l (bureau|lagence) tjeddedha, {big} dh
+mx: J'ai rechargé (le badge|la carte) b {amt} dh, rah f la voiture
+en: Your (toll tag|bus card) was topped up with {amt} MAD. Balance: {big} MAD
+en: I topped up (the toll tag|mum's phone) with {amt} MAD, it's all set
+
+@ small-business | NONE
+fr: (Le photographe|Le traiteur|Le menuisier) demande (un acompte|une avance) de {big} DH, on (le règle au studio|lui donne à l'atelier) samedi
+ar: المبلغ المتبقي (من ثمن الأثاث|للنجار) {big} درهم، نؤديه عند التركيب
+dj: (المصور|التريتور|النجار) ديال العرس بغا {big} درهم تسبيق، (نمشيو عندو|ندوزو عليه) نهار السبت
+dj: مول الحانوت كيسول على {amt} درهم ديال الكريدي، خلصها ليه ملي (تنزل|تدوز)
+az: (lmsewer|traiteur|najjar) dial l3ers bgha {big} dh avance, (nmchiw 3ndo|ndouzo 3lih) nhar sebt
+az: moul l7anout kaysewel 3la {amt} dh dial credit, khlsha lih mli (tnzel|tdouz)
+mx: Le reste dial (les meubles|la cuisine) {big} dh, nkhlsoh l menuisier mli yrekkeb
+en: The (photographer|caterer) wants a {big} MAD deposit, let's pay him at the studio on Saturday
+
+@ honest-circle | NONE
+fr: C'est ton tour de daret ce mois-ci, passe chez (Fatima|ma tante) prendre l'argent
+dj: النوبة ديالك فدارت هاد الشهر، دوز عند (للا فاطمة|خالتي) تعطيك الفلوس
+az: nouba dyalk f daret had chher, douz 3nd (lalla fatima|khalti) t3tik lflous
+dj: ما تنساش دارت، {big} درهم، نعطيوها لحنان نهار الأحد
+
+@ pets-kids | NONE
+fr: (Le vétérinaire|Le véto) a vu (le chat|le chien), {amt} DH la consultation, il va mieux
+fr: (La petite|Le petit) est tombé à l'école mais (tout va bien|rien de cassé), (il est retourné en classe|je l'ai récupéré)
+ar: سقط الطفل في المدرسة لكنه بخير، عاد إلى القسم
+dj: (البنت طاحت|الولد طاح) شوية فالمدرسة ولكن لاباس (عليها|عليه)، رجعو للقسم
+az: (lbent ta7t|lweld ta7) chwiya f lmdrassa walakin labas, rje3 l9esm
+az: (lbaytari|lveto) chaf lmech, {amt} dh, daba (mzyan|labas 3lih)
+mx: Le véto chaf (lmechcha|lkelb), {amt} dh la consultation, daba mieux
+en: The (cat|dog) saw the vet, it was {amt} MAD and he is fine now
+
+@ everyday-more | NONE
+fr: (Le coiffeur|Le dentiste) peut te prendre à {h}h, je lui dis oui ?
+fr: J'ai oublié (mon chargeur|mes clés) chez toi, tu peux (me l'apporter|les garder) (demain|ce soir) ?
+fr: (On a gagné|On a perdu) le match, (toute l'équipe|les enfants) (fête ça|rentre) chez Mehdi
+fr: Votre code (casier|de retrait) pour le colis est {h}19, valable trois jours
+fr: La banque a enregistré votre opposition, votre nouvelle carte sera en agence sous huit jours
+fr: Merci de confirmer votre présence à (la réunion|la fête de l'école) en répondant à ce message
+fr: (Des volontaires|Des bénévoles) pour (nettoyer la plage|ranger la mosquée) dimanche matin ?
+ar: (ربحنا|خسرنا) المباراة، كان اللاعبون رائعين
+ar: المسجد يحتاج متطوعين (لتنظيف الساحة|لتوزيع الفطور) صباح الأحد
+ar: حدد الطبيب موعد العملية يوم الثلاثاء، أحضر الملف الطبي وبطاقة التأمين
+dj: (ربحنا|خسرنا) الماتش (ثلاثة لواحد|البارح)، (خاصك تشوف|ما شفتيش) الدراري
+dj: (الحجام|الطبيب) خاوي دابا، سير ليه قبل ما يعمر
+dj: نسيت (السوارت|التيليفون) (فالدار|عندك)، واش كاين شي حد تما؟
+dj: صيفط ليا نمرة ديال الكونطور باش نعرفو شحال طلع الضو
+dj: البوسطة عيطات، كاينة برية على سميتك، دي معاك لاكارط
+az: (rb7na|khserna) lmatch (3 l 1|lbar7), (khassk tchouf|machftich) drari
+az: (l7ejjam|tbib) khawi daba, sir lih 9bel may3mer
+az: nsit (sswart|tilifoun) (f dar|3ndk), wach kayn chi wa7d tema?
+az: sifet lia nmra dial compteur bach n3rfo ch7al tle3 ddo
+mx: Réunion dial (syndic|l'école) ghda m3a {h}h, jib m3ak (le reçu|les papiers)
+en: I left my (keys|charger) at home, is anyone there?
+en: Your locker code for the parcel is {h}19, valid for three days
+en: We (won|lost) the match, you should have seen their faces

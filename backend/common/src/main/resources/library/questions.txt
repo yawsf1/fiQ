@@ -1,0 +1,183 @@
+# What people ask after a result, with the same patterns as scams.txt. Each @ topic has one answer, checked by us, in every language of the
+# interface: see answer.* in frontend/src/locales/messages.txt. A question that resembles none of these may go to the AI model.
+
+@ GAVE_CODE | QUESTION
+fr: (Je lui ai|Je leur ai|J'ai) (déjà |) (donné|envoyé|communiqué|dicté|partagé|transmis) (le code|mon code|les chiffres)(, que faire| c'est grave|)
+fr: J'ai (donné|lu|envoyé) le code (au téléphone|par message|reçu par SMS)
+ar: (لقد |)(أعطيته|أعطيتهم|أرسلت له|شاركت معه) (الرمز|رمز التحقق|الأرقام) (بالفعل|قبل قليل|)
+dj: (أنا |راه |)(عطيتو|عطيتهم|صيفطت ليه|قلت ليه|صيفطتو) (الكود|الرمز|الأرقام) (ديجا|صافي|شنو ندير|)
+az: (ana |rah |)(3titou|3titlo|3tithom|sifet lih|sefto lih|goltlih|9rit lih) (lcode|l code|r9am|les chiffres) (deja|chno ndir|safi|)
+en: I (already |have |)(gave|sent|told|read|shared) (him |them |)(the code|my code|the digits|the six digits)
+
+@ GAVE_BANK_DETAILS | QUESTION
+fr: J'ai (donné|entré|saisi|tapé|rempli|mis) (mon numéro de carte|ma carte bancaire|mon code PIN|mon mot de passe|mes identifiants|mes coordonnées bancaires|mon RIB) (sur le site|sur leur page|)
+ar: (أدخلت|أعطيت|كتبت) (رقم بطاقتي|بيانات بطاقتي البنكية|كلمة السر|معلوماتي البنكية) (في الموقع|لهم|)
+dj: (دخلت|عطيت|كتبت|عمرت) (نمرة لاكارط|لاكارط ديالي|المعلومات ديال البنك|المودباس|كلمة السر) (فالموقع|ليهم|)
+az: (3titou|dkhelt|dkhlt|ktebt|3mert|3tit) (nemrat la carte|la carte dyali|lcarta|mot de passe|les infos d lbank|rib dyali) (f site|lihom|)
+en: I (gave|entered|typed|filled in) my (card number|bank details|password|PIN|card details|CVV) (on their site|on the page|)
+
+@ PAID | QUESTION
+fr: (J'ai (déjà |)(payé|envoyé l'argent|fait le virement|versé|viré)|Je leur ai (déjà |)(envoyé de l'argent|payé)) ({amt} DH|)(, que faire|)
+ar: (دفعت|أرسلت المال|حولت المبلغ|أرسلت لهم المال|قمت بالتحويل) (بالفعل|أمس|{amt} درهم|)
+dj: (خلصت|صيفطت الفلوس|صيفطت ليهم الفلوس|حطيت الفلوس|درت الفيرمون) (ديجا|صافي|{amt} درهم|شنو ندير|)
+az: (khlest|khalast|khlsst|sifet flous|sifet lih lflous|7tit flous|drt virement) (deja|safi|{amt} dh|chno ndir|)
+en: I (already |have |)(paid|sent the money|sent them money|made the transfer|transferred {amt} dirhams) (yesterday|)
+
+@ OPENED_LINK | QUESTION
+fr: J'ai (cliqué sur|ouvert|appuyé sur) (le lien|ce lien|leur site)( par erreur| sans rien remplir| et j'ai fermé| c'est grave ?|)
+ar: (ضغطت على|فتحت) الرابط (بالخطأ|دون أن أكتب شيئا|هل هذا خطير|)
+dj: (كليكيت على|حليت|دخلت ل|بركت على) (الرابط|داك الرابط|الليان|الموقع) (بالغلط|وما عمرت والو|واش خطر|)
+az: (klikit 3la|cliquit 3la|7elit|dkhelt l|brekt 3la) (lien|dak lien|rabit|site) (bl ghalat|o ma 3mert walo|wach khatar|)
+en: I (clicked|opened|tapped) (the|that) link (by accident|but did not fill anything in|is it dangerous|)
+
+@ INSTALLED | QUESTION
+fr: J'ai (installé|téléchargé) (l'application|le fichier|l'APK|AnyDesk|TeamViewer|leur appli)( qu'on m'a envoyé| qu'il m'a demandé|)
+ar: (ثبتت|حملت|قمت بتثبيت) (التطبيق|الملف|برنامج) (الذي أرسلوه|)
+dj: (نسطاليت|تيليشارجيت|نزلت|هبطت) (التطبيق|لابليكاسيون|الفيشي|البرنامج) (ديالهم|اللي صيفطو ليا|)
+az: (nstalit|installit|telechargit|habet|nzelt) (l'application|lapp|l'apk|lfichier|anydesk) (li sifto lia|dyalhom|)
+en: (I|They made me) (installed|downloaded|install) (the app|the file|their app|AnyDesk|TeamViewer)( they sent| he sent me| on my phone|)
+
+@ GAVE_ID | QUESTION
+fr: J'ai (envoyé|donné|partagé) (la photo de |une photo de |) (ma CIN|ma carte d'identité|ma carte nationale|mon passeport|mon adresse|ma date de naissance)
+ar: (أرسلت|أعطيت) (لهم |)(صورة |)(بطاقتي الوطنية|بطاقة التعريف|جواز سفري|عنواني)
+dj: (صيفطت|عطيت) (ليهم |ليه |)(تصويرة ديال |)(لاكارط ناسيونال|البطاقة الوطنية|لاكارط ديالي الوطنية|الباسبور|العنوان ديالي)
+az: (sifet|3tit|3tithom|sifet lihom) (tswira d |photo d |)(la carte nationale|lcin|cin dyali|lbita9a lwataniya|passport|l'adresse dyali)
+en: I (sent|gave|showed) (him |them |)(a photo of |a picture of |) my (ID|ID card|national ID|passport|address)
+
+@ REPLIED | QUESTION
+fr: (J'ai (juste|seulement) répondu|Je lui ai (juste |seulement |)répondu|J'ai (juste |) parlé avec lui|J'ai décroché)(, c'est grave ?| sans rien donner| bonjour|)
+ar: (رددت عليه فقط|أجبته فقط|تحدثت معه فقط) (دون أن أعطيه شيئا|هل هناك خطر|)
+dj: (غير جاوبتو|جاوبتو وصافي|غير هضرت معاه|رديت عليه) (وما عطيتو والو|واش كاين شي خطر|)
+az: (ghir jawbto|jawebto o safi|jawbtou|ghir hdert m3ah|redit 3lih) (o ma 3titou walo|wach kayn chi khatar|)
+en: I (only|just) (replied|answered|talked to him|answered the call) (and gave nothing|nothing else|)
+
+@ SHOULD_I_DO_IT | QUESTION
+fr: (Est-ce que je (dois|peux|devrais)|Je (dois|peux)|Dois-je|Puis-je) (payer|donner le code|envoyer le code|ouvrir le lien|cliquer|envoyer l'argent|lui donner ma carte|le faire)( ou pas| ou non| quand même|) ?
+fr: (Et si je (paye|donne le code|clique|ouvre le lien)|Je peux (regarder|ouvrir) juste pour voir) ?
+ar: هل (أدفع|أعطيه الرمز|أرسل الرمز|أفتح الرابط|أضغط على الرابط|أرسل المال|يجب أن أدفع|يمكنني فتح الرابط) (أم لا|)؟
+dj: واش (نخلص|نعطيه الكود|نصيفط الكود|نحل الرابط|نكليكي|نصيفط الفلوس|نعطيهم لاكارط) (ولا لا|)؟
+az: wach (nkhles|n3tih lcode|nsift lcode|n7el lien|nkliki|nsift flous|n3tihom la carte|ndirha) (wla la|)?
+en: (Should I|Can I|Do I have to|Is it ok to) (pay|give the code|send the code|send him the code|open the link|click it|send the money|give my card|pay them)( or not| anyway| just to look|)?
+
+@ KNOWS_ME | QUESTION
+fr: (Comment (il connaît|ils connaissent|il a eu|ils ont eu)|D'où (il a|ils ont|vient)|Il connaît|Ils ont) (mon nom|mon prénom|mon numéro|mon adresse|ma banque|mes informations)
+ar: (كيف عرف|كيف حصلوا على|من أين حصلوا على|إنه يعرف|يعرفون) (اسمي|رقمي|عنواني|معلوماتي|بنكي)
+dj: (كيفاش عرف|منين جاب|منين جابو|كيعرف|عارف) (سميتي|النمرة ديالي|نمرتي|فين ساكن|البنك ديالي|المعلومات ديالي)
+az: (kifach 3raf|mnin jab|mnin jabo|kay3raf|3aref|kifach 3erfo) (smiyti|nmrti|nemrti|fin saken|lbank dyali|les infos dyali)
+en: (How (did he get|did they get|does he know)|Where did they get|He knows|They know|They have) my (name|number|address|bank|details|full name)
+
+@ NUMBER_LOOKS_REAL | QUESTION
+fr: (Mais |Pourtant |)(le numéro|l'expéditeur|l'adresse) (est celui de|est bien celui de|affiche le nom de) (ma banque|la poste|l'opérateur|l'administration)
+fr: (Mais |Pourtant |)(le message|le SMS) (est arrivé|vient|est) (dans la même conversation|avec le logo|du vrai numéro|avec le nom) (que les vrais|de ma banque|de la banque)
+ar: (لكن |)(الرقم|المرسل|الرسالة) (هو رقم|يحمل اسم|من نفس رقم|جاءت باسم) (البنك|بنكي|البريد|الشركة)
+dj: (ولكن |)(النمرة|الرقم|الميساج) (هي ديال|جا من عند|فيه السمية ديال|جاي من نفس النمرة ديال) (البنك|البوسطة|الشركة)
+az: (walakin |)(nemra|nmra|lmessage|sms) (hiya dyal|ja mn 3nd|fih smiya d|ja mn nefs nemra d) (lbank|lposta|la banque|charika)
+en: (But |)(the number|the sender|the message|it) (is|shows|came from|has) (the real number of|the name of|the same number as|the logo of) my (bank|real bank)
+
+@ HOW_TO_CHECK | QUESTION
+fr: Comment (savoir|vérifier|être sûr|m'assurer) (si c'est vraiment|que c'est bien|si c'est) (ma banque|eux|lui|la vraie entreprise|vrai|mon fils)
+ar: كيف (أتأكد|أتحقق|أعرف) (أنه فعلا|أنها من|إن كان هذا حقا) (البنك|الشركة|هو)
+dj: كيفاش (نتأكد|نعرف|نتحقق) (واش بصح|واش هادا) (البنك|هو|الشركة|ولدي)
+az: kifach (n3ref|nt2eked|ntakked|nchouf) (wach b se7|wach bsa7|wach hada) (lbank|howa|charika|weldi)
+en: How (can|do) I (check|verify|know|make sure) (it is|if it is|that it's) (really |)(my bank|them|him|the real company|true)
+
+@ ARE_YOU_SURE | QUESTION
+fr: (Vous êtes sûrs|Tu es sûr|C'est sûr|Comment vous savez|Comment tu sais|Pourquoi vous dites) (que c'est une arnaque|que c'est faux|)( ?|)
+fr: (Et si c'était vrai|Vous pouvez vous tromper|C'est peut-être vrai) ?
+ar: (هل أنتم متأكدون|هل أنت متأكد|كيف عرفتم|ماذا لو كان) (أنه احتيال|أنها خدعة|صحيحا|)؟
+dj: (واش متأكد|واش متأكدين|كيفاش عرفتو|منين عرفتو|ويلا كان بصح) (بلي نصب|بلي نصاب|)؟
+az: (wach met2ekdin|wach mt2aked|wach sur|kifach 3reftou|o ila kan b se7) (blli nasb|blli arnaque|)?
+en: (Are you sure|How do you know|How sure are you|What if|Could you be wrong, what if) (it is a scam|it is fake|this is true|it is real)?
+
+@ TELL_FAMILY | QUESTION
+fr: (Qu'est-ce que je dis à|Comment (prévenir|expliquer ça à|l'expliquer à|protéger)|Que dire à) (ma mère|mon père|mes parents|ma grand-mère|ma famille)
+ar: (ماذا أقول ل|كيف أشرح ل|كيف أحذر|كيف أحمي) (أمي|أبي|جدتي|عائلتي)
+dj: (شنو نقول ل|كيفاش نشرح ل|كيفاش ننبه|كيفاش نفهم) (الواليدة|ماما|الواليد|جداتي|العائلة)
+az: (chno ngoul l|chnou n9ol l|kifach nchre7 l|kifach nfhem) (mama|lwalida|lwalid|baba|jda|l3a2ila)
+en: (What do I tell|How do I explain this to|How can I warn|How do I protect) my (mother|father|parents|grandmother|family)?
+
+@ REPORT | QUESTION
+fr: (Où|Comment|À qui) (porter plainte|déposer plainte|signaler|je peux signaler|je peux le dénoncer)( au Maroc| à la police|) ?
+ar: (أين|كيف) (أقدم شكاية|أشتكي|أبلغ عنه|أبلغ الشرطة) ؟
+dj: (فين|كيفاش|عند من) (ندير شكاية|نشكي|نبلغ|نمشي نشكي) (بيه|عليه|البوليس|)؟
+az: (fin|kifach|3nd men) (ndir chikaya|ndir plainte|nchki|nbellegh|nmchi nchki) (bih|3lih|lbolis|)?
+en: (Where|How|Who) (do I report|can I report|do I complain|do I file a complaint)( this| him| to the police|)?
+
+@ MONEY_BACK | QUESTION
+fr: (Est-ce que je peux|Je vais|Comment|Peut-on) (récupérer|retrouver|me faire rembourser) (mon argent|mes sous|l'argent|) ?
+ar: (هل يمكن|كيف يمكنني|هل سأتمكن من) (استرجاع|استعادة) (مالي|أموالي|المبلغ)؟
+dj: (واش نقدر|كيفاش|واش ممكن) (نرجع|نسترجع|يرجعو ليا) (فلوسي|الفلوس|داكشي اللي صيفطت)؟
+az: (wach n9der|kifach|wach ymken) (nrej3|nrje3|yrej3o lia) (flousi|lflous|flousy)?
+en: (Can I|Will I|How do I|Is there a way to) (get my money back|recover my money|be refunded)?
+
+@ THREAT | QUESTION
+fr: (Il|Elle|Ils) (me menace|me menacent|menace de|dit qu'il va) (publier ma vidéo|envoyer mes photos|venir chez moi|appeler la police|me faire du mal|)
+ar: (إنه |)(يهددني|يهددونني|يقول إنه) (بنشر صوري|بالشرطة|سيرسل الفيديو|بالمجيء إلى بيتي|)
+dj: (كيهددني|كيهددوني|قال ليا غادي) (ينشر التصاور|يصيفط الفيديو|بالبوليس|يجي للدار|)
+az: (kayhddedni|kayhdedni|kayheddouni|gal lia ghadi) (ynchr tsawr|ysift lvideo|b lbolis|yji l dar|)
+en: (He is|They are|He keeps) (threatening|blackmailing) me( with my photos| with the police| to come to my house|)
+en: He (says he will|will) (publish|send) (my photos|the video) (to everyone|to my family)
+
+@ FROM_A_FRIEND | QUESTION
+fr: (Mais |)(c'est|ça vient de) (mon ami|mon frère|ma sœur|mon cousin|ma copine|quelqu'un que je connais|mon contact) (qui me l'a envoyé|qui a envoyé ça|)
+ar: (لكن |)(صديقي|أخي|قريبي|شخص أعرفه) (هو من أرسلها|أرسل لي الرسالة|)
+dj: (ولكن |)(صاحبي|خويا|ختي|ولد خالتي|شي واحد كنعرفو) (هو اللي صيفط|هو اللي صيفطها ليا|صيفطو ليا)
+az: (walakin |)(sa7bi|khouya|khti|weld khalti|chi wa7ed kan3erfo) (howa li sifto|li sifto lia|sifto lia)
+en: (But |)(it is from|it comes from|the message is from) (my friend|my brother|my sister|someone I know|my cousin's account|a friend's WhatsApp)
+
+@ SHOULD_I_ANSWER | QUESTION
+fr: (Je dois|Est-ce que je dois|Faut-il|Je peux|Dois-je) (lui |) (répondre|parler avec lui|l'insulter|jouer le jeu) (ou pas|) ?
+fr: (Qu'est-ce que je lui réponds|Je réponds quoi|Que répondre) ?
+ar: (هل أجيبه|هل أرد عليه|بماذا أجيبه|هل أتجاهله) ؟
+dj: (واش نجاوبو|واش نرد عليه|شنو نجاوبو|واش نسكت) (ولا لا|)؟
+az: (wach njawbo|wach nred 3lih|chno njawbo|wach nskot|njaweb) (wla la|)?
+en: (Should I|Can I|Do I) (reply|answer|answer him|respond|talk to him|write back)? (Or ignore it?|)
+
+@ WHAT_THEY_WANT | QUESTION
+fr: (Qu'est-ce qu'(il veut|ils veulent|il gagne|ils gagnent)|Que veut-il|À quoi ça leur sert|C'est quoi leur but|Comment marche cette arnaque)( vraiment| exactement|) ?
+ar: (ماذا يريد|ماذا يريدون|ماذا يستفيدون|ما هدفهم|كيف تعمل هذه الخدعة) (مني|بالضبط|)؟
+dj: (شنو باغي|شنو باغين|شنو غادي يربح|آش كيستافدو|كيفاش خدامة هاد النصبة) (مني|بهادشي|)؟
+az: (chno baghi|chno baghin|ach kaystafdo|chno ghadi yrbe7|kifach khdama had nasba) (mni|b hadchi|)?
+en: (What does he want|What do they want|What do they get|What is the point|How does this scam work)( from me| out of it|)?
+
+@ KEEPS_CALLING | QUESTION
+fr: (Il|Ils) (continue de m'appeler|m'appelle sans arrêt|m'envoie encore des messages|insiste|n'arrêtent pas de m'écrire)(, comment le bloquer|)
+ar: (يتصل بي باستمرار|لا يتوقف عن الاتصال|يواصل مراسلتي) (كيف أحظره|)
+dj: (باقي كيعيط ليا|ما بغاش يحبس|كيعيط ليا بزاف|باقي كيصيفط ليا) (كيفاش نبلوكيه|)
+az: (ba9i kay3eyet lia|ma bghach y7bes|kay3iyet bzaf|ba9i kaysift lia) (kifach nblokih|)
+en: (He|They) (keeps calling|keep calling me|won't stop|keep sending messages|call me all day)(, how do I block him|)
+
+@ WHAT_NOW | QUESTION
+fr: (Que dois-je faire|Qu'est-ce que je fais|Je fais quoi|Que faire)( maintenant| alors|) ?
+ar: (ماذا أفعل|ماذا علي أن أفعل|ما العمل) (الآن|)؟
+dj: (شنو ندير|آش ندير|شنو خاصني ندير) (دابا|)؟
+az: (chno ndir|ach ndir|chnou khasni ndir) (daba|)?
+en: (What should I do|What do I do|What now|What is the next step)( now|)?
+
+@ ONLY_READ | QUESTION
+fr: (J'ai (juste|seulement) (lu|reçu|ouvert) le message|Est-ce qu'on peut me pirater (en lisant|juste en ouvrant) (un|le) message)(, c'est dangereux| ?|)
+ar: (قرأت الرسالة فقط|هل يمكن اختراق هاتفي بمجرد قراءة الرسالة|استلمت الرسالة فقط) (هل هذا خطير|)
+dj: (غير قريت الميساج|غير وصلني الميساج|واش يقدرو يبيراطيوني غير بالميساج) (واش خطر|)
+az: (ghir 9rit lmessage|ghir wselni lmessage|wach y9edro ypiratiwni ghir b lmessage) (wach khatar|)
+en: (I only (read|received|opened) the message|Can they hack me just by (reading|receiving|opening) (a message|the text))(, is it dangerous|)?
+
+@ EXPECTING | QUESTION
+fr: (Mais |Pourtant |)(j'attends (vraiment |bien |)(un colis|une livraison|une réponse)|j'ai (vraiment |) (commandé|postulé|participé|un compte chez eux|une amende))
+ar: (لكنني |)(أنتظر طردا فعلا|طلبت شيئا بالفعل|تقدمت لهذه الوظيفة|لدي حساب عندهم|شاركت في المسابقة)
+dj: (ولكن |)(أنا كنتسنى (شي كولية|واحد الكولي|الجواب)|راني كومونديت|درت الطلب لهاد الخدمة|عندي حساب عندهم)
+az: (walakin |)(ana katsenna (chi colis|wa7ed lcolis|ljawab)|rani commandit|rani dfe3t l had lkhedma|3ndi compte 3ndhom)
+en: (But |)I (am (really |)(waiting for|expecting) a (parcel|delivery|reply)|did (order|apply)|(really |) (ordered|applied)|have an account with them)
+
+@ SMALL_SUM | QUESTION
+fr: (C'est|Mais c'est|Ce n'est que) (seulement |juste |)({amt} DH|quelques dirhams|une petite somme)(, (ce n'est pas grave|quel est le risque)|) ?
+ar: (إنه مبلغ صغير|المبلغ قليل|فقط {amt} درهم) (ما المشكلة|)
+dj: (راه غير|هادشي غير) ({amt} درهم|شي دريهمات|شوية ديال الفلوس) (ما فيها والو|شنو المشكل|)
+az: (rah ghir|ghir|hadchi ghir) ({amt} dh|chi dirhamat|chwiya d lflous) (mafiha walo|chno lmochkil|)
+en: (It is|It's|But it's) (only|just) ({amt} dirhams|a few dirhams|a small amount)(, what is the risk|, what's the problem|)?
+
+@ PROOF | QUESTION
+fr: (Il m'a (envoyé|montré)|Elle m'a (envoyé|montré)|Ils ont) (sa carte d'identité|son badge|sa photo|un contrat|un reçu|un document officiel|un cachet)
+ar: (أرسل لي|أراني) (بطاقته|هويته|عقدا|وصلا|وثيقة رسمية|صورته)
+dj: (صيفط ليا|وراني|عطاني) (لاكارط ديالو|البطاقة ديالو|الكونطرا|الروسي|وراق رسمية|التصويرة ديالو)
+az: (sift lia|werrani|3tani) (la carte dyalo|lcin dyalo|contrat|reçu|wra9 rasmiya|tswirto|badge dyalo)
+en: (He|She|They) (sent|showed) me (his ID|a contract|a receipt|an official document|a badge|a photo of his ID|proof)

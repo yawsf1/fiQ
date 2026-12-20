@@ -1,0 +1,35 @@
+# A public https entrance for phones, through a free ngrok tunnel: same services and data as the copy on this computer.
+# The entrance on FIQ_PORT is neither restarted nor changed.  Started and stopped by scripts/share.sh.
+services:
+  gateway-share:
+    extends: {file: docker-compose.yml, service: gateway}
+    image: fiq/gateway
+    environment:
+      FIQ_APP_URL: "https://${NGROK_DOMAIN:?Run ./scripts/share.sh}"
+      FIQ_SECURE_COOKIES: "true"
+      # A whole room behind one Wi-Fi has one address, and limits are counted by address.
+      FIQ_RATE_LIMIT_FACTOR: ${FIQ_SHARE_RATE_LIMIT_FACTOR:-6}
+    networks: !override {internal: {}, edge: {}, share: {aliases: [gateway]}}
+  web-share:
+    extends: {file: docker-compose.yml, service: web}
+    image: fiq/web
+    ports: !override []
+    networks: !override [share]
+    depends_on: !override {gateway-share: {condition: service_healthy}}
+  tunnel:
+    image: ngrok/ngrok:3-alpine
+    restart: unless-stopped
+    # ngrok reads NGROK_AUTHTOKEN itself; the image's own start script would write it to a file.
+    entrypoint: ["ngrok"]
+    command: ["http", "http://web-share:8081", "--url=https://${NGROK_DOMAIN}", "--log=stdout", "--log-level=warn", "--inspect=false"]
+    environment: {NGROK_AUTHTOKEN: "${NGROK_AUTHTOKEN:?Run ./scripts/share.sh}"}
+    networks: [share, share-edge]
+    depends_on: {web-share: {condition: service_healthy}}
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 128m
+networks:
+  share: {internal: true}
+  share-edge: {}

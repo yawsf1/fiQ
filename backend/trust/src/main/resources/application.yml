@@ -1,0 +1,3 @@
+spring:
+  application.name: trust
+  config.import: classpath:fiq-service.yml

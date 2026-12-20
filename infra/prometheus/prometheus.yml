@@ -1,0 +1,11 @@
+global: {scrape_interval: 15s, evaluation_interval: 15s}
+rule_files: [alerts.yml]
+scrape_configs:
+  - job_name: fiq
+    metrics_path: /actuator/prometheus
+    static_configs:
+      - targets: [gateway:8080, identity:8080, account:8080, submission:8080, intelligence:8080, trust:8080, protection:8080]
+    relabel_configs: [{source_labels: [__address__], regex: "([^:]+):.*", target_label: service}]
+  - job_name: rabbitmq
+    metrics_path: /metrics/per-object
+    static_configs: [{targets: ["rabbitmq:15692"], labels: {service: rabbitmq}}]

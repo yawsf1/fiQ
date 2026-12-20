@@ -1,0 +1,390 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/alexandria';
+@import '@fontsource-variable/readex-pro';
+@import '@fontsource/aref-ruqaa/400.css';
+@import './tokens.css';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+@theme inline {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-band: var(--band);
+  --color-on-band: var(--on-band);
+  --color-saffron: var(--saffron);
+  --color-saffron-soft: var(--saffron-soft);
+  --color-on-saffron: var(--on-saffron);
+  --color-clay-soft: var(--clay-soft);
+  --color-note: var(--note);
+  --color-safe: var(--safe);
+  --color-safe-soft: var(--safe-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-muted-soft: var(--muted-soft);
+  --color-chart: var(--chart);
+  --color-chart-2: var(--chart-2);
+  --color-chart-grid: var(--chart-grid);
+  --color-scrim: var(--scrim);
+  --font-display: 'Alexandria Variable', 'Alexandria', Tahoma, sans-serif;
+  --font-sans: 'Readex Pro Variable', 'Readex Pro', Tahoma, sans-serif;
+  --font-hand: 'Aref Ruqaa', 'Readex Pro Variable', serif;
+  --radius-sm: 3px;
+  --radius-md: 4px;
+  --radius-lg: 4px;
+  --radius-xl: 4px;
+  --shadow-1: var(--shadow-1);
+  --shadow-2: var(--shadow-2);
+  --shadow-3: var(--shadow-3);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --z-header: 30;
+  --z-overlay: 50;
+  --z-toast: 60;
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 100%;
+    line-height: 1.6;
+    color-scheme: light;
+    scrollbar-color: color-mix(in oklab, var(--ink-2) 55%, transparent) transparent;
+    scrollbar-width: thin;
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+  html[data-theme='dark'] {
+    color-scheme: dark;
+  }
+  body {
+    min-height: 100dvh;
+    overflow-x: clip;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: color-mix(in oklab, var(--ink-2) 55%, transparent);
+    border-radius: 3px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+  ::selection {
+    background: var(--saffron);
+    color: var(--on-saffron);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 650;
+    line-height: 1.14;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+  h1 {
+    font-size: clamp(1.5rem, 1.25rem + 0.9vw, 1.85rem);
+  }
+  h2 {
+    font-size: clamp(1.15rem, 1.05rem + 0.5vw, 1.35rem);
+  }
+  h3 {
+    font-size: 1.06rem;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+  /* Arabic letters join: any tracking breaks them, and the script needs more leading. Darija has a code of its own, so both are named. */
+  :is(h1, h2, h3):is(:lang(ar), :lang(ary)) {
+    letter-spacing: 0;
+    line-height: 1.5;
+  }
+  :is(:lang(ar), :lang(ary)) {
+    --leading-tight: 1.5;
+    --leading-snug: 1.65;
+    line-height: 1.75;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button,
+  [role='button'],
+  summary {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  summary {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary::before {
+    content: '';
+    width: 0.5em;
+    height: 0.5em;
+    flex: none;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg) translate(-2px, -2px);
+    transition: transform 0.2s;
+  }
+  details[open] > summary::before {
+    transform: rotate(225deg) translate(-2px, -2px);
+  }
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  ::placeholder {
+    color: color-mix(in oklab, var(--ink-2) 80%, transparent);
+    opacity: 1;
+  }
+  input[type='search']::-webkit-search-cancel-button {
+    display: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      transition-delay: 0s !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .display {
+    font-size: clamp(2rem, 1.5rem + 1.7vw, 2.9rem);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    font-weight: 700;
+  }
+  .display:is(:lang(ar), :lang(ary)) {
+    letter-spacing: 0;
+    line-height: 1.45;
+  }
+  /* Every text link: ink on a stroke of highlighter that fills up under the pointer. Told apart by shape, not only by colour. */
+  .link {
+    color: var(--ink);
+    font-weight: 500;
+    text-decoration: none;
+    padding-inline: 0.12em;
+    margin-inline: -0.12em;
+    border-radius: 2px;
+    background: linear-gradient(var(--saffron), var(--saffron)) 0 100% / 100% 0.16em no-repeat;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    transition:
+      background-size 0.22s var(--ease-out),
+      color 0.22s;
+  }
+  .link:hover,
+  .group:hover > .link-group {
+    background-size: 100% 100%;
+    color: var(--on-saffron);
+  }
+  /* Lists of links, where the place already says what they are. */
+  .link-quiet {
+    color: var(--ink-2);
+    font-weight: 400;
+    background-size: 0% 0.16em;
+  }
+  .link-quiet:hover {
+    background-size: 100% 0.16em;
+    color: var(--ink);
+  }
+  .bg-band .link {
+    color: inherit;
+  }
+  .bg-band .link:hover {
+    color: var(--on-saffron);
+  }
+  /* Buttons that belong together: side by side when there is room, one clean column on a phone. */
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  @media (max-width: 39.99rem) {
+    .actions > * {
+      flex: 1 1 100%;
+    }
+  }
+  .link:is(:lang(ar), :lang(ary)) {
+    background-position: 0 92%;
+  }
+  .hand {
+    font-family: var(--font-hand);
+    color: var(--note);
+    font-size: 1.45rem;
+    line-height: 1.35;
+  }
+  .field {
+    width: 100%;
+    border: 1px solid color-mix(in oklab, var(--ink-2) 34%, var(--line));
+    background: var(--surface);
+    color: var(--ink);
+    border-radius: var(--radius-md);
+    padding: 0.6rem 0.8rem;
+    transition:
+      border-color 0.15s,
+      box-shadow 0.15s;
+  }
+  .field:hover {
+    border-color: color-mix(in oklab, var(--ink-2) 60%, var(--line));
+  }
+  .field:focus-visible {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+  }
+  .field[aria-invalid='true'] {
+    border-color: var(--danger);
+  }
+  .field[aria-invalid='true']:focus-visible {
+    box-shadow: 0 0 0 3px var(--danger-soft);
+  }
+  /* Public pages live between two vertical lines that run from the navigation bar to the footer. */
+  .frame {
+    --gutter: 0.75rem;
+    --frame-pad: 1rem;
+    width: calc(100% - 2 * var(--gutter));
+    max-width: 84rem;
+    margin-inline: auto;
+    border-inline: 1px solid var(--line);
+  }
+  @media (min-width: 40rem) {
+    .frame {
+      --gutter: 1.75rem;
+      --frame-pad: 1.75rem;
+    }
+  }
+  @media (min-width: 64rem) {
+    .frame {
+      --gutter: 3.75rem;
+      --frame-pad: 3rem;
+    }
+  }
+  .frame-pad {
+    padding-inline: var(--frame-pad);
+  }
+  /* The faint drafting grid from the reference, redrawn on the isometric axes of the medina. */
+  .iso-grid {
+    background-image:
+      repeating-linear-gradient(30deg, color-mix(in oklab, var(--line) 38%, transparent) 0 1px, transparent 1px 44px),
+      repeating-linear-gradient(-30deg, color-mix(in oklab, var(--line) 38%, transparent) 0 1px, transparent 1px 44px);
+  }
+  .marquee {
+    display: flex;
+    width: max-content;
+    gap: 0.75rem;
+    animation: marquee 70s linear infinite;
+  }
+  .marquee:hover,
+  .marquee:focus-within {
+    animation-play-state: paused;
+  }
+  .marquee.reverse {
+    animation-direction: reverse;
+  }
+  .ltr-data {
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+  .rise {
+    animation: rise 0.5s var(--ease-out) both;
+  }
+  .win {
+    fill: var(--win);
+    transition: fill 0.35s var(--ease-out);
+  }
+  .lit .win {
+    fill: var(--saffron);
+  }
+  .building {
+    transition: transform 0.35s var(--ease-out);
+  }
+  .tappable .building:hover {
+    transform: translateY(-5px);
+  }
+  .zzz {
+    animation: zzz 2.6s ease-in-out infinite;
+  }
+  .crow-lines {
+    animation: crow 0.7s ease-in-out infinite alternate;
+  }
+  .skeleton {
+    background: var(--sunken);
+    animation: breathe 1.2s ease-in-out infinite alternate;
+    border-radius: var(--radius-sm);
+  }
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+[dir='rtl'] .marquee {
+  animation-name: marquee-rtl;
+}
+@keyframes marquee-rtl {
+  to {
+    transform: translateX(50%);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes zzz {
+  50% {
+    transform: translateY(-5px);
+    opacity: 0.5;
+  }
+}
+@keyframes crow {
+  from {
+    opacity: 0.35;
+  }
+}
+@keyframes breathe {
+  to {
+    opacity: 0.45;
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+@keyframes sheet {
+  from {
+    transform: translateY(100%);
+  }
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>fiQ : diagramme de classes</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{height:100dvh;display:flex;flex-direction:column;background:#f6f9fc;color:#0c1c36;font:16px/1.45 system-ui,"Segoe UI",Arial,sans-serif}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:12px 20px;background:#fff;border-bottom:1px solid #d5dfeb}
+h1{font-size:19px}
+#about{color:#485a77;font-size:14.5px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-inline-start:auto}
+button{font:inherit;font-size:14.5px;padding:7px 12px;border:1px solid #d5dfeb;border-radius:4px;background:#fff;color:inherit;cursor:pointer}
+button:hover{background:#ebf1f8}
+button:focus-visible{outline:3px solid #ffc247;outline-offset:1px}
+button[aria-pressed=true]{background:#0a5bd3;border-color:#0a5bd3;color:#fff}
+#view{flex:1;min-height:0;overflow:hidden;position:relative;cursor:grab;touch-action:none}
+#view:active{cursor:grabbing}
+.sheet{position:absolute;transform-origin:0 0}
+.sheet>svg{display:block}
+footer{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding:9px 20px;background:#fff;border-top:1px solid #d5dfeb;font-size:13.5px;color:#485a77}
+footer span{display:inline-flex;align-items:center;gap:7px}
+i{width:15px;height:15px;border:1px solid #9fb2cc;border-radius:2px}
+footer div{margin-inline-start:auto;display:flex;gap:6px}
+@media print{header nav,footer div{display:none}body{height:auto;display:block}#view{overflow:visible}.sheet,.sheet[hidden]{display:block!important;position:static;transform:none!important;break-after:page}.sheet>svg{width:100%;height:auto;max-height:96vh}}
+</style>
+</head>
+<body>
+<header><h1>fiQ : diagramme de classes</h1><p id="about"></p><nav aria-label="Modules"></nav></header>
+<main id="view" aria-label="Diagramme, glisser pour déplacer, molette pour zoomer"><!--SHEETS--></main>
+<footer>
+<span><i style="background:#0a5bd3"></i>classe</span><span><i style="background:#e0edfd"></i>record</span><span><i style="background:#ffc247"></i>interface</span><span><i style="background:#d9f1e7"></i>enum</span><span><i style="background:#ebf1f8;border-style:dashed"></i>autre module</span>
+<span><svg width="46" height="12"><path d="M0 6H34" stroke="#0c1c36"/><path d="M34 1l10 5-10 5z" fill="#fff" stroke="#0c1c36"/></svg>héritage</span>
+<span><svg width="46" height="12"><path d="M0 6H34" stroke="#0c1c36" stroke-dasharray="4 3"/><path d="M34 1l10 5-10 5z" fill="#fff" stroke="#0c1c36"/></svg>réalisation</span>
+<span><svg width="46" height="12"><path d="M0 6H44M37 2l7 4-7 4" fill="none" stroke="#0a5bd3"/></svg>association</span>
+<span><svg width="46" height="12"><path d="M0 6l7-4 7 4-7 4z" fill="#0a5bd3"/><path d="M14 6H45" stroke="#0a5bd3"/></svg>composition</span>
+<span><svg width="46" height="12"><path d="M0 6H44M37 2l7 4-7 4" fill="none" stroke="#7f93af" stroke-dasharray="4 3"/></svg>dépendance</span>
+<span><svg width="46" height="12"><circle cx="5" cy="6" r="4" fill="#fff" stroke="#7f93af"/><path d="M9 6H45" stroke="#7f93af"/></svg>type imbriqué</span>
+<div><button id="less" aria-label="Réduire">−</button><button id="fit">Ajuster</button><button id="more" aria-label="Agrandir">+</button></div>
+</footer>
+<script>
+const DATA=/*DATA*/,view=document.getElementById('view'),sheets=[...document.querySelectorAll('.sheet')],nav=document.querySelector('nav'),about=document.getElementById('about')
+let on,x=0,y=0,z=1
+const draw=()=>{on.style.transform=`translate(${x}px,${y}px) scale(${z})`}
+const size=()=>{const b=on.firstElementChild.viewBox.baseVal;return[b.width,b.height]}
+const fit=()=>{const[w,h]=size();z=Math.min(view.clientWidth/w,view.clientHeight/h,1.2)*.97;x=(view.clientWidth-w*z)/2;y=(view.clientHeight-h*z)/2;draw()}
+const zoom=(k,cx=view.clientWidth/2,cy=view.clientHeight/2)=>{const n=Math.min(4,Math.max(.08,z*k));x=cx-(cx-x)*n/z;y=cy-(cy-y)*n/z;z=n;draw()}
+const show=name=>{sheets.forEach(s=>{s.hidden=s.dataset.name!==name;if(!s.hidden)on=s});[...nav.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===name));const d=DATA[name];about.textContent=`{{total}} types en 8 modules. ${name} : ${d.types} types, ${d.relations} relations.`;history.replaceState(null,'','#'+name);fit()}
+for(const n of Object.keys(DATA)){const b=document.createElement('button');b.textContent=n;b.onclick=()=>show(n);nav.append(b)}
+view.addEventListener('wheel',e=>{e.preventDefault();const r=view.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false})
+const held=new Map();let gap=0
+view.addEventListener('pointerdown',e=>{held.set(e.pointerId,e);view.setPointerCapture(e.pointerId);gap=0})
+view.addEventListener('pointermove',e=>{const p=held.get(e.pointerId);if(!p)return;held.set(e.pointerId,e);if(held.size===1){x+=e.clientX-p.clientX;y+=e.clientY-p.clientY;draw()}else{const[a,b]=[...held.values()],g=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY),r=view.getBoundingClientRect();if(gap)zoom(g/gap,(a.clientX+b.clientX)/2-r.left,(a.clientY+b.clientY)/2-r.top);gap=g}})
+for(const t of['pointerup','pointercancel'])view.addEventListener(t,e=>{held.delete(e.pointerId);gap=0})
+less.onclick=()=>zoom(.8);more.onclick=()=>zoom(1.25);document.getElementById('fit').onclick=fit
+addEventListener('resize',fit)
+show(DATA[location.hash.slice(1)]?location.hash.slice(1):'submission')
+</script>
+</body>
+</html>
