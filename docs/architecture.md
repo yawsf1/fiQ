@@ -33,6 +33,30 @@ Only `web` publishes the application port. The services sit on a network without
 | **protection** | First aid plans, incidents, notifications, email | Decide when to notify |
 | **common** (library) | Error contract, security, outbox and inbox, text normalisation | |
 
+## Inside a service: MVC
+
+fiQ follows MVC across the network. The **view** is the React application, which receives JSON. Each service holds the **controller** and the **model**, in the same folders:
+
+| Folder | Holds | May use |
+|---|---|---|
+| `controller` | One class per subject. Reads the request, checks its form, calls a service | `service`, `model` |
+| `listener` | The same for messages from RabbitMQ | `service`, `model` |
+| `service` | The rules: who may do what, and what follows | `repository`, `model` |
+| `repository` | Every SQL query, and nothing else | `model` |
+| `model` | Requests, answers and entities shared by the layers | nothing above it |
+| `config` | Wiring, queues and settings | everything |
+
+```mermaid
+flowchart LR
+  V[View<br/>React] -->|JSON| C[controller] --> S[service] --> R[repository] --> DB[(PostgreSQL)]
+  Q{{RabbitMQ}} --> L[listener] --> S
+```
+
+- `submission/service` has three more folders: `analysis` (rules and scoring), `ai` (language models) and `questions`.
+- `gateway` has no database, so it has no repositories. Its `security` folder holds sessions, sign-in and rate limits.
+- Three bulk loaders of demonstration data live in `repository`, because they are SQL and little else.
+- `LayersTest` fails the build when a query appears outside `repository`, or when a layer uses the one above it.
+
 ## Checking a message
 
 ```mermaid

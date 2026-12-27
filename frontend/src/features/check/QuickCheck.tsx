@@ -50,7 +50,7 @@ export function QuickCheck({ value, onChange, shared }: { value: string; onChang
       () => setProblem(issue('paste.denied')),
     )
   return (
-    <Card className="text-start shadow-2" id="check">
+    <Card className="text-start shadow-2">
       <form
         noValidate
         onSubmit={(e) => {

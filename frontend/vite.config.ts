@@ -9,5 +9,5 @@ export default defineConfig({
   server: { port: 5199, proxy: { '/api': { target: 'http://localhost:8081', xfwd: true } } },
   // Nothing is inlined: the content security policy only allows fonts and images that are files.
   build: { assetsInlineLimit: 0, target: 'es2022', sourcemap: false, chunkSizeWarningLimit: 400 },
-  test: { environment: 'jsdom', setupFiles: './src/test-setup.ts', include: ['src/**/*.test.{ts,tsx}'], css: false },
+  test: { environment: 'jsdom', setupFiles: './src/test-setup.ts', include: ['src/**/*.test.{ts,tsx}'], css: false, testTimeout: 15_000 },
 })

@@ -3,7 +3,7 @@ import { Phone, UserPlus } from 'lucide-react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { z } from 'zod'
-import { ISLANDS, Medina } from '@/design/Medina'
+import { Figure } from '@/design/scenes'
 import {
   Badge,
   Button,
@@ -48,8 +48,10 @@ function Create() {
   const { errors } = form.formState
   return (
     <>
-      <PageHead title={t('family.createTitle')}>{t('family.createLead')}</PageHead>
-      <Card className="grid items-center gap-x-12 gap-y-8 md:grid-cols-[1.3fr_1fr]">
+      <PageHead scene="family" title={t('family.createTitle')}>
+        {t('family.createLead')}
+      </PageHead>
+      <Card>
         <div>
           <form onSubmit={onSubmit} noValidate className="space-y-5">
             <Field
@@ -66,13 +68,6 @@ function Create() {
           </form>
           <p className="hand mt-6">{t('landing.familyNote')}</p>
         </div>
-        <Medina
-          size={3}
-          buildings={ISLANDS[1]!.buildings}
-          title=""
-          waves={[{ x: 1, y: 1, reach: 9 }]}
-          className="mx-auto max-w-80 max-md:hidden"
-        />
       </Card>
     </>
   )
@@ -99,6 +94,7 @@ function Group({ family: f }: { family: Family }) {
   return (
     <>
       <PageHead
+        scene="family"
         title={f.name}
         action={
           owner && (
@@ -113,7 +109,7 @@ function Group({ family: f }: { family: Family }) {
       {owner && full && (
         <Note className="mb-5 flex flex-wrap items-center justify-between gap-3">
           {t('family.full')}
-          <ButtonLink to="/pricing" size="sm">
+          <ButtonLink to="/pricing?for=people" size="sm">
             {t('nav.pricing')}
           </ButtonLink>
         </Note>
@@ -197,7 +193,8 @@ function Group({ family: f }: { family: Family }) {
           <ul className="divide-y divide-line">
             {f.members.map((m) => (
               <li key={m.userId} className="flex flex-wrap items-center justify-between gap-3 px-5 py-3">
-                <span>
+                <Figure id={m.userId} className="h-12 shrink-0" />
+                <span className="min-w-0 flex-1">
                   <bdi className="font-semibold">{m.name}</bdi> {m.owner && <Badge>{t('family.owner')}</Badge>}
                   <span className="block text-[0.9rem] text-ink-2">{t(`consent.${m.shareLevel}.short`)}</span>
                 </span>
@@ -261,7 +258,7 @@ function Invite({ open, onClose }: { open: boolean; onClose: () => void }) {
           {(a) => <Input {...a} {...form.register('email')} type="email" dir="ltr" className="rtl:text-end" />}
         </Field>
         <FormError message={errors.root?.message} />
-        {error instanceof ApiError && error.code === 'PLAN_LIMIT' && <ButtonLink to="/pricing">{t('nav.pricing')}</ButtonLink>}
+        {error instanceof ApiError && error.code === 'PLAN_LIMIT' && <ButtonLink to="/pricing?for=people">{t('nav.pricing')}</ButtonLink>}
         <Button type="submit" variant="primary" loading={pending}>
           {t('invite.send')}
         </Button>

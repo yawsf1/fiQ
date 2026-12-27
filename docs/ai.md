@@ -4,7 +4,7 @@
 
 1. **Normalise**: digits, accents, Arabic letter variants, look-alike and invisible characters. Screenshots are read locally with Tesseract, small ones after being enlarged; voice notes need a speech model.
 2. **Rules** find concepts (a code, a card, urgency, a fee…) in Darija, Arabizi, French, Arabic and English, then combinations of them. Each gives a weighted signal with the words that triggered it. A long text, such as a page in a screenshot, is judged by its most suspicious passage of 45 words, and a password or code there only counts when the same sentence asks for it.
-3. **fiQ's own model** ([`PatternModel`](../backend/submission/src/main/java/ma/fiq/submission/analysis/PatternModel.java)) judges how the whole message is written: words, pairs, letter groups, spelling-free Darija, and the moves a scam makes. It is a small file inside the service: no network, no key, a fraction of a millisecond.
+3. **fiQ's own model** ([`PatternModel`](../backend/submission/src/main/java/ma/fiq/submission/service/analysis/PatternModel.java)) judges how the whole message is written: words, pairs, letter groups, spelling-free Darija, and the moves a scam makes. It is a small file inside the service: no network, no key, a fraction of a millisecond.
 4. **Library of known scams**: [86 families written by us](../backend/common/src/main/resources/library/scams.txt), expanded into 16,900 variants and stored in the database with their embeddings at startup. A near copy (similarity from 0.81) is a reason of its own (`KNOWN_SCAM`). From 0.74 fiQ names the family a message resembles; below that the closest family is too often the wrong one, so none is named.
 5. **Shared knowledge** adds the reputation of links, numbers and accounts, and similar campaigns.
 6. **AI model, only when fiQ hesitates** and a key is set: it adds a probability, a category and an explanation in the reader's language. It is skipped only when fiQ is at least 92% sure of a scam, or at least 95% sure that the message is ordinary and no rule fired. Both figures were calibrated on kinds of scam the model had not been shown. Those answers are faster and free.
@@ -24,7 +24,7 @@ The result page separates these: score, model confidence, reputation, similarity
 
 ## The same scam in other words
 
-Matching by wording fails when somebody rewrites or translates a scam. [`ScamKinds`](../backend/submission/src/main/java/ma/fiq/submission/analysis/ScamKinds.java) therefore learned what each of the 86 families asks and tells, in five ways of writing. It is a second small file inside the service, free and local. It is only consulted about messages that are already suspicious, and gives a name only when it is at least 50% sure.
+Matching by wording fails when somebody rewrites or translates a scam. [`ScamKinds`](../backend/submission/src/main/java/ma/fiq/submission/service/analysis/ScamKinds.java) therefore learned what each of the 86 families asks and tells, in five ways of writing. It is a second small file inside the service, free and local. It is only consulted about messages that are already suspicious, and gives a name only when it is at least 50% sure.
 
 1. fiQ names the scam: a near copy of the library first, then `ScamKinds`.
 2. If it cannot, **and** the AI model is being asked anyway, the model receives fiQ's four best guesses and may pick one. This adds a few words to a call, never a call.
@@ -36,7 +36,7 @@ Such a link is a lead, not proof. It does not spread either: a message that rese
 
 People do not stop at the result: "but he knows my name", "I already gave the code". They can ask, in any of the languages.
 
-1. [`Topics`](../backend/submission/src/main/java/ma/fiq/submission/questions/Topics.java) compares the question with [examples of 23 topics](../backend/common/src/main/resources/library/questions.txt). If one clearly fits, the answer is ours, written and translated in advance, immediate and free. When something already happened, it leads to the matching first-aid page.
+1. [`Topics`](../backend/submission/src/main/java/ma/fiq/submission/service/questions/Topics.java) compares the question with [examples of 23 topics](../backend/common/src/main/resources/library/questions.txt). If one clearly fits, the answer is ours, written and translated in advance, immediate and free. When something already happened, it leads to the matching first-aid page.
 2. Only otherwise, and only with a key, an AI model is asked ([`question-v2.txt`](../backend/submission/src/main/resources/prompts/question-v2.txt)). It gets the message and the question with emails, phone, card and account numbers and codes hidden. It may also answer with the name of a topic, and then our answer is shown.
 3. If there is no model, no allowance left or no usable answer, fiQ says that it is not sure and what is safe to do.
 

@@ -25,6 +25,7 @@ export function NotificationsPage() {
   return (
     <>
       <PageHead
+        scene="mail"
         title={t('nav.notifications')}
         action={
           !!q.data?.unread && (

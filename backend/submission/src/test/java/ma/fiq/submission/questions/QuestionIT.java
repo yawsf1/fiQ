@@ -1,5 +1,7 @@
 package ma.fiq.submission.questions;
 
+
+
 import static ma.fiq.common.TestData.bearer;
 import static ma.fiq.common.TestData.person;
 import static org.assertj.core.api.Assertions.assertThat;
@@ -17,10 +19,10 @@ import java.util.UUID;
 import java.util.function.BooleanSupplier;
 import ma.fiq.common.security.Actor;
 import ma.fiq.common.security.InternalTokens;
-import ma.fiq.submission.Dto.*;
-import ma.fiq.submission.ai.AiOutputParser.Answer;
-import ma.fiq.submission.ai.AiRouter;
-import ma.fiq.submission.ingest.SubmissionService;
+import ma.fiq.submission.model.Dto.*;
+import ma.fiq.submission.service.SubmissionService;
+import ma.fiq.submission.service.ai.AiOutputParser.Answer;
+import ma.fiq.submission.service.ai.AiRouter;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.mockito.ArgumentCaptor;

@@ -12,6 +12,8 @@ Repeated wrong passwords lock the account for a while. Registration, reset and r
 
 OIDC sign-in requires a verified address. If an unconfirmed registration exists for that address, its password is discarded, so nobody can prepare an account for someone else.
 
+- **Longest session**: 24 hours after signing in, however busy it is. The person signs in again.
+
 ## Who can do what
 
 Platform roles:
@@ -64,6 +66,12 @@ An organisation always keeps at least one owner. Something that belongs to someo
 | A stranger opening guest accounts | 10 per address in 10 minutes; a guest has the rights of any member, no password and an address that cannot receive mail. Guests skip the email check, so keep `FIQ_GUESTS` off once `MAIL_HOST` sends real mail |
 | Guessing and flooding | [Rate limits](#rate-limits) by address, person and API key; account lock; daily and monthly quotas |
 | Replayed or forged payment result | State machine with row versions, settlement only from the internal event |
+
+## Keys of a bank
+
+- Only a peppered HMAC is stored. The secret is shown once.
+- A key can be limited to up to ten addresses or ranges, so a stolen key is useless outside the bank. The gateway writes the caller's address itself and replaces any that was sent. A replacement keeps the limits. Names are refused, because whoever controls a name would control the key.
+- nginx closes slow connections, accepts large bodies only for screenshots and voice notes, and keeps other sites from loading our files or holding our windows. The public https entrance adds HSTS.
 
 ## Rate limits
 

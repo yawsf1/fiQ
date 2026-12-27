@@ -36,3 +36,9 @@ export const isStaff = (roles: string[]) => roles.some((r) => r === 'MODERATOR' 
 
 /** Only addresses inside this site, so a link cannot send somebody elsewhere after signing in. */
 export const safePath = (p: unknown) => (typeof p === 'string' && /^\/(?![/\\])/.test(p) ? p : null)
+
+/** Where the app opens: on the bank for somebody who works at one, on the desk for a moderator, on a check for everybody else. */
+export function homeOf(me: { user: { roles: string[] }; account?: { organizations: { id: string }[] } | null }) {
+  const org = me.account?.organizations[0]
+  return org ? `/org/${org.id}` : isStaff(me.user.roles) ? '/admin' : '/check'
+}

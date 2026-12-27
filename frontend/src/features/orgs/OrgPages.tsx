@@ -1,10 +1,11 @@
 import { keepPreviousData, useQuery } from '@tanstack/react-query'
-import { Plus, UserPlus } from 'lucide-react'
+import { PhoneCall, Plus, ShieldCheck, UserPlus } from 'lucide-react'
 import { useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useNavigate, useParams } from 'react-router'
 import { z } from 'zod'
 import { BarChart } from '@/design/BarChart'
+import { Figure } from '@/design/scenes'
 import {
   Badge,
   Button,
@@ -115,7 +116,9 @@ export function NewOrgPage() {
   const { form, onSubmit, pending } = useOrgForm(act.mutateAsync)
   return (
     <>
-      <PageHead title={t('org.new')}>{t('org.newLead')}</PageHead>
+      <PageHead scene="bank" title={t('org.new')}>
+        {t('org.newLead')}
+      </PageHead>
       <form onSubmit={onSubmit} noValidate className="space-y-5 rounded-lg border border-line bg-surface p-5 sm:p-6">
         <OrgFields form={form} />
         <Button type="submit" variant="primary" size="lg" loading={pending}>
@@ -145,7 +148,7 @@ function Overview({ o }: { o: Org }) {
   })
   return (
     <>
-      <PageHead title={o.name} action={o.demo && <DemoTag />}>
+      <PageHead scene="bank" title={o.name} action={o.demo && <DemoTag />}>
         {t('org.planLine', { plan: t(`plan.${o.plan}`), role: t(`role.${o.role}`) })}
       </PageHead>
       <Loaded query={q}>
@@ -155,6 +158,18 @@ function Overview({ o }: { o: Org }) {
           const near = u.used / u.quota
           return (
             <div className="space-y-5">
+              <div className="grid gap-5 xl:grid-cols-[1fr_1.35fr]">
+                <section className="flex flex-col justify-center rounded-lg bg-band p-6 text-on-band sm:p-8">
+                  <h2 className="font-sans text-[1rem] font-medium tracking-normal">{t('org.held30')}</h2>
+                  <p className="mt-2 font-display text-[clamp(1.9rem,1.2rem+2vw,2.7rem)] font-bold leading-none whitespace-nowrap tabular-nums text-saffron">
+                    {f.mad(u.prevented.heldAmountMad)}
+                  </p>
+                  <p className="mt-4 text-[0.95rem]">
+                    {t('org.heldDetail', { n: f.number(u.prevented.held), warned: f.number(u.prevented.warned) })}
+                  </p>
+                </section>
+                <ToCall o={o} alerts={alerts.data} />
+              </div>
               <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
                 <Stat label={t('org.quota')} value={f.number(u.used)} detail={t('org.quotaOf', { n: f.number(u.quota) })}>
                   <div className="mt-2.5">
@@ -216,6 +231,49 @@ function Overview({ o }: { o: Org }) {
     </>
   )
 }
+/** The work of the day, before any statistic: whose money may still be stopped. */
+function ToCall({ o, alerts }: { o: Org; alerts?: Page<PaymentAlert> }) {
+  const { t } = useTranslation()
+  const f = useFormat()
+  return (
+    <Panel
+      title={t('org.toCall')}
+      flush
+      action={alerts && alerts.total > 0 && <TextLink to={`/org/${o.id}/alerts`}>{t('org.seeAlerts')}</TextLink>}
+    >
+      {!alerts ? (
+        <div className="p-5">
+          <div className="skeleton h-28" />
+        </div>
+      ) : alerts.items.length === 0 ? (
+        <EmptyState bare mood="calm" title={t('org.toCallNone')}>
+          {t('org.toCallNoneDetail')}
+        </EmptyState>
+      ) : (
+        <ul className="divide-y divide-line">
+          {alerts.items.slice(0, 3).map((a) => (
+            <li key={a.id}>
+              <Link
+                to={`/org/${o.id}/alerts`}
+                className="flex flex-wrap items-center gap-x-5 gap-y-1.5 px-5 py-3.5 transition-colors hover:bg-sunken/60"
+              >
+                <span className="grid size-9 shrink-0 place-items-center rounded-md bg-danger-soft text-danger">
+                  <PhoneCall className="size-4.5" aria-hidden />
+                </span>
+                <span className="min-w-0 flex-1 basis-40">
+                  <bdi className="ltr-data block font-semibold">{a.subject}</bdi>
+                  <span className="text-[0.88rem] text-ink-2">{f.ago(a.lastPaidAt)}</span>
+                </span>
+                <span className="font-display text-[1.1rem] font-semibold tabular-nums">{f.mad(a.amountMad)}</span>
+                <VerdictBadge verdict={a.verdict} />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </Panel>
+  )
+}
 function Start({ o }: { o: Org }) {
   const { t } = useTranslation()
   const p = `/org/${o.id}`
@@ -258,7 +316,9 @@ function Checks({ o }: { o: Org }) {
   })
   return (
     <>
-      <PageHead title={t('org.checks')}>{t('org.checksLead')}</PageHead>
+      <PageHead scene="gate" title={t('org.checks')}>
+        {t('org.checksLead')}
+      </PageHead>
       <div className="mb-5">
         <Segmented
           label={t('org.verdicts')}
@@ -333,6 +393,7 @@ function Keys({ o }: { o: Org }) {
   return (
     <>
       <PageHead
+        scene="vault"
         title={t('org.keys')}
         action={
           <Button variant="primary" onClick={() => setCreating(true)}>
@@ -361,6 +422,12 @@ function Keys({ o }: { o: Org }) {
                         {k.demo && <DemoTag />}
                       </p>
                       <p className="mt-1 text-[0.9rem] text-ink-2">{k.scopes.map((s) => t(`scope.${s}`)).join(' · ')}</p>
+                      {k.allowedAddresses.length > 0 && (
+                        <p className="flex items-center gap-1.5 text-[0.9rem] text-safe">
+                          <ShieldCheck className="size-4 shrink-0" aria-hidden />
+                          {t('keys.only', { list: k.allowedAddresses.join(', ') })}
+                        </p>
+                      )}
                       <p className="text-[0.9rem] text-ink-2">
                         {k.lastUsedAt ? t('keys.used', { when: f.ago(k.lastUsedAt) }) : t('keys.unused')} ·{' '}
                         {k.expiresAt ? t('keys.expires', { date: f.date(k.expiresAt) }) : t('keys.noExpiry')}
@@ -423,6 +490,9 @@ function Keys({ o }: { o: Org }) {
     </>
   )
 }
+/** Addresses separated by commas or spaces. The service decides; this only catches a typing error early. */
+const listed = (v: string) => v.split(/[\s,;]+/).filter(Boolean)
+const ADDRESS = /^(\d{1,3}(\.\d{1,3}){3}|[0-9a-f:]*:[0-9a-f:]+)(\/\d{1,3})?$/i
 function NewKeyForm({
   orgId,
   open,
@@ -436,9 +506,14 @@ function NewKeyForm({
 }) {
   const { t } = useTranslation()
   const act = useAct(
-    (v: { name: string; scopes: string[]; expiry: string }) =>
+    (v: { name: string; scopes: string[]; expiry: string; addresses: string }) =>
       api<NewKey>('POST', `/api/v1/orgs/${orgId}/keys`, {
-        body: { name: v.name, scopes: v.scopes, expiresInDays: v.expiry === 'NEVER' ? null : Number(v.expiry) },
+        body: {
+          name: v.name,
+          scopes: v.scopes,
+          expiresInDays: v.expiry === 'NEVER' ? null : Number(v.expiry),
+          allowedAddresses: listed(v.addresses),
+        },
       }),
     {
       refresh: [['org', orgId, 'keys']],
@@ -453,8 +528,11 @@ function NewKeyForm({
       name: text('KeyRequest', 'name'),
       scopes: z.array(z.string()).min(1, issue('keys.scopeNeeded')),
       expiry: z.string(),
+      addresses: z
+        .string()
+        .refine((v) => listed(v).length <= 10 && listed(v).every((a) => ADDRESS.test(a)), issue('validation.invalidAddress')),
     }),
-    defaults: { name: '', scopes: ['CHECKS', 'TRANSACTIONS'], expiry: '90' },
+    defaults: { name: '', scopes: ['CHECKS', 'TRANSACTIONS'], expiry: '90', addresses: '' },
     submit: act.mutateAsync,
   })
   const { errors } = form.formState
@@ -489,6 +567,11 @@ function NewKeyForm({
                 { value: 'NEVER', label: t('keys.noExpiry') },
               ]}
             />
+          )}
+        </Field>
+        <Field label={t('keys.addresses')} hint={t('keys.addressesHint')} error={errors.addresses}>
+          {(a) => (
+            <Input {...a} {...form.register('addresses')} dir="ltr" placeholder="196.200.10.0/24" autoComplete="off" spellCheck={false} />
           )}
         </Field>
         <FormError message={errors.root?.message} />
@@ -560,6 +643,7 @@ function Team({ o }: { o: Org }) {
   return (
     <>
       <PageHead
+        scene="team"
         title={t('org.team')}
         action={
           manager && (
@@ -579,7 +663,8 @@ function Team({ o }: { o: Org }) {
               const editable = manager && !self && (o.role === 'OWNER' || m.role !== 'OWNER')
               return (
                 <li key={m.userId} className="flex flex-wrap items-center justify-between gap-3 px-5 py-3">
-                  <span>
+                  <Figure id={m.userId} className="h-12 shrink-0" />
+                  <span className="min-w-0 flex-1 basis-48">
                     <bdi className="font-semibold">{m.name}</bdi> {self && <Badge>{t('team.you')}</Badge>}
                     <bdi className="ltr-data block text-[0.9rem] text-ink-2 rtl:text-end">{m.email}</bdi>
                   </span>
@@ -692,7 +777,7 @@ export function OrgBilling() {
     <WithOrg>
       {(o) => (
         <>
-          <PageHead title={t('org.billing')} />
+          <PageHead scene="coins" title={t('org.billing')} />
           <BillingPanel orgId={o.id} canPay={o.role === 'OWNER'} />
         </>
       )}
@@ -709,7 +794,7 @@ function SettingsForm({ o }: { o: Org }) {
   const { form, onSubmit, pending } = useOrgForm(act.mutateAsync, o)
   return (
     <>
-      <PageHead title={t('org.settings')} />
+      <PageHead scene="settings" title={t('org.settings')} />
       <div className="grid items-start gap-5 xl:grid-cols-2">
         <Panel title={t('org.identity')}>
           <form onSubmit={onSubmit} noValidate className="space-y-5">

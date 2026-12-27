@@ -8,6 +8,8 @@ Banks use the same knowledge through one API call before a transfer leaves. fiQ 
 
 ## Start
 
+Every way to start, stop, or erase and rebuild fiQ, with all addresses and accounts, is in [RUN.md](RUN.md). The short version:
+
 You need Docker with Compose, about 5 GB of free memory and 8 GB of disk.
 
 ```bash
@@ -55,6 +57,7 @@ It prints an https address. Open it on this computer and press *Open on your pho
 
 | Task | Command |
 |---|---|
+| Is it ready to be shown? | `./scripts/check.sh` |
 | Stop, keep data | `docker compose stop` |
 | Logs of one service | `docker compose logs -f submission` |
 | Erase **all** data and start again with fresh demo data | `docker compose down -v && docker compose up -d` |
@@ -87,5 +90,10 @@ Every variable is explained in [`.env.example`](.env.example).
 | [Interface](docs/interface.md) | Design system, languages, forms |
 | [Operations](docs/operations.md) | Docker, monitoring, Jenkins |
 | [Testing](docs/testing.md) | What is tested and how to run it |
-| [Presentation](docs/presentation/fiq-presentation.html) | Slides in French, opens without internet. N shows the speaker notes |
+| [Test the app by hand](docs/test-the-app.html) | Checklist to open in a browser: messages to copy, steps, and what should happen |
+| [Presentation v3](docs/presentation/fiq-presentation-v3.html) | The one to present, in French, 12 pages: the project, business, technique, live demonstration, conclusion. N shows the speaker notes |
+| [Speaking script](docs/presentation/script.md) | What to say on each page of version 3, in French, with the demonstration steps. About 12 minutes |
+| [Technical questions](docs/presentation/technical-questions.md) | Revision sheet for the questions after the presentation |
+| [Presentation v2](docs/presentation/fiq-presentation-v2.html) | Longer version, with the detailed pages for questions |
+| [Presentation v1](docs/presentation/fiq-presentation.html) | Slides in French, opens without internet. N shows the speaker notes |
 | [Known limitations](docs/limitations.md) | Read this before relying on it |

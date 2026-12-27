@@ -8,7 +8,7 @@ About ten minutes; steps 1 to 3 are enough if you only have four. The password o
 Open http://localhost:8088 and let the scene on the right play once. Three customers of three banks pay the same new account. Every bank sees one ordinary payment.
 
 ### 2. Live: the warning before anyone complains (2 min)
-Sign in as `nadia@demo.fiq.test` and open *Banque Atlas (démo)* → *Live demonstration*.
+Sign in as `nadia@demo.fiq.test`. The dashboard of *Banque Atlas (démo)* opens: show the money stopped and the customers to call, then open *Live demonstration*.
 
 - Press *Play the scenario* (about 30 seconds), **or** do it by hand: type the name of someone in the room and an amount, and press *Pay* for each bank.
 - The first three payments pass. The fourth customer is asked to check, **with zero reports**. Point at the reason: `UNUSUAL_PAYMENTS`.

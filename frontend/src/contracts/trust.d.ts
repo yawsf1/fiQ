@@ -308,12 +308,15 @@ export interface components {
             outcome: "CONTACTED" | "RECALLED" | "DISMISSED";
         };
         KeyRequest: {
+            /** @description IP addresses or ranges the key may be used from. Empty: anywhere. */
+            allowedAddresses?: string[];
             /** Format: int32 */
             expiresInDays?: number;
             name: string;
             scopes: ("CHECKS" | "TRANSACTIONS" | "USAGE")[];
         };
         KeyView: {
+            allowedAddresses?: string[];
             /** Format: date-time */
             createdAt?: string;
             demo?: boolean;
@@ -377,6 +380,14 @@ export interface components {
             /** Format: int64 */
             total?: number;
         };
+        Prevented: {
+            /** Format: int32 */
+            held?: number;
+            /** Format: int64 */
+            heldAmountMad?: number;
+            /** Format: int32 */
+            warned?: number;
+        };
         QuotaView: {
             /** Format: int32 */
             quota?: number;
@@ -421,6 +432,7 @@ export interface components {
             averageLatencyMs?: number;
             days?: components["schemas"]["DayUsage"][];
             plan?: string;
+            prevented?: components["schemas"]["Prevented"];
             /** Format: int32 */
             quota?: number;
             /** Format: int32 */

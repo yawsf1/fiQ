@@ -1,5 +1,7 @@
 package ma.fiq.submission;
 
+
+
 import static ma.fiq.common.TestData.bearer;
 import static ma.fiq.common.TestData.person;
 import static org.assertj.core.api.Assertions.assertThat;
@@ -20,9 +22,9 @@ import java.util.concurrent.Executors;
 import java.util.stream.IntStream;
 import ma.fiq.common.security.Actor;
 import ma.fiq.common.security.InternalTokens;
-import ma.fiq.submission.Dto.*;
-import ma.fiq.submission.analysis.DangerousLinks;
-import ma.fiq.submission.ingest.SubmissionService;
+import ma.fiq.submission.model.Dto.*;
+import ma.fiq.submission.service.SubmissionService;
+import ma.fiq.submission.service.analysis.DangerousLinks;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

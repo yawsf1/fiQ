@@ -24,7 +24,9 @@ export function HistoryPage() {
   const go = (p: number, r: Filter) => setParams({ ...(p && { page: String(p) }), ...(r !== 'ALL' && { risk: r }) })
   return (
     <>
-      <PageHead title={t('history.title')}>{t('history.lead')}</PageHead>
+      <PageHead scene="history" title={t('history.title')}>
+        {t('history.lead')}
+      </PageHead>
       <Segmented
         value={risk}
         onChange={(r) => go(0, r)}

@@ -70,3 +70,15 @@ Form limits come from the backend. `npm run contracts` turns OpenAPI constraints
 ## Accessibility
 
 Checked by axe on every page in the browser tests: labels, contrast, names, landmarks. Everything works by keyboard, focus moves to the page title after navigation, dialogs return focus, messages are announced, and nothing scrolls sideways from 360 px.
+
+## Drawings
+
+Every page opens with a drawing of its own subject: a family around tea, a radar, a first-aid case, a safe for the keys. All are in [`scenes.tsx`](../frontend/src/design/scenes.tsx), built from the same few pieces (box, cylinder, person, bank, coins) with the colours of the front page, so they follow light and dark by themselves.
+
+- `<PageHead scene="family" …>` puts one beside a title and tints the header. [`tints.ts`](../frontend/src/design/tints.ts) lists the names, and says which drawing goes with each kind of scam and each first-aid situation.
+- They are decoration: hidden from screen readers, and still when the device asks for less motion.
+- `Figure` draws somebody beside a name. Its colour comes from the id. Nothing about the person is guessed.
+
+## Banks first
+
+The front page, the menu, the prices and the sign-in page speak to banks first. People who work for an organisation land on its dashboard: money stopped, then customers to call. Checking a message stays free and one click away.

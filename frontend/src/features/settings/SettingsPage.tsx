@@ -25,7 +25,7 @@ export function SettingsPage() {
   if (!TABS.includes(tab as never)) return <NotFound />
   return (
     <>
-      <PageHead title={t('nav.settings')} />
+      <PageHead scene="settings" title={t('nav.settings')} />
       <nav aria-label={t('nav.settings')} className="mb-6 flex flex-wrap gap-x-6 gap-y-2 border-b border-line [scrollbar-width:none]">
         {TABS.map((x) => (
           <NavLink

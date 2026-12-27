@@ -7,7 +7,6 @@ import { ErrorState } from '@/design/ui'
 import { ApiError } from '@/lib/api'
 import type { OrgSection } from '@/lib/access'
 import { useSignedOutListener } from '@/lib/session'
-import { LandingPage } from '@/features/landing/LandingPage'
 import { GuestOnly, RequireOrg, RequireUser, WithToken } from './guards'
 import { Forbidden, NotFound } from './NotFound'
 import { AdaptiveLayout, AppLayout, PublicLayout } from './shell'
@@ -39,6 +38,7 @@ const page = <M extends Record<string, unknown>>(load: () => Promise<M>, name: k
   const C = lazy(async () => ({ default: (await load())[name] as ComponentType }))
   return <C />
 }
+const landing = () => import('@/features/landing/LandingPage')
 const auth = () => import('@/features/auth/pages')
 const how = () => import('@/features/landing/HowPage')
 const org = () => import('@/features/orgs/OrgPages')
@@ -52,8 +52,16 @@ const orgPage = (section: OrgSection, path: string, element: ReactNode): RouteOb
   children: [{ path: `/org/:orgId${path}`, element }],
 })
 
+/** The page of this address is asked for at once, not after the program has started: one round trip less. */
+if (typeof location !== 'undefined') {
+  const { pathname } = location
+  if (pathname === '/') void landing()
+  else if (pathname === '/business') void docs()
+  else if (/^\/(login|register)$/.test(pathname)) void auth()
+}
+
 export const routes: RouteObject[] = [
-  { element: <PublicLayout bare />, errorElement: <Crash />, children: [{ path: '/', element: <LandingPage /> }] },
+  { element: <PublicLayout bare />, errorElement: <Crash />, children: [{ path: '/', element: page(landing, 'LandingPage') }] },
   {
     element: <PublicLayout />,
     errorElement: <Crash />,

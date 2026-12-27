@@ -14,7 +14,12 @@ import ma.fiq.common.events.Event;
 import ma.fiq.common.events.Events;
 import ma.fiq.common.events.Messaging;
 import ma.fiq.common.security.Actor;
-import ma.fiq.intelligence.Dto.*;
+import ma.fiq.intelligence.model.Dto.*;
+import ma.fiq.intelligence.repository.DemoHistory;
+import ma.fiq.intelligence.service.CampaignService;
+import ma.fiq.intelligence.service.KnownScams;
+import ma.fiq.intelligence.service.ModerationService;
+import ma.fiq.intelligence.service.RadarService;
 import org.junit.jupiter.api.Test;
 import org.springframework.amqp.core.Message;
 import org.springframework.amqp.core.MessageBuilder;
@@ -211,7 +216,7 @@ class IntelligenceIT {
     @Test
     @org.springframework.transaction.annotation.Transactional
     void theSimulatedHistoryHoldsTogether() {
-        int written = new DemoHistory(jdbc, "test", "pepper").write();
+        int written = new DemoHistory(jdbc).write("test", "pepper");
         assertThat(written).isGreaterThan(50_000);
         cache.evict("public:");
         for (int days : new int[] {30, 365, 1095}) {

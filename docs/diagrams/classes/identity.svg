@@ -1,196 +1,281 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1489 935" width="1489" height="935"><rect width="1489" height="935" fill="#f6f9fc"/><svg x="0" y="0" width="1489" height="538"
- viewBox="0.00 0.00 1489.00 538.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g class="graph" transform="scale(1 1) rotate(0) translate(4 534)">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1389 963" width="1389" height="963"><rect width="1389" height="963" fill="#f6f9fc"/><svg x="0" y="0" width="1389" height="566"
+ viewBox="0.00 0.00 1389.00 566.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(4 562)">
 
-<!-- ma.fiq.identity.IdentityConfig -->
+<!-- ma.fiq.identity.config.IdentityConfig -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="325,-352 325,-414 722,-414 722,-352 325,-352"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="325.5,-388 325.5,-414 722.5,-414 722.5,-388 325.5,-388"/>
-<polygon fill="none" stroke="#9fb2cc" points="325.5,-388 325.5,-414 722.5,-414 722.5,-388 325.5,-388"/>
-<text text-anchor="start" x="487" y="-399.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">IdentityConfig</text>
-<polygon fill="none" stroke="#9fb2cc" points="325.5,-352 325.5,-388 722.5,-388 722.5,-352 325.5,-352"/>
-<text text-anchor="start" x="331.5" y="-373.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ passwordEncoder(): PasswordEncoder</text>
-<text text-anchor="start" x="331.5" y="-361.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ demoUsers(UserRepository, PasswordEncoder, Outbox, …): ApplicationRunner</text>
+<polygon fill="#ffffff" stroke="transparent" points="0,-427 0,-489 265,-489 265,-427 0,-427"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="0.5,-463 0.5,-489 265.5,-489 265.5,-463 0.5,-463"/>
+<polygon fill="none" stroke="#9fb2cc" points="0.5,-463 0.5,-489 265.5,-489 265.5,-463 0.5,-463"/>
+<text text-anchor="start" x="96" y="-474.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">IdentityConfig</text>
+<polygon fill="none" stroke="#9fb2cc" points="0.5,-427 0.5,-463 265.5,-463 265.5,-427 0.5,-427"/>
+<text text-anchor="start" x="6.5" y="-448.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ passwordEncoder(): PasswordEncoder</text>
+<text text-anchor="start" x="6.5" y="-436.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ createDemoUsers(DemoUsers): ApplicationRunner</text>
 </g>
-<!-- ma.fiq.identity.UserRepository -->
+<!-- ma.fiq.identity.service.DemoUsers -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="787,-267.5 787,-348.5 1247,-348.5 1247,-267.5 787,-267.5"/>
-<polygon fill="#ffc247" stroke="transparent" points="787,-315 787,-348 1247,-348 1247,-315 787,-315"/>
-<polygon fill="none" stroke="#9fb2cc" points="787,-315 787,-348 1247,-348 1247,-315 787,-315"/>
-<text text-anchor="start" x="994" y="-334.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«interface»</text>
-<text text-anchor="start" x="977" y="-324.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">UserRepository</text>
-<polygon fill="none" stroke="#9fb2cc" points="787,-267 787,-315 1247,-315 1247,-267 787,-267"/>
-<text text-anchor="start" x="793" y="-300.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ findByEmail(String): Optional&lt;User&gt;</text>
-<text text-anchor="start" x="793" y="-288.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ lockByEmail(String): Optional&lt;User&gt;</text>
-<text text-anchor="start" x="793" y="-276.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ findByEmailContainingOrNameContainingIgnoreCase(String, String, Pageable): Page&lt;User&gt;</text>
+<polygon fill="#ffffff" stroke="transparent" points="394.5,-403 394.5,-513 557.5,-513 557.5,-403 394.5,-403"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="395,-487 395,-513 558,-513 558,-487 395,-487"/>
+<polygon fill="none" stroke="#9fb2cc" points="395,-487 395,-513 558,-513 558,-487 395,-487"/>
+<text text-anchor="start" x="447" y="-498.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">DemoUsers</text>
+<polygon fill="none" stroke="#9fb2cc" points="395,-427 395,-487 558,-487 558,-427 395,-427"/>
+<text text-anchor="start" x="401" y="-472.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; users: UserRepository</text>
+<text text-anchor="start" x="401" y="-460.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; passwords: PasswordEncoder</text>
+<text text-anchor="start" x="401" y="-448.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; outbox: Outbox</text>
+<text text-anchor="start" x="401" y="-436.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; password: String</text>
+<polygon fill="none" stroke="#9fb2cc" points="395,-403 395,-427 558,-427 558,-403 395,-403"/>
+<text text-anchor="start" x="401" y="-412.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ create(): void</text>
 </g>
-<!-- ma.fiq.identity.IdentityConfig&#45;&gt;ma.fiq.identity.UserRepository -->
+<!-- ma.fiq.identity.config.IdentityConfig&#45;&gt;ma.fiq.identity.service.DemoUsers -->
 <g class="edge">
 
-<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M722.29,-352.82C741.01,-349.96 760.12,-347.05 779.15,-344.14"/>
-<polygon fill="#9fb2cc" stroke="#9fb2cc" points="786.73,-342.99 779.82,-347.45 783.02,-343.55 779.31,-344.12 779.31,-344.12 779.31,-344.12 783.02,-343.55 778.81,-340.78 786.73,-342.99 786.73,-342.99"/>
+<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M265.04,-458C305.74,-458 349.58,-458 386.62,-458"/>
+<polygon fill="#9fb2cc" stroke="#9fb2cc" points="394.41,-458 386.91,-461.38 390.66,-458 386.91,-458 386.91,-458 386.91,-458 390.66,-458 386.91,-454.63 394.41,-458 394.41,-458"/>
 </g>
-<!-- ma.fiq.identity.IdentityController -->
+<!-- ma.fiq.identity.controller.IdentityController -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="0,-126 0,-344 260,-344 260,-126 0,-126"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="0,-318 0,-344 260,-344 260,-318 0,-318"/>
-<polygon fill="none" stroke="#9fb2cc" points="0,-318 0,-344 260,-344 260,-318 0,-318"/>
-<text text-anchor="start" x="84.5" y="-329.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">IdentityController</text>
-<polygon fill="none" stroke="#9fb2cc" points="0,-282 0,-318 260,-318 260,-282 0,-282"/>
-<text text-anchor="start" x="6" y="-303.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; service: IdentityService</text>
-<text text-anchor="start" x="6" y="-291.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; users: UserRepository</text>
-<polygon fill="none" stroke="#9fb2cc" points="0,-126 0,-282 260,-282 260,-126 0,-126"/>
-<text text-anchor="start" x="6" y="-267.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ register(RegisterRequest): void</text>
-<text text-anchor="start" x="6" y="-255.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ resend(EmailRequest): void</text>
-<text text-anchor="start" x="6" y="-243.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ verify(TokenRequest): void</text>
-<text text-anchor="start" x="6" y="-231.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ forgot(EmailRequest): void</text>
-<text text-anchor="start" x="6" y="-219.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ reset(ResetPasswordRequest): void</text>
-<text text-anchor="start" x="6" y="-207.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ changePassword(ChangePasswordRequest): void</text>
-<text text-anchor="start" x="6" y="-195.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ events(): List&lt;SecurityEventView&gt;</text>
-<text text-anchor="start" x="6" y="-183.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ list(String, int): PageResult&lt;AdminUser&gt;</text>
-<text text-anchor="start" x="6" y="-171.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ status(UUID, StatusRequest): void</text>
-<text text-anchor="start" x="6" y="-159.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ login(InternalLogin): Principal</text>
-<text text-anchor="start" x="6" y="-147.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ guest(InternalGuest): Principal</text>
-<text text-anchor="start" x="6" y="-135.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ oauth(InternalOAuth): Principal</text>
+<polygon fill="#ffffff" stroke="transparent" points="2.5,-114 2.5,-320 262.5,-320 262.5,-114 2.5,-114"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="2.5,-294 2.5,-320 262.5,-320 262.5,-294 2.5,-294"/>
+<polygon fill="none" stroke="#9fb2cc" points="2.5,-294 2.5,-320 262.5,-320 262.5,-294 2.5,-294"/>
+<text text-anchor="start" x="87" y="-305.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">IdentityController</text>
+<polygon fill="none" stroke="#9fb2cc" points="2.5,-270 2.5,-294 262.5,-294 262.5,-270 2.5,-270"/>
+<text text-anchor="start" x="8.5" y="-279.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; service: IdentityService</text>
+<polygon fill="none" stroke="#9fb2cc" points="2.5,-114 2.5,-270 262.5,-270 262.5,-114 2.5,-114"/>
+<text text-anchor="start" x="8.5" y="-255.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ register(RegisterRequest): void</text>
+<text text-anchor="start" x="8.5" y="-243.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ resend(EmailRequest): void</text>
+<text text-anchor="start" x="8.5" y="-231.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ verify(TokenRequest): void</text>
+<text text-anchor="start" x="8.5" y="-219.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ forgot(EmailRequest): void</text>
+<text text-anchor="start" x="8.5" y="-207.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ reset(ResetPasswordRequest): void</text>
+<text text-anchor="start" x="8.5" y="-195.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ changePassword(ChangePasswordRequest): void</text>
+<text text-anchor="start" x="8.5" y="-183.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ events(): List&lt;SecurityEventView&gt;</text>
+<text text-anchor="start" x="8.5" y="-171.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ list(String, int): PageResult&lt;AdminUser&gt;</text>
+<text text-anchor="start" x="8.5" y="-159.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ status(UUID, StatusRequest): void</text>
+<text text-anchor="start" x="8.5" y="-147.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ login(InternalLogin): Principal</text>
+<text text-anchor="start" x="8.5" y="-135.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ guest(InternalGuest): Principal</text>
+<text text-anchor="start" x="8.5" y="-123.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ oauth(InternalOAuth): Principal</text>
 </g>
-<!-- ma.fiq.identity.IdentityService -->
+<!-- ma.fiq.identity.service.IdentityService -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="377.5,-8.5 377.5,-289.5 669.5,-289.5 669.5,-8.5 377.5,-8.5"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="377.5,-263 377.5,-289 669.5,-289 669.5,-263 377.5,-263"/>
-<polygon fill="none" stroke="#9fb2cc" points="377.5,-263 377.5,-289 669.5,-289 669.5,-263 377.5,-263"/>
-<text text-anchor="start" x="485" y="-274.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">IdentityService</text>
-<polygon fill="none" stroke="#9fb2cc" points="377.5,-146 377.5,-263 669.5,-263 669.5,-146 377.5,-146"/>
-<text text-anchor="start" x="383.5" y="-249.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; MAX_ATTEMPTS: int</text>
-<text text-anchor="start" x="383.5" y="-239.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; LOCK: Duration</text>
-<text text-anchor="start" x="383.5" y="-228.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; users: UserRepository</text>
-<text text-anchor="start" x="383.5" y="-218.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; passwords: PasswordEncoder</text>
-<text text-anchor="start" x="383.5" y="-207.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; jdbc: JdbcClient</text>
-<text text-anchor="start" x="383.5" y="-197.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; outbox: Outbox</text>
-<text text-anchor="start" x="383.5" y="-186.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; redis: StringRedisTemplate</text>
-<text text-anchor="start" x="383.5" y="-176.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; appUrl: String</text>
-<text text-anchor="start" x="383.5" y="-165.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; decoyHash: String</text>
-<text text-anchor="start" x="383.5" y="-155.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; GUEST: Map&lt;String, String&gt;</text>
-<polygon fill="none" stroke="#9fb2cc" points="377.5,-8 377.5,-146 669.5,-146 669.5,-8 377.5,-8"/>
-<text text-anchor="start" x="383.5" y="-132.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ register(RegisterRequest): void</text>
-<text text-anchor="start" x="383.5" y="-122.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ resendVerification(String): void</text>
-<text text-anchor="start" x="383.5" y="-111.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ verifyEmail(String): void</text>
-<text text-anchor="start" x="383.5" y="-101.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ forgot(String): void</text>
-<text text-anchor="start" x="383.5" y="-90.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ reset(ResetPasswordRequest): void</text>
-<text text-anchor="start" x="383.5" y="-80.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ changePassword(UUID, ChangePasswordRequest): void</text>
-<text text-anchor="start" x="383.5" y="-69.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ login(InternalLogin): Principal</text>
-<text text-anchor="start" x="383.5" y="-59.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ guest(InternalGuest): Principal</text>
-<text text-anchor="start" x="383.5" y="-48.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ oauth(InternalOAuth): Principal</text>
-<text text-anchor="start" x="383.5" y="-38.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ events(UUID): List&lt;SecurityEventView&gt;</text>
-<text text-anchor="start" x="383.5" y="-27.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setStatus(UUID, UUID, String): void</text>
-<text text-anchor="start" x="383.5" y="-17.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">~ principal(User): Principal</text>
+<polygon fill="#ffffff" stroke="transparent" points="330,-61 330,-373 622,-373 622,-61 330,-61"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="330,-347 330,-373 622,-373 622,-347 330,-347"/>
+<polygon fill="none" stroke="#9fb2cc" points="330,-347 330,-373 622,-373 622,-347 330,-347"/>
+<text text-anchor="start" x="437.5" y="-358.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">IdentityService</text>
+<polygon fill="none" stroke="#9fb2cc" points="330,-209 330,-347 622,-347 622,-209 330,-209"/>
+<text text-anchor="start" x="336" y="-333.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; MAX_ATTEMPTS: int</text>
+<text text-anchor="start" x="336" y="-323.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; LOCK: Duration</text>
+<text text-anchor="start" x="336" y="-312.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; users: UserRepository</text>
+<text text-anchor="start" x="336" y="-302.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; passwords: PasswordEncoder</text>
+<text text-anchor="start" x="336" y="-291.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; linkedAccounts: LinkedAccountRepository</text>
+<text text-anchor="start" x="336" y="-281.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; securityEvents: SecurityEventRepository</text>
+<text text-anchor="start" x="336" y="-270.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; tokens: TokenRepository</text>
+<text text-anchor="start" x="336" y="-260.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; outbox: Outbox</text>
+<text text-anchor="start" x="336" y="-249.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; redis: StringRedisTemplate</text>
+<text text-anchor="start" x="336" y="-239.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; appUrl: String</text>
+<text text-anchor="start" x="336" y="-228.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; decoyHash: String</text>
+<text text-anchor="start" x="336" y="-218.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; GUEST: Map&lt;String, String&gt;</text>
+<polygon fill="none" stroke="#9fb2cc" points="330,-61 330,-209 622,-209 622,-61 330,-61"/>
+<text text-anchor="start" x="336" y="-195.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ register(RegisterRequest): void</text>
+<text text-anchor="start" x="336" y="-185.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ resendVerification(String): void</text>
+<text text-anchor="start" x="336" y="-174.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ verifyEmail(String): void</text>
+<text text-anchor="start" x="336" y="-164.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ forgot(String): void</text>
+<text text-anchor="start" x="336" y="-153.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ reset(ResetPasswordRequest): void</text>
+<text text-anchor="start" x="336" y="-143.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ changePassword(UUID, ChangePasswordRequest): void</text>
+<text text-anchor="start" x="336" y="-132.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ login(InternalLogin): Principal</text>
+<text text-anchor="start" x="336" y="-122.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ guest(InternalGuest): Principal</text>
+<text text-anchor="start" x="336" y="-111.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ oauth(InternalOAuth): Principal</text>
+<text text-anchor="start" x="336" y="-101.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ events(UUID): List&lt;SecurityEventView&gt;</text>
+<text text-anchor="start" x="336" y="-90.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ search(String, int): PageResult&lt;AdminUser&gt;</text>
+<text text-anchor="start" x="336" y="-80.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ setStatus(UUID, UUID, String): void</text>
+<text text-anchor="start" x="336" y="-69.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ principal(User): Principal</text>
 </g>
-<!-- ma.fiq.identity.IdentityController&#45;&gt;ma.fiq.identity.IdentityService -->
+<!-- ma.fiq.identity.controller.IdentityController&#45;&gt;ma.fiq.identity.service.IdentityService -->
 <g class="edge">
 
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M260.01,-206.66C295.05,-198.96 333.34,-190.55 369.58,-182.59"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="377.28,-180.9 370.67,-185.81 373.63,-181.8 369.97,-182.61 369.95,-182.51 369.93,-182.41 373.59,-181.61 369.23,-179.21 377.28,-180.9 377.28,-180.9"/>
-<text text-anchor="middle" x="374.28" y="-172.9" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M262.61,-217C282.12,-217 302.4,-217 322.35,-217"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="329.98,-217 322.48,-220.38 326.23,-217.1 322.48,-217.1 322.48,-217 322.48,-216.9 326.23,-216.9 322.48,-213.63 329.98,-217 329.98,-217"/>
+<text text-anchor="middle" x="326.98" y="-209" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.identity.IdentityController&#45;&gt;ma.fiq.identity.UserRepository -->
-<g class="edge">
-
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M260.02,-284.4C281.44,-290.81 303.64,-296.39 325,-300 474.62,-325.29 645.08,-327.54 779.25,-323.35"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="786.82,-323.1 779.44,-326.72 783.08,-323.32 779.33,-323.45 779.33,-323.35 779.33,-323.25 783.07,-323.12 779.22,-319.97 786.82,-323.1 786.82,-323.1"/>
-<text text-anchor="middle" x="783.82" y="-315.1" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
-</g>
-<!-- ma.fiq.identity.User -->
+<!-- ma.fiq.identity.model.User -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="1312,0 1312,-530 1481,-530 1481,0 1312,0"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="1312.5,-504 1312.5,-530 1481.5,-530 1481.5,-504 1312.5,-504"/>
-<polygon fill="none" stroke="#9fb2cc" points="1312.5,-504 1312.5,-530 1481.5,-530 1481.5,-504 1312.5,-504"/>
-<text text-anchor="start" x="1385" y="-515.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">User</text>
-<polygon fill="none" stroke="#9fb2cc" points="1312.5,-336 1312.5,-504 1481.5,-504 1481.5,-336 1312.5,-336"/>
-<text text-anchor="start" x="1318.5" y="-489.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: UUID</text>
-<text text-anchor="start" x="1318.5" y="-477.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
-<text text-anchor="start" x="1318.5" y="-465.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; name: String</text>
-<text text-anchor="start" x="1318.5" y="-453.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; passwordHash: String</text>
-<text text-anchor="start" x="1318.5" y="-441.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; role: String</text>
-<text text-anchor="start" x="1318.5" y="-429.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; status: String</text>
-<text text-anchor="start" x="1318.5" y="-417.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; emailVerified: boolean</text>
-<text text-anchor="start" x="1318.5" y="-405.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; language: String</text>
-<text text-anchor="start" x="1318.5" y="-393.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; failedAttempts: int</text>
-<text text-anchor="start" x="1318.5" y="-381.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; lockedUntil: Instant</text>
-<text text-anchor="start" x="1318.5" y="-369.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; demo: boolean</text>
-<text text-anchor="start" x="1318.5" y="-357.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; createdAt: Instant</text>
-<text text-anchor="start" x="1318.5" y="-345.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; version: Long</text>
-<polygon fill="none" stroke="#9fb2cc" points="1312.5,0 1312.5,-336 1481.5,-336 1481.5,0 1312.5,0"/>
-<text text-anchor="start" x="1318.5" y="-321.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ roles(): List&lt;String&gt;</text>
-<text text-anchor="start" x="1318.5" y="-309.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getId(): UUID</text>
-<text text-anchor="start" x="1318.5" y="-297.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getEmail(): String</text>
-<text text-anchor="start" x="1318.5" y="-285.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getName(): String</text>
-<text text-anchor="start" x="1318.5" y="-273.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getPasswordHash(): String</text>
-<text text-anchor="start" x="1318.5" y="-261.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getRole(): String</text>
-<text text-anchor="start" x="1318.5" y="-249.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getStatus(): String</text>
-<text text-anchor="start" x="1318.5" y="-237.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ isEmailVerified(): boolean</text>
-<text text-anchor="start" x="1318.5" y="-225.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getLanguage(): String</text>
-<text text-anchor="start" x="1318.5" y="-213.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getFailedAttempts(): int</text>
-<text text-anchor="start" x="1318.5" y="-201.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getLockedUntil(): Instant</text>
-<text text-anchor="start" x="1318.5" y="-189.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ isDemo(): boolean</text>
-<text text-anchor="start" x="1318.5" y="-177.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getCreatedAt(): Instant</text>
-<text text-anchor="start" x="1318.5" y="-165.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getVersion(): Long</text>
-<text text-anchor="start" x="1318.5" y="-153.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setId(UUID): void</text>
-<text text-anchor="start" x="1318.5" y="-141.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setEmail(String): void</text>
-<text text-anchor="start" x="1318.5" y="-129.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setName(String): void</text>
-<text text-anchor="start" x="1318.5" y="-117.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setPasswordHash(String): void</text>
-<text text-anchor="start" x="1318.5" y="-105.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setRole(String): void</text>
-<text text-anchor="start" x="1318.5" y="-93.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setStatus(String): void</text>
-<text text-anchor="start" x="1318.5" y="-81.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setEmailVerified(boolean): void</text>
-<text text-anchor="start" x="1318.5" y="-69.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setLanguage(String): void</text>
-<text text-anchor="start" x="1318.5" y="-57.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setFailedAttempts(int): void</text>
-<text text-anchor="start" x="1318.5" y="-45.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setLockedUntil(Instant): void</text>
-<text text-anchor="start" x="1318.5" y="-33.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setDemo(boolean): void</text>
-<text text-anchor="start" x="1318.5" y="-21.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setCreatedAt(Instant): void</text>
-<text text-anchor="start" x="1318.5" y="-9.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setVersion(Long): void</text>
+<polygon fill="#ffffff" stroke="transparent" points="1212,-28 1212,-558 1381,-558 1381,-28 1212,-28"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="1212.5,-532 1212.5,-558 1381.5,-558 1381.5,-532 1212.5,-532"/>
+<polygon fill="none" stroke="#9fb2cc" points="1212.5,-532 1212.5,-558 1381.5,-558 1381.5,-532 1212.5,-532"/>
+<text text-anchor="start" x="1285" y="-543.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">User</text>
+<polygon fill="none" stroke="#9fb2cc" points="1212.5,-364 1212.5,-532 1381.5,-532 1381.5,-364 1212.5,-364"/>
+<text text-anchor="start" x="1218.5" y="-517.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: UUID</text>
+<text text-anchor="start" x="1218.5" y="-505.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
+<text text-anchor="start" x="1218.5" y="-493.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; name: String</text>
+<text text-anchor="start" x="1218.5" y="-481.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; passwordHash: String</text>
+<text text-anchor="start" x="1218.5" y="-469.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; role: String</text>
+<text text-anchor="start" x="1218.5" y="-457.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; status: String</text>
+<text text-anchor="start" x="1218.5" y="-445.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; emailVerified: boolean</text>
+<text text-anchor="start" x="1218.5" y="-433.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; language: String</text>
+<text text-anchor="start" x="1218.5" y="-421.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; failedAttempts: int</text>
+<text text-anchor="start" x="1218.5" y="-409.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; lockedUntil: Instant</text>
+<text text-anchor="start" x="1218.5" y="-397.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; demo: boolean</text>
+<text text-anchor="start" x="1218.5" y="-385.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; createdAt: Instant</text>
+<text text-anchor="start" x="1218.5" y="-373.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; version: Long</text>
+<polygon fill="none" stroke="#9fb2cc" points="1212.5,-28 1212.5,-364 1381.5,-364 1381.5,-28 1212.5,-28"/>
+<text text-anchor="start" x="1218.5" y="-349.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ roles(): List&lt;String&gt;</text>
+<text text-anchor="start" x="1218.5" y="-337.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getId(): UUID</text>
+<text text-anchor="start" x="1218.5" y="-325.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getEmail(): String</text>
+<text text-anchor="start" x="1218.5" y="-313.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getName(): String</text>
+<text text-anchor="start" x="1218.5" y="-301.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getPasswordHash(): String</text>
+<text text-anchor="start" x="1218.5" y="-289.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getRole(): String</text>
+<text text-anchor="start" x="1218.5" y="-277.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getStatus(): String</text>
+<text text-anchor="start" x="1218.5" y="-265.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ isEmailVerified(): boolean</text>
+<text text-anchor="start" x="1218.5" y="-253.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getLanguage(): String</text>
+<text text-anchor="start" x="1218.5" y="-241.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getFailedAttempts(): int</text>
+<text text-anchor="start" x="1218.5" y="-229.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getLockedUntil(): Instant</text>
+<text text-anchor="start" x="1218.5" y="-217.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ isDemo(): boolean</text>
+<text text-anchor="start" x="1218.5" y="-205.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getCreatedAt(): Instant</text>
+<text text-anchor="start" x="1218.5" y="-193.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getVersion(): Long</text>
+<text text-anchor="start" x="1218.5" y="-181.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setId(UUID): void</text>
+<text text-anchor="start" x="1218.5" y="-169.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setEmail(String): void</text>
+<text text-anchor="start" x="1218.5" y="-157.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setName(String): void</text>
+<text text-anchor="start" x="1218.5" y="-145.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setPasswordHash(String): void</text>
+<text text-anchor="start" x="1218.5" y="-133.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setRole(String): void</text>
+<text text-anchor="start" x="1218.5" y="-121.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setStatus(String): void</text>
+<text text-anchor="start" x="1218.5" y="-109.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setEmailVerified(boolean): void</text>
+<text text-anchor="start" x="1218.5" y="-97.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setLanguage(String): void</text>
+<text text-anchor="start" x="1218.5" y="-85.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setFailedAttempts(int): void</text>
+<text text-anchor="start" x="1218.5" y="-73.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setLockedUntil(Instant): void</text>
+<text text-anchor="start" x="1218.5" y="-61.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setDemo(boolean): void</text>
+<text text-anchor="start" x="1218.5" y="-49.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setCreatedAt(Instant): void</text>
+<text text-anchor="start" x="1218.5" y="-37.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ setVersion(Long): void</text>
 </g>
-<!-- ma.fiq.identity.IdentityService&#45;&gt;ma.fiq.identity.User -->
+<!-- ma.fiq.identity.repository.LinkedAccountRepository -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="821.5,0 821.5,-86 1012.5,-86 1012.5,0 821.5,0"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="822,-60 822,-86 1013,-86 1013,-60 822,-60"/>
+<polygon fill="none" stroke="#9fb2cc" points="822,-60 822,-86 1013,-86 1013,-60 822,-60"/>
+<text text-anchor="start" x="849.5" y="-71.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">LinkedAccountRepository</text>
+<polygon fill="none" stroke="#9fb2cc" points="822,-36 822,-60 1013,-60 1013,-36 822,-36"/>
+<text text-anchor="start" x="828" y="-45.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; jdbc: JdbcClient</text>
+<polygon fill="none" stroke="#9fb2cc" points="822,0 822,-36 1013,-36 1013,0 822,0"/>
+<text text-anchor="start" x="828" y="-21.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ find(String, String): Optional&lt;UUID&gt;</text>
+<text text-anchor="start" x="828" y="-9.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ link(String, String, UUID): void</text>
+</g>
+<!-- ma.fiq.identity.repository.SecurityEventRepository -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="813.5,-266 813.5,-352 1020.5,-352 1020.5,-266 813.5,-266"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="814,-326 814,-352 1021,-352 1021,-326 814,-326"/>
+<polygon fill="none" stroke="#9fb2cc" points="814,-326 814,-352 1021,-352 1021,-326 814,-326"/>
+<text text-anchor="start" x="853.5" y="-337.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">SecurityEventRepository</text>
+<polygon fill="none" stroke="#9fb2cc" points="814,-302 814,-326 1021,-326 1021,-302 814,-302"/>
+<text text-anchor="start" x="820" y="-311.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; jdbc: JdbcClient</text>
+<polygon fill="none" stroke="#9fb2cc" points="814,-266 814,-302 1021,-302 1021,-266 814,-266"/>
+<text text-anchor="start" x="820" y="-287.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ recent(UUID): List&lt;SecurityEventView&gt;</text>
+<text text-anchor="start" x="820" y="-275.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ add(UUID, String, String, String): void</text>
+</g>
+<!-- ma.fiq.identity.repository.TokenRepository -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="809,-148 809,-246 1025,-246 1025,-148 809,-148"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="809,-220 809,-246 1025,-246 1025,-220 809,-220"/>
+<polygon fill="none" stroke="#9fb2cc" points="809,-220 809,-246 1025,-246 1025,-220 809,-220"/>
+<text text-anchor="start" x="873" y="-231.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">TokenRepository</text>
+<polygon fill="none" stroke="#9fb2cc" points="809,-196 809,-220 1025,-220 1025,-196 809,-196"/>
+<text text-anchor="start" x="815" y="-205.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; jdbc: JdbcClient</text>
+<polygon fill="none" stroke="#9fb2cc" points="809,-148 809,-196 1025,-196 1025,-148 809,-148"/>
+<text text-anchor="start" x="815" y="-181.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ discard(UUID, String): void</text>
+<text text-anchor="start" x="815" y="-169.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ create(String, UUID, String, Instant): void</text>
+<text text-anchor="start" x="815" y="-157.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ use(String, String): Optional&lt;UUID&gt;</text>
+</g>
+<!-- ma.fiq.identity.repository.UserRepository -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="687,-428.5 687,-509.5 1147,-509.5 1147,-428.5 687,-428.5"/>
+<polygon fill="#ffc247" stroke="transparent" points="687,-476 687,-509 1147,-509 1147,-476 687,-476"/>
+<polygon fill="none" stroke="#9fb2cc" points="687,-476 687,-509 1147,-509 1147,-476 687,-476"/>
+<text text-anchor="start" x="894" y="-495.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«interface»</text>
+<text text-anchor="start" x="877" y="-485.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">UserRepository</text>
+<polygon fill="none" stroke="#9fb2cc" points="687,-428 687,-476 1147,-476 1147,-428 687,-428"/>
+<text text-anchor="start" x="693" y="-461.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ findByEmail(String): Optional&lt;User&gt;</text>
+<text text-anchor="start" x="693" y="-449.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ lockByEmail(String): Optional&lt;User&gt;</text>
+<text text-anchor="start" x="693" y="-437.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ findByEmailContainingOrNameContainingIgnoreCase(String, String, Pageable): Page&lt;User&gt;</text>
+</g>
+<!-- ma.fiq.identity.repository.UserRepository&#45;&gt;ma.fiq.identity.model.User -->
 <g class="edge">
 
-<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M669.8,-168.35C850.43,-192.41 1153.3,-232.74 1304.24,-252.85"/>
-<polygon fill="#9fb2cc" stroke="#9fb2cc" points="1311.75,-253.85 1303.87,-256.2 1308.04,-253.35 1304.32,-252.86 1304.32,-252.86 1304.32,-252.86 1308.04,-253.35 1304.77,-249.51 1311.75,-253.85 1311.75,-253.85"/>
+<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M1123.54,-428.45C1131.57,-425.22 1139.42,-421.75 1147,-418 1167.35,-407.93 1187.28,-394.5 1205.59,-380.18"/>
+<polygon fill="#9fb2cc" stroke="#9fb2cc" points="1211.74,-375.29 1207.97,-382.6 1208.81,-377.63 1205.87,-379.96 1205.87,-379.96 1205.87,-379.96 1208.81,-377.63 1203.77,-377.32 1211.74,-375.29 1211.74,-375.29"/>
 </g>
-<!-- ma.fiq.identity.IdentityService&#45;&gt;ma.fiq.identity.UserRepository -->
+<!-- ma.fiq.identity.service.DemoUsers&#45;&gt;ma.fiq.identity.repository.UserRepository -->
 <g class="edge">
 
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M669.62,-199.85C707.72,-212.89 748.82,-226.71 787,-239 814.03,-247.7 842.96,-256.68 870.85,-265.16"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="878.3,-267.43 870.14,-268.48 874.68,-266.43 871.09,-265.34 871.12,-265.25 871.15,-265.15 874.74,-266.24 872.1,-262.02 878.3,-267.43 878.3,-267.43"/>
-<text text-anchor="middle" x="875.3" y="-259.43" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M557.52,-460.02C592.38,-460.89 635.2,-461.96 678.94,-463.06"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="686.55,-463.25 678.96,-466.44 682.79,-463.26 679.05,-463.16 679.05,-463.06 679.05,-462.96 682.8,-463.06 679.13,-459.69 686.55,-463.25 686.55,-463.25"/>
+<text text-anchor="middle" x="683.55" y="-455.25" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
 <!-- ma.fiq.common.events.Outbox -->
 <g class="node">
 
-<polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="1066,-167 968,-167 968,-131 1066,-131 1066,-167"/>
-<text text-anchor="middle" x="1017" y="-146.6" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::Outbox</text>
+<polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="966,-408 868,-408 868,-372 966,-372 966,-408"/>
+<text text-anchor="middle" x="917" y="-387.6" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::Outbox</text>
 </g>
-<!-- ma.fiq.identity.IdentityService&#45;&gt;ma.fiq.common.events.Outbox -->
+<!-- ma.fiq.identity.service.DemoUsers&#45;&gt;ma.fiq.common.events.Outbox -->
 <g class="edge">
 
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M669.64,-149C766.96,-149 889.73,-149 959.9,-149"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="967.78,-149 960.28,-152.38 964.03,-149.1 960.28,-149.1 960.28,-149 960.28,-148.9 964.03,-148.9 960.28,-145.63 967.78,-149 967.78,-149"/>
-<text text-anchor="middle" x="964.78" y="-141" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M557.59,-441.91C596.58,-434.41 644.13,-425.69 687,-419 745.89,-409.81 813.64,-401.51 860.08,-396.17"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="867.64,-395.3 860.57,-399.51 863.92,-395.83 860.2,-396.26 860.19,-396.16 860.17,-396.06 863.9,-395.63 859.8,-392.8 867.64,-395.3 867.64,-395.3"/>
+<text text-anchor="middle" x="864.64" y="-387.3" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.identity.UserRepository&#45;&gt;ma.fiq.identity.User -->
+<!-- ma.fiq.identity.service.IdentityService&#45;&gt;ma.fiq.identity.model.User -->
 <g class="edge">
 
-<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M1247.11,-281.9C1267.14,-279.62 1286.52,-277.41 1304.31,-275.39"/>
-<polygon fill="#9fb2cc" stroke="#9fb2cc" points="1311.84,-274.53 1304.77,-278.73 1308.11,-274.95 1304.39,-275.38 1304.39,-275.38 1304.39,-275.38 1308.11,-274.95 1304.01,-272.03 1311.84,-274.53 1311.84,-274.53"/>
+<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M622.24,-154.74C643.62,-147.83 665.63,-141.89 687,-138 787.57,-119.71 1052.98,-97.87 1147,-138 1168.4,-147.13 1188.2,-161.03 1205.9,-176.83"/>
+<polygon fill="#9fb2cc" stroke="#9fb2cc" points="1211.82,-182.26 1204.01,-179.68 1209.06,-179.72 1206.29,-177.19 1206.29,-177.19 1206.29,-177.19 1209.06,-179.72 1208.57,-174.7 1211.82,-182.26 1211.82,-182.26"/>
+</g>
+<!-- ma.fiq.identity.service.IdentityService&#45;&gt;ma.fiq.identity.repository.LinkedAccountRepository -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M622.11,-130.63C643.45,-119.76 665.5,-109.5 687,-101 727.4,-85.04 773.56,-72.35 813.81,-62.97"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="821.25,-61.26 814.7,-66.23 817.62,-62.2 813.97,-63.04 813.94,-62.94 813.92,-62.84 817.58,-62 813.19,-59.65 821.25,-61.26 821.25,-61.26"/>
+<text text-anchor="middle" x="818.25" y="-53.26" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.identity.service.IdentityService&#45;&gt;ma.fiq.identity.repository.SecurityEventRepository -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M622.27,-247.44C682.12,-259.99 750.32,-274.28 805.93,-285.93"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="813.34,-287.49 805.31,-289.25 809.65,-286.82 805.98,-286.05 806,-285.95 806.02,-285.85 809.69,-286.62 806.7,-282.65 813.34,-287.49 813.34,-287.49"/>
+<text text-anchor="middle" x="810.34" y="-279.49" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.identity.service.IdentityService&#45;&gt;ma.fiq.identity.repository.TokenRepository -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M622.27,-210.38C680.45,-207.73 746.52,-204.72 801.24,-202.23"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="808.89,-201.88 801.55,-205.59 805.15,-202.15 801.4,-202.32 801.39,-202.22 801.39,-202.12 805.14,-201.95 801.24,-198.85 808.89,-201.88 808.89,-201.88"/>
+<text text-anchor="middle" x="805.89" y="-193.88" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.identity.service.IdentityService&#45;&gt;ma.fiq.identity.repository.UserRepository -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M620.75,-373.15C641.67,-390.12 663.97,-405.68 687,-418 691.81,-420.58 696.75,-423.02 701.79,-425.35"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="708.71,-428.44 700.49,-428.46 705.25,-427 701.82,-425.47 701.87,-425.38 701.91,-425.29 705.33,-426.82 703.24,-422.3 708.71,-428.44 708.71,-428.44"/>
+<text text-anchor="middle" x="705.71" y="-420.44" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.identity.service.IdentityService&#45;&gt;ma.fiq.common.events.Outbox -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M622.02,-330.03C642.98,-342.46 664.94,-353.62 687,-362 743.4,-383.42 812.7,-389.33 860.2,-390.56"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="867.92,-390.73 860.35,-393.94 864.17,-390.75 860.42,-390.67 860.43,-390.57 860.43,-390.47 864.18,-390.55 860.5,-387.19 867.92,-390.73 867.92,-390.73"/>
+<text text-anchor="middle" x="864.92" y="-393.73" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
 </g>
 </svg>
-<text x="8" y="582" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#0c1c36">Types sans relation directe (requêtes, réponses, démarrage)</text><svg x="0" y="598" width="828" height="327"
+<text x="8" y="610" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#0c1c36">Types sans relation directe (requêtes, réponses, démarrage)</text><svg x="0" y="626" width="828" height="327"
  viewBox="0.00 0.00 828.00 327.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <g class="graph" transform="scale(1 1) rotate(0) translate(4 323)">
 
-<!-- ma.fiq.identity.Dto$AdminUser -->
+<!-- ma.fiq.identity.model.Dto$AdminUser -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="0,-178 0,-319 124,-319 124,-178 0,-178"/>
@@ -208,7 +293,7 @@
 <text text-anchor="start" x="6" y="-199.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; demo: boolean</text>
 <text text-anchor="start" x="6" y="-187.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; createdAt: Instant</text>
 </g>
-<!-- ma.fiq.identity.Dto$InternalOAuth -->
+<!-- ma.fiq.identity.model.Dto$InternalOAuth -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="138,-190 138,-319 262,-319 262,-190 138,-190"/>
@@ -225,7 +310,7 @@
 <text text-anchor="start" x="144" y="-211.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; ip: String</text>
 <text text-anchor="start" x="144" y="-199.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
 </g>
-<!-- ma.fiq.identity.Dto$InternalLogin -->
+<!-- ma.fiq.identity.model.Dto$InternalLogin -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="150,-71 150,-164 249,-164 249,-71 150,-71"/>
@@ -239,7 +324,7 @@
 <text text-anchor="start" x="156.5" y="-92.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; ip: String</text>
 <text text-anchor="start" x="156.5" y="-80.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
 </g>
-<!-- ma.fiq.identity.Dto$Principal -->
+<!-- ma.fiq.identity.model.Dto$Principal -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="715,-226 715,-319 820,-319 820,-226 715,-226"/>
@@ -253,7 +338,7 @@
 <text text-anchor="start" x="721.5" y="-247.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; name: String</text>
 <text text-anchor="start" x="721.5" y="-235.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; roles: List&lt;String&gt;</text>
 </g>
-<!-- ma.fiq.identity.Dto$RegisterRequest -->
+<!-- ma.fiq.identity.model.Dto$RegisterRequest -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="12,-71 12,-164 112,-164 112,-71 12,-71"/>
@@ -267,7 +352,7 @@
 <text text-anchor="start" x="18" y="-92.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; password: String</text>
 <text text-anchor="start" x="18" y="-80.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; language: String</text>
 </g>
-<!-- ma.fiq.identity.Dto$SecurityEventView -->
+<!-- ma.fiq.identity.model.Dto$SecurityEventView -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="589,-226 589,-319 699,-319 699,-226 589,-226"/>
@@ -281,7 +366,7 @@
 <text text-anchor="start" x="595" y="-247.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
 <text text-anchor="start" x="595" y="-235.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; at: Instant</text>
 </g>
-<!-- ma.fiq.identity.Dto$InternalGuest -->
+<!-- ma.fiq.identity.model.Dto$InternalGuest -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="301,-83 301,-164 398,-164 398,-83 301,-83"/>
@@ -294,7 +379,7 @@
 <text text-anchor="start" x="307.5" y="-104.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; ip: String</text>
 <text text-anchor="start" x="307.5" y="-92.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
 </g>
-<!-- ma.fiq.identity.Dto$ChangePasswordRequest -->
+<!-- ma.fiq.identity.model.Dto$ChangePasswordRequest -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="276,-250 276,-319 423,-319 423,-250 276,-250"/>
@@ -306,7 +391,7 @@
 <text text-anchor="start" x="282.5" y="-271.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; currentPassword: String</text>
 <text text-anchor="start" x="282.5" y="-259.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; newPassword: String</text>
 </g>
-<!-- ma.fiq.identity.Dto$LoginRequest -->
+<!-- ma.fiq.identity.model.Dto$LoginRequest -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="456,-95 456,-164 555,-164 555,-95 456,-95"/>
@@ -318,7 +403,7 @@
 <text text-anchor="start" x="462.5" y="-116.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
 <text text-anchor="start" x="462.5" y="-104.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; password: String</text>
 </g>
-<!-- ma.fiq.identity.Dto$ResetPasswordRequest -->
+<!-- ma.fiq.identity.model.Dto$ResetPasswordRequest -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="437,-250 437,-319 574,-319 574,-250 437,-250"/>
@@ -330,7 +415,17 @@
 <text text-anchor="start" x="443.5" y="-271.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; token: String</text>
 <text text-anchor="start" x="443.5" y="-259.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; password: String</text>
 </g>
-<!-- ma.fiq.identity.Dto$EmailRequest -->
+<!-- ma.fiq.identity.IdentityApplication -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="588,-114 588,-164 701,-164 701,-114 588,-114"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="588.5,-138 588.5,-164 701.5,-164 701.5,-138 588.5,-138"/>
+<polygon fill="none" stroke="#9fb2cc" points="588.5,-138 588.5,-164 701.5,-164 701.5,-138 588.5,-138"/>
+<text text-anchor="start" x="595.5" y="-149.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">IdentityApplication</text>
+<polygon fill="none" stroke="#9fb2cc" points="588.5,-114 588.5,-138 701.5,-138 701.5,-114 588.5,-114"/>
+<text text-anchor="start" x="594.5" y="-124.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ main(String[]): void</text>
+</g>
+<!-- ma.fiq.identity.model.Dto$EmailRequest -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="157,0 157,-57 242,-57 242,0 157,0"/>
@@ -341,7 +436,7 @@
 <polygon fill="none" stroke="#9fb2cc" points="157.5,0.5 157.5,-23.5 242.5,-23.5 242.5,0.5 157.5,0.5"/>
 <text text-anchor="start" x="163.5" y="-9.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
 </g>
-<!-- ma.fiq.identity.Dto$StatusRequest -->
+<!-- ma.fiq.identity.model.Dto$StatusRequest -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="722,-107 722,-164 812,-164 812,-107 722,-107"/>
@@ -352,7 +447,7 @@
 <polygon fill="none" stroke="#9fb2cc" points="722,-106.5 722,-130.5 812,-130.5 812,-106.5 722,-106.5"/>
 <text text-anchor="start" x="728" y="-116.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; status: String</text>
 </g>
-<!-- ma.fiq.identity.Dto$TokenRequest -->
+<!-- ma.fiq.identity.model.Dto$TokenRequest -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="18,0 18,-57 106,-57 106,0 18,0"/>
@@ -362,16 +457,6 @@
 <text text-anchor="start" x="25" y="-33.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">TokenRequest</text>
 <polygon fill="none" stroke="#9fb2cc" points="18,0.5 18,-23.5 106,-23.5 106,0.5 18,0.5"/>
 <text text-anchor="start" x="24" y="-9.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; token: String</text>
-</g>
-<!-- ma.fiq.identity.IdentityApplication -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="588,-114 588,-164 701,-164 701,-114 588,-114"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="588.5,-138 588.5,-164 701.5,-164 701.5,-138 588.5,-138"/>
-<polygon fill="none" stroke="#9fb2cc" points="588.5,-138 588.5,-164 701.5,-164 701.5,-138 588.5,-138"/>
-<text text-anchor="start" x="595.5" y="-149.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">IdentityApplication</text>
-<polygon fill="none" stroke="#9fb2cc" points="588.5,-114 588.5,-138 701.5,-138 701.5,-114 588.5,-114"/>
-<text text-anchor="start" x="594.5" y="-124.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ main(String[]): void</text>
 </g>
 </g>
 </svg>

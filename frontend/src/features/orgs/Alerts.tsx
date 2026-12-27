@@ -49,6 +49,7 @@ function Alerts({ o }: { o: Org }) {
   return (
     <>
       <PageHead
+        scene="alerts"
         title={t('org.alerts')}
         action={
           <Segmented

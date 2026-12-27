@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Draws the UML class diagrams in docs/diagrams/classes from the compiled backend, so they cannot disagree with the code.
-Needs: backend/*/target/classes (any Maven build), javap and Graphviz.   Usage: python3 scripts/class-diagrams.py"""
+Needs: ./scripts/test.sh static (or any Maven build), javap and Graphviz.   Usage: python3 scripts/class-diagrams.py"""
 import html, json, re, subprocess
 from pathlib import Path
 
@@ -34,7 +34,9 @@ def split(args):
 
 
 def load(module):
-    base = ROOT / 'backend' / module / 'target/classes'
+    # scripts/test.sh compiles a copy, which is always as recent as the last test run.
+    copy = ROOT / '.test-work/backend' / module / 'target/classes'
+    base = copy if copy.exists() else ROOT / 'backend' / module / 'target/classes'
     files = sorted(str(f) for f in base.rglob('*.class') if not re.search(r'\$\d', f.name) and 'module-info' not in f.name)
     text = subprocess.run(['javap', '-p', *files], capture_output=True, text=True, check=True).stdout
     types = []

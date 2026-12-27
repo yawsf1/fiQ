@@ -51,7 +51,7 @@ So:
 
 ## How fiQ's own model learned
 
-[`PatternModelTraining`](../backend/submission/src/test/java/ma/fiq/submission/analysis/PatternModelTraining.java) (run by `./scripts/test.sh train`) fits a logistic regression on the variants of the library, on ordinary messages and on `DEV`. To see whether it learned how scams are written and not only these scams, whole families were left out of the training and then shown to it. At the level where fiQ warns (0.85) it flagged 82% of them with about 2% false alarms. The previous version, at the level it used, flagged 76% with 2.5%. Its confidence is calibrated on those left-out families, so 0.9 means right about nine times in ten.
+[`PatternModelTraining`](../backend/submission/src/test/java/ma/fiq/submission/service/analysis/PatternModelTraining.java) (run by `./scripts/test.sh train`) fits a logistic regression on the variants of the library, on ordinary messages and on `DEV`. To see whether it learned how scams are written and not only these scams, whole families were left out of the training and then shown to it. At the level where fiQ warns (0.85) it flagged 82% of them with about 2% false alarms. The previous version, at the level it used, flagged 76% with 2.5%. Its confidence is calibrated on those left-out families, so 0.9 means right about nine times in ten.
 
 The line between "the same scam" and "a similar message" in the library (0.81) comes from `./scripts/test.sh library`: the closest ordinary message reached 0.793.
 

@@ -1,266 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1912 1665" width="1912" height="1665"><rect width="1912" height="1665" fill="#f6f9fc"/><svg x="0" y="0" width="1912" height="1537"
- viewBox="0.00 0.00 1912.00 1536.51" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g class="graph" transform="scale(1 1) rotate(0) translate(4 1532.51)">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1896 1453" width="1896" height="1453"><rect width="1896" height="1453" fill="#f6f9fc"/><svg x="0" y="0" width="1896" height="1282"
+ viewBox="0.00 0.00 1896.00 1281.50" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(4 1277.5)">
 
-<!-- ma.fiq.gateway.AuthController$Bootstrap -->
+<!-- ma.fiq.gateway.SessionUser$Token -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="1187.5,-1352.5 1187.5,-1457.5 1282.5,-1457.5 1282.5,-1352.5 1187.5,-1352.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="1188,-1424 1188,-1457 1283,-1457 1283,-1424 1188,-1424"/>
-<polygon fill="none" stroke="#9fb2cc" points="1188,-1424 1188,-1457 1283,-1457 1283,-1424 1188,-1424"/>
-<text text-anchor="start" x="1217" y="-1443.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="1209.5" y="-1433.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Bootstrap</text>
-<polygon fill="none" stroke="#9fb2cc" points="1188,-1352 1188,-1424 1283,-1424 1283,-1352 1188,-1352"/>
-<text text-anchor="start" x="1194" y="-1409.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; me: Me</text>
-<text text-anchor="start" x="1194" y="-1397.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; oidc: External</text>
-<text text-anchor="start" x="1194" y="-1385.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; demo: boolean</text>
-<text text-anchor="start" x="1194" y="-1373.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; guests: boolean</text>
-<text text-anchor="start" x="1194" y="-1361.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; link: String</text>
-</g>
-<!-- ma.fiq.gateway.AuthController$External -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1541.5,-1418.5 1541.5,-1475.5 1642.5,-1475.5 1642.5,-1418.5 1541.5,-1418.5"/>
-<polygon fill="#d9f1e7" stroke="transparent" points="1542,-1442 1542,-1475 1643,-1475 1643,-1442 1542,-1442"/>
-<polygon fill="none" stroke="#9fb2cc" points="1542,-1442 1542,-1475 1643,-1475 1643,-1442 1542,-1442"/>
-<text text-anchor="start" x="1575.5" y="-1461.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«enum»</text>
-<text text-anchor="start" x="1571" y="-1451.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">External</text>
-<polygon fill="none" stroke="#9fb2cc" points="1542,-1418 1542,-1442 1643,-1442 1643,-1418 1542,-1418"/>
-<text text-anchor="start" x="1548" y="-1427.6" font-family="Helvetica,sans-Serif" font-size="10.50">GOOGLE, OTHER</text>
-</g>
-<!-- ma.fiq.gateway.AuthController$Bootstrap&#45;&gt;ma.fiq.gateway.AuthController$External -->
-<g class="edge">
-
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M1291.72,-1411.59C1360.26,-1419.7 1475.58,-1433.34 1541.26,-1441.12"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1291.71,-1411.59 1286.89,-1414.04 1282.78,-1410.53 1287.6,-1408.08 1291.71,-1411.59"/>
-<text text-anchor="middle" x="1538.26" y="-1433.12" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
-</g>
-<!-- ma.fiq.gateway.AuthController$Me -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1536.5,-900.5 1536.5,-981.5 1647.5,-981.5 1647.5,-900.5 1536.5,-900.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="1537,-948 1537,-981 1648,-981 1648,-948 1537,-948"/>
-<polygon fill="none" stroke="#9fb2cc" points="1537,-948 1537,-981 1648,-981 1648,-948 1537,-948"/>
-<text text-anchor="start" x="1574" y="-967.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="1584.5" y="-957.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Me</text>
-<polygon fill="none" stroke="#9fb2cc" points="1537,-900 1537,-948 1648,-948 1648,-900 1537,-900"/>
-<text text-anchor="start" x="1543" y="-933.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; user: SessionUser</text>
-<text text-anchor="start" x="1543" y="-921.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; account: JsonNode</text>
-<text text-anchor="start" x="1543" y="-909.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; unread: Integer</text>
-</g>
-<!-- ma.fiq.gateway.AuthController$Bootstrap&#45;&gt;ma.fiq.gateway.AuthController$Me -->
-<g class="edge">
-
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M1291.9,-1396.62C1329.01,-1388.49 1376.67,-1372.81 1409,-1343 1518.69,-1241.86 1566.81,-1061.95 1583.57,-981.66"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1291.52,-1396.7 1287.72,-1400.55 1282.7,-1398.53 1286.5,-1394.67 1291.52,-1396.7"/>
-<text text-anchor="middle" x="1580.57" y="-984.66" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
-</g>
-<!-- ma.fiq.gateway.AuthController$GuestRequest -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1186.5,-1275.5 1186.5,-1332.5 1283.5,-1332.5 1283.5,-1275.5 1186.5,-1275.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="1187,-1299 1187,-1332 1284,-1332 1284,-1299 1187,-1299"/>
-<polygon fill="none" stroke="#9fb2cc" points="1187,-1299 1187,-1332 1284,-1332 1284,-1299 1187,-1299"/>
-<text text-anchor="start" x="1217" y="-1318.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="1198.5" y="-1308.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">GuestRequest</text>
-<polygon fill="none" stroke="#9fb2cc" points="1187,-1275 1187,-1299 1284,-1299 1284,-1275 1187,-1275"/>
-<text text-anchor="start" x="1193" y="-1284.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; language: String</text>
-</g>
-<!-- ma.fiq.gateway.AuthController$InternalGuest -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1186.5,-1174.5 1186.5,-1255.5 1283.5,-1255.5 1283.5,-1174.5 1186.5,-1174.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="1187,-1222 1187,-1255 1284,-1255 1284,-1222 1187,-1222"/>
-<polygon fill="none" stroke="#9fb2cc" points="1187,-1222 1187,-1255 1284,-1255 1284,-1222 1187,-1222"/>
-<text text-anchor="start" x="1217" y="-1241.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="1200.5" y="-1231.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">InternalGuest</text>
-<polygon fill="none" stroke="#9fb2cc" points="1187,-1174 1187,-1222 1284,-1222 1284,-1174 1187,-1174"/>
-<text text-anchor="start" x="1193" y="-1207.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; language: String</text>
-<text text-anchor="start" x="1193" y="-1195.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; ip: String</text>
-<text text-anchor="start" x="1193" y="-1183.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
-</g>
-<!-- ma.fiq.gateway.AuthController$InternalLogin -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1185.5,-1061.5 1185.5,-1154.5 1284.5,-1154.5 1284.5,-1061.5 1185.5,-1061.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="1186,-1121 1186,-1154 1285,-1154 1285,-1121 1186,-1121"/>
-<polygon fill="none" stroke="#9fb2cc" points="1186,-1121 1186,-1154 1285,-1154 1285,-1121 1186,-1121"/>
-<text text-anchor="start" x="1217" y="-1140.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="1200.5" y="-1130.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">InternalLogin</text>
-<polygon fill="none" stroke="#9fb2cc" points="1186,-1061 1186,-1121 1285,-1121 1285,-1061 1186,-1061"/>
-<text text-anchor="start" x="1192" y="-1106.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
-<text text-anchor="start" x="1192" y="-1094.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; password: String</text>
-<text text-anchor="start" x="1192" y="-1082.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; ip: String</text>
-<text text-anchor="start" x="1192" y="-1070.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
-</g>
-<!-- ma.fiq.gateway.AuthController$LoginRequest -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1185.5,-972.5 1185.5,-1041.5 1284.5,-1041.5 1284.5,-972.5 1185.5,-972.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="1186,-1008 1186,-1041 1285,-1041 1285,-1008 1186,-1008"/>
-<polygon fill="none" stroke="#9fb2cc" points="1186,-1008 1186,-1041 1285,-1041 1285,-1008 1186,-1008"/>
-<text text-anchor="start" x="1217" y="-1027.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="1199" y="-1017.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">LoginRequest</text>
-<polygon fill="none" stroke="#9fb2cc" points="1186,-972 1186,-1008 1285,-1008 1285,-972 1186,-972"/>
-<text text-anchor="start" x="1192" y="-993.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
-<text text-anchor="start" x="1192" y="-981.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; password: String</text>
+<polygon fill="#ffffff" stroke="transparent" points="1167.5,-1166 1167.5,-1264 1302.5,-1264 1302.5,-1166 1167.5,-1166"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="1168,-1238 1168,-1264 1303,-1264 1303,-1238 1168,-1238"/>
+<polygon fill="none" stroke="#9fb2cc" points="1168,-1238 1168,-1264 1303,-1264 1303,-1238 1168,-1238"/>
+<text text-anchor="start" x="1220" y="-1249.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">Token</text>
+<polygon fill="none" stroke="#9fb2cc" points="1168,-1214 1168,-1238 1303,-1238 1303,-1214 1168,-1214"/>
+<text text-anchor="start" x="1174" y="-1223.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; user: SessionUser</text>
+<polygon fill="none" stroke="#9fb2cc" points="1168,-1166 1168,-1214 1303,-1214 1303,-1166 1168,-1166"/>
+<text text-anchor="start" x="1174" y="-1199.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getCredentials(): Object</text>
+<text text-anchor="start" x="1174" y="-1187.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getPrincipal(): Object</text>
+<text text-anchor="start" x="1174" y="-1175.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getName(): String</text>
 </g>
 <!-- ma.fiq.gateway.SessionUser -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="1775,-632.5 1775,-749.5 1904,-749.5 1904,-632.5 1775,-632.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="1775.5,-716 1775.5,-749 1904.5,-749 1904.5,-716 1775.5,-716"/>
-<polygon fill="none" stroke="#9fb2cc" points="1775.5,-716 1775.5,-749 1904.5,-749 1904.5,-716 1775.5,-716"/>
-<text text-anchor="start" x="1821.5" y="-735.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="1807.5" y="-725.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">SessionUser</text>
-<polygon fill="none" stroke="#9fb2cc" points="1775.5,-656 1775.5,-716 1904.5,-716 1904.5,-656 1775.5,-656"/>
-<text text-anchor="start" x="1781.5" y="-701.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: UUID</text>
-<text text-anchor="start" x="1781.5" y="-689.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
-<text text-anchor="start" x="1781.5" y="-677.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; name: String</text>
-<text text-anchor="start" x="1781.5" y="-665.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; roles: List&lt;String&gt;</text>
-<polygon fill="none" stroke="#9fb2cc" points="1775.5,-632 1775.5,-656 1904.5,-656 1904.5,-632 1775.5,-632"/>
-<text text-anchor="start" x="1781.5" y="-642.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ current(): SessionUser</text>
+<polygon fill="#ffffff" stroke="transparent" points="1527.5,-1156.5 1527.5,-1273.5 1656.5,-1273.5 1656.5,-1156.5 1527.5,-1156.5"/>
+<polygon fill="#e0edfd" stroke="transparent" points="1528,-1240 1528,-1273 1657,-1273 1657,-1240 1528,-1240"/>
+<polygon fill="none" stroke="#9fb2cc" points="1528,-1240 1528,-1273 1657,-1273 1657,-1240 1528,-1240"/>
+<text text-anchor="start" x="1574" y="-1259.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="1560" y="-1249.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">SessionUser</text>
+<polygon fill="none" stroke="#9fb2cc" points="1528,-1180 1528,-1240 1657,-1240 1657,-1180 1528,-1180"/>
+<text text-anchor="start" x="1534" y="-1225.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: UUID</text>
+<text text-anchor="start" x="1534" y="-1213.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
+<text text-anchor="start" x="1534" y="-1201.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; name: String</text>
+<text text-anchor="start" x="1534" y="-1189.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; roles: List&lt;String&gt;</text>
+<polygon fill="none" stroke="#9fb2cc" points="1528,-1156 1528,-1180 1657,-1180 1657,-1156 1528,-1156"/>
+<text text-anchor="start" x="1534" y="-1166.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ current(): SessionUser</text>
 </g>
-<!-- ma.fiq.gateway.AuthController$Me&#45;&gt;ma.fiq.gateway.SessionUser -->
+<!-- ma.fiq.gateway.SessionUser$Token&#45;&gt;ma.fiq.gateway.SessionUser -->
 <g class="edge">
 
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M1655.77,-912.32C1674.4,-902.1 1694.06,-889.48 1710,-875 1749.66,-838.98 1783.78,-788.57 1806.88,-749.62"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1655.52,-912.45 1652.97,-917.22 1647.59,-916.7 1650.14,-911.93 1655.52,-912.45"/>
-<text text-anchor="middle" x="1803.88" y="-752.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M1302.77,-1208.99C1364.63,-1207.05 1456.36,-1207.01 1519.64,-1208.85"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1527.21,-1209.08 1519.61,-1212.22 1523.46,-1209.07 1519.71,-1208.95 1519.72,-1208.85 1519.72,-1208.75 1523.47,-1208.87 1519.82,-1205.48 1527.21,-1209.08 1527.21,-1209.08"/>
+<text text-anchor="middle" x="1524.21" y="-1201.08" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.AuthController -->
+<!-- ma.fiq.gateway.SessionUser&#45;&gt;ma.fiq.gateway.SessionUser$Token -->
+<g class="edge">
+
+<path fill="none" stroke="#9fb2cc" d="M1521.18,-1221.11C1457.85,-1223 1365.13,-1222.96 1302.77,-1221.01"/>
+<ellipse fill="none" stroke="#9fb2cc" cx="1524.22" cy="-1221.01" rx="3" ry="3"/>
+</g>
+<!-- ma.fiq.gateway.config.GatewayConfig -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="598.5,-936 598.5,-1178 947.5,-1178 947.5,-936 598.5,-936"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="599,-1152 599,-1178 948,-1178 948,-1152 599,-1152"/>
-<polygon fill="none" stroke="#9fb2cc" points="599,-1152 599,-1178 948,-1178 948,-1152 599,-1152"/>
-<text text-anchor="start" x="735.5" y="-1163.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">AuthController</text>
-<polygon fill="none" stroke="#9fb2cc" points="599,-1020 599,-1152 948,-1152 948,-1020 599,-1020"/>
-<text text-anchor="start" x="605" y="-1137.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; identity: ServiceClient</text>
-<text text-anchor="start" x="605" y="-1125.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; accounts: ServiceClient</text>
-<text text-anchor="start" x="605" y="-1113.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; protection: ServiceClient</text>
-<text text-anchor="start" x="605" y="-1101.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; sessions: Sessions</text>
-<text text-anchor="start" x="605" y="-1089.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; tokens: InternalTokens</text>
-<text text-anchor="start" x="605" y="-1077.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; json: JsonMapper</text>
-<text text-anchor="start" x="605" y="-1065.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; oidc: External</text>
-<text text-anchor="start" x="605" y="-1053.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; demo: boolean</text>
-<text text-anchor="start" x="605" y="-1041.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; guests: boolean</text>
-<text text-anchor="start" x="605" y="-1029.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; link: String</text>
-<polygon fill="none" stroke="#9fb2cc" points="599,-936 599,-1020 948,-1020 948,-936 599,-936"/>
-<text text-anchor="start" x="605" y="-1005.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ login(LoginRequest, HttpServletRequest, HttpServletResponse): Me</text>
-<text text-anchor="start" x="605" y="-993.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ guest(GuestRequest, HttpServletRequest, HttpServletResponse): Me</text>
-<text text-anchor="start" x="605" y="-981.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ session(CsrfToken): Bootstrap</text>
-<text text-anchor="start" x="605" y="-969.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ logout(HttpServletRequest, HttpServletResponse): void</text>
-<text text-anchor="start" x="605" y="-957.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ sessions(HttpServletRequest): List&lt;View&gt;</text>
-<text text-anchor="start" x="605" y="-945.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ end(String): void</text>
+<polygon fill="#ffffff" stroke="transparent" points="0,-234 0,-356 485,-356 485,-234 0,-234"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="0.5,-330 0.5,-356 485.5,-356 485.5,-330 0.5,-330"/>
+<polygon fill="none" stroke="#9fb2cc" points="0.5,-330 0.5,-356 485.5,-356 485.5,-330 0.5,-330"/>
+<text text-anchor="start" x="203.5" y="-341.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">GatewayConfig</text>
+<polygon fill="none" stroke="#9fb2cc" points="0.5,-234 0.5,-330 485.5,-330 485.5,-234 0.5,-234"/>
+<text text-anchor="start" x="6.5" y="-315.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ cookies(boolean): CookieSerializer</text>
+<text text-anchor="start" x="6.5" y="-303.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ identityClient(ServiceClients, String): ServiceClient</text>
+<text text-anchor="start" x="6.5" y="-291.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ accountClient(ServiceClients, String): ServiceClient</text>
+<text text-anchor="start" x="6.5" y="-279.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ protectionClient(ServiceClients, String): ServiceClient</text>
+<text text-anchor="start" x="6.5" y="-267.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ rateLimiter(StringRedisTemplate, int): RateLimiter</text>
+<text text-anchor="start" x="6.5" y="-255.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ rateLimit(RateLimiter, ErrorWriter, String): FilterRegistrationBean&lt;RateLimitFilter&gt;</text>
+<text text-anchor="start" x="6.5" y="-243.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ routes(InternalTokens, String, String, String, String, String, …): RouterFunction&lt;ServerResponse&gt;</text>
 </g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.gateway.AuthController$Bootstrap -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M952.46,-1148.47C968.31,-1160.78 983.18,-1174.3 996,-1189 1044.81,-1245.01 1007.04,-1291.94 1061,-1343 1095.76,-1375.89 1149.18,-1391.53 1187.46,-1398.83"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="949.89" cy="-1146.51" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.gateway.AuthController$External -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M952.74,-1144.34C969,-1157.58 983.88,-1172.44 996,-1189 1071.18,-1291.76 961.28,-1388.84 1061,-1468 1202.72,-1580.5 1439.14,-1507.92 1541.38,-1468.11"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="949.99" cy="-1142.16" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.gateway.AuthController$GuestRequest -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M952.75,-1155.95C967.84,-1166.47 982.48,-1177.54 996,-1189 1030.16,-1217.96 1022.66,-1242.86 1061,-1266 1099.18,-1289.04 1149.61,-1298.17 1186.16,-1301.76"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="950.08" cy="-1154.1" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.gateway.AuthController$InternalGuest -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M953.44,-1126.99C988.91,-1140.13 1025.99,-1153.37 1061,-1165 1102.98,-1178.94 1151.41,-1192.75 1186.33,-1202.31"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="950.57" cy="-1125.93" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.gateway.AuthController$InternalLogin -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M953.58,-1076.91C1037.21,-1086.18 1130.19,-1096.49 1185.3,-1102.6"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="950.56" cy="-1076.58" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.gateway.AuthController$LoginRequest -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M953.58,-1037.48C1037.21,-1028.39 1130.19,-1018.28 1185.3,-1012.29"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="950.56" cy="-1037.81" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.gateway.AuthController$Me -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M953.73,-989.01C988.85,-978.15 1025.73,-968.4 1061,-962 1232.24,-930.9 1439.52,-934.28 1536.28,-938.17"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="950.52" cy="-990.01" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.Sessions -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1061,-744 1061,-854 1409,-854 1409,-744 1061,-744"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="1061,-828 1061,-854 1409,-854 1409,-828 1061,-828"/>
-<polygon fill="none" stroke="#9fb2cc" points="1061,-828 1061,-854 1409,-854 1409,-828 1061,-828"/>
-<text text-anchor="start" x="1211" y="-839.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">Sessions</text>
-<polygon fill="none" stroke="#9fb2cc" points="1061,-792 1061,-828 1409,-828 1409,-792 1061,-792"/>
-<text text-anchor="start" x="1067" y="-813.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; contexts: SecurityContextRepository</text>
-<text text-anchor="start" x="1067" y="-801.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; repository: FindByIndexNameSessionRepository&lt;? extends Session&gt;</text>
-<polygon fill="none" stroke="#9fb2cc" points="1061,-744 1061,-792 1409,-792 1409,-744 1061,-744"/>
-<text text-anchor="start" x="1067" y="-777.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ start(SessionUser, HttpServletRequest, HttpServletResponse): void</text>
-<text text-anchor="start" x="1067" y="-765.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ list(SessionUser, String): List&lt;View&gt;</text>
-<text text-anchor="start" x="1067" y="-753.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ end(SessionUser, String): boolean</text>
-</g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.gateway.Sessions -->
-<g class="edge">
-
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M939.97,-935.93C978.66,-910.4 1020.43,-884.9 1061,-864 1065.31,-861.78 1069.7,-859.6 1074.17,-857.46"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1081.24,-854.12 1075.9,-860.37 1077.89,-855.81 1074.5,-857.41 1074.46,-857.32 1074.42,-857.23 1077.81,-855.63 1073.02,-854.27 1081.24,-854.12 1081.24,-854.12"/>
-<text text-anchor="middle" x="1078.24" y="-857.12" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
-</g>
-<!-- ma.fiq.common.client.ServiceClient -->
-<g class="node">
-
-<polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="1298,-724 1172,-724 1172,-688 1298,-688 1298,-724"/>
-<text text-anchor="middle" x="1235" y="-703.6" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::ServiceClient</text>
-</g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.common.client.ServiceClient -->
-<g class="edge">
-
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M850.27,-935.83C901.18,-865.43 974.55,-781.5 1061,-734 1092.23,-716.84 1131.09,-709.52 1164.06,-706.63"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1171.88,-706.02 1164.66,-709.97 1168.14,-706.41 1164.41,-706.7 1164.4,-706.61 1164.39,-706.51 1168.13,-706.21 1164.13,-703.24 1171.88,-706.02 1171.88,-706.02"/>
-<text text-anchor="middle" x="1168.88" y="-709.02" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
-</g>
-<!-- ma.fiq.common.security.InternalTokens -->
-<g class="node">
-
-<polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="1302,-910 1168,-910 1168,-874 1302,-874 1302,-910"/>
-<text text-anchor="middle" x="1235" y="-889.6" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::InternalTokens</text>
-</g>
-<!-- ma.fiq.gateway.AuthController&#45;&gt;ma.fiq.common.security.InternalTokens -->
-<g class="edge">
-
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M947.76,-968.94C984.51,-952.64 1023.52,-937 1061,-925 1092.81,-914.82 1128.98,-907.32 1159.99,-902.06"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1167.75,-900.77 1160.91,-905.33 1164.07,-901.49 1160.37,-902.1 1160.35,-902 1160.34,-901.9 1164.04,-901.29 1159.8,-898.67 1167.75,-900.77 1167.75,-900.77"/>
-<text text-anchor="middle" x="1164.75" y="-892.77" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
-</g>
-<!-- ma.fiq.gateway.GatewayConfig -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="0,-236 0,-358 485,-358 485,-236 0,-236"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="0.5,-332 0.5,-358 485.5,-358 485.5,-332 0.5,-332"/>
-<polygon fill="none" stroke="#9fb2cc" points="0.5,-332 0.5,-358 485.5,-358 485.5,-332 0.5,-332"/>
-<text text-anchor="start" x="203.5" y="-343.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">GatewayConfig</text>
-<polygon fill="none" stroke="#9fb2cc" points="0.5,-236 0.5,-332 485.5,-332 485.5,-236 0.5,-236"/>
-<text text-anchor="start" x="6.5" y="-317.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ cookies(boolean): CookieSerializer</text>
-<text text-anchor="start" x="6.5" y="-305.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ identityClient(ServiceClients, String): ServiceClient</text>
-<text text-anchor="start" x="6.5" y="-293.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ accountClient(ServiceClients, String): ServiceClient</text>
-<text text-anchor="start" x="6.5" y="-281.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ protectionClient(ServiceClients, String): ServiceClient</text>
-<text text-anchor="start" x="6.5" y="-269.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ rateLimiter(StringRedisTemplate, int): RateLimiter</text>
-<text text-anchor="start" x="6.5" y="-257.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ rateLimit(RateLimiter, ErrorWriter, String): FilterRegistrationBean&lt;RateLimitFilter&gt;</text>
-<text text-anchor="start" x="6.5" y="-245.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ routes(InternalTokens, String, String, String, String, String, …): RouterFunction&lt;ServerResponse&gt;</text>
-</g>
-<!-- ma.fiq.gateway.RateLimitFilter -->
+<!-- ma.fiq.gateway.security.RateLimitFilter -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="581.5,0 581.5,-242 964.5,-242 964.5,0 581.5,0"/>
@@ -288,13 +89,13 @@
 <text text-anchor="start" x="588" y="-21.6" font-family="Helvetica,sans-Serif" font-size="10.50"># shouldNotFilter(HttpServletRequest): boolean</text>
 <text text-anchor="start" x="588" y="-9.6" font-family="Helvetica,sans-Serif" font-size="10.50"># doFilterInternal(HttpServletRequest, HttpServletResponse, FilterChain): void</text>
 </g>
-<!-- ma.fiq.gateway.GatewayConfig&#45;&gt;ma.fiq.gateway.RateLimitFilter -->
+<!-- ma.fiq.gateway.config.GatewayConfig&#45;&gt;ma.fiq.gateway.security.RateLimitFilter -->
 <g class="edge">
 
-<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M426.86,-235.94C474.36,-220.12 525.72,-203.02 573.93,-186.96"/>
-<polygon fill="#9fb2cc" stroke="#9fb2cc" points="581.33,-184.5 575.28,-190.07 577.77,-185.68 574.22,-186.87 574.22,-186.87 574.22,-186.87 577.77,-185.68 573.15,-183.66 581.33,-184.5 581.33,-184.5"/>
+<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M429.09,-233.9C476.05,-218.44 526.66,-201.78 574.2,-186.12"/>
+<polygon fill="#9fb2cc" stroke="#9fb2cc" points="581.49,-183.72 575.43,-189.27 577.93,-184.89 574.37,-186.07 574.37,-186.07 574.37,-186.07 577.93,-184.89 573.31,-182.86 581.49,-183.72 581.49,-183.72"/>
 </g>
-<!-- ma.fiq.gateway.RateLimiter -->
+<!-- ma.fiq.gateway.security.RateLimiter -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="1152.5,-404 1152.5,-508 1317.5,-508 1317.5,-404 1152.5,-404"/>
@@ -307,15 +108,177 @@
 <text text-anchor="start" x="1159" y="-447.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; redis: StringRedisTemplate</text>
 <text text-anchor="start" x="1159" y="-437.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; factor: int</text>
 <polygon fill="none" stroke="#9fb2cc" points="1153,-404 1153,-428 1318,-428 1318,-404 1153,-404"/>
-<text text-anchor="start" x="1159" y="-413.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ hit(Rule, String): Refusal</text>
+<text text-anchor="start" x="1159" y="-413.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ hit(Rule, String): Refusal</text>
 </g>
-<!-- ma.fiq.gateway.GatewayConfig&#45;&gt;ma.fiq.gateway.RateLimiter -->
+<!-- ma.fiq.gateway.config.GatewayConfig&#45;&gt;ma.fiq.gateway.security.RateLimiter -->
 <g class="edge">
 
-<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M292.84,-358.21C347.87,-421.12 443.3,-515.19 550,-554 736.28,-621.76 801.55,-592.47 996,-554 1000.06,-553.2 1079.34,-520.42 1145.29,-492.99"/>
-<polygon fill="#9fb2cc" stroke="#9fb2cc" points="1152.44,-490.01 1146.81,-496.01 1148.98,-491.45 1145.52,-492.9 1145.52,-492.9 1145.52,-492.9 1148.98,-491.45 1144.22,-489.78 1152.44,-490.01 1152.44,-490.01"/>
+<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M292.23,-356.1C347.09,-419.49 442.71,-514.74 550,-554 736.15,-622.12 801.55,-592.47 996,-554 1047.39,-543.83 1101.62,-522.43 1145.31,-502.21"/>
+<polygon fill="#9fb2cc" stroke="#9fb2cc" points="1152.24,-498.98 1146.87,-505.21 1148.84,-500.56 1145.44,-502.15 1145.44,-502.15 1145.44,-502.15 1148.84,-500.56 1144.01,-499.09 1152.24,-498.98 1152.24,-498.98"/>
 </g>
-<!-- ma.fiq.gateway.GatewaySecurity$RevocationFilter -->
+<!-- ma.fiq.gateway.controller.AuthController -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="68,-789 68,-935 417,-935 417,-789 68,-789"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="68.5,-909 68.5,-935 417.5,-935 417.5,-909 68.5,-909"/>
+<polygon fill="none" stroke="#9fb2cc" points="68.5,-909 68.5,-935 417.5,-935 417.5,-909 68.5,-909"/>
+<text text-anchor="start" x="205" y="-920.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">AuthController</text>
+<polygon fill="none" stroke="#9fb2cc" points="68.5,-873 68.5,-909 417.5,-909 417.5,-873 68.5,-873"/>
+<text text-anchor="start" x="74.5" y="-894.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; auth: AuthService</text>
+<text text-anchor="start" x="74.5" y="-882.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; sessions: Sessions</text>
+<polygon fill="none" stroke="#9fb2cc" points="68.5,-789 68.5,-873 417.5,-873 417.5,-789 68.5,-789"/>
+<text text-anchor="start" x="74.5" y="-858.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ login(LoginRequest, HttpServletRequest, HttpServletResponse): Me</text>
+<text text-anchor="start" x="74.5" y="-846.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ guest(GuestRequest, HttpServletRequest, HttpServletResponse): Me</text>
+<text text-anchor="start" x="74.5" y="-834.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ session(CsrfToken): Bootstrap</text>
+<text text-anchor="start" x="74.5" y="-822.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ logout(HttpServletRequest, HttpServletResponse): void</text>
+<text text-anchor="start" x="74.5" y="-810.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ sessions(HttpServletRequest): List&lt;View&gt;</text>
+<text text-anchor="start" x="74.5" y="-798.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ end(String): void</text>
+</g>
+<!-- ma.fiq.gateway.service.AuthService -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="644.5,-826 644.5,-1032 901.5,-1032 901.5,-826 644.5,-826"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="645,-1006 645,-1032 902,-1032 902,-1006 645,-1006"/>
+<polygon fill="none" stroke="#9fb2cc" points="645,-1006 645,-1032 902,-1032 902,-1006 645,-1006"/>
+<text text-anchor="start" x="742" y="-1017.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">AuthService</text>
+<polygon fill="none" stroke="#9fb2cc" points="645,-886 645,-1006 902,-1006 902,-886 645,-886"/>
+<text text-anchor="start" x="651" y="-991.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; identity: ServiceClient</text>
+<text text-anchor="start" x="651" y="-979.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; accounts: ServiceClient</text>
+<text text-anchor="start" x="651" y="-967.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; protection: ServiceClient</text>
+<text text-anchor="start" x="651" y="-955.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; tokens: InternalTokens</text>
+<text text-anchor="start" x="651" y="-943.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; json: JsonMapper</text>
+<text text-anchor="start" x="651" y="-931.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; oidc: External</text>
+<text text-anchor="start" x="651" y="-919.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; demo: boolean</text>
+<text text-anchor="start" x="651" y="-907.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; guests: boolean</text>
+<text text-anchor="start" x="651" y="-895.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; link: String</text>
+<polygon fill="none" stroke="#9fb2cc" points="645,-826 645,-886 902,-886 902,-826 645,-826"/>
+<text text-anchor="start" x="651" y="-871.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ login(LoginRequest, String, String): SessionUser</text>
+<text text-anchor="start" x="651" y="-859.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ guest(GuestRequest, String, String): SessionUser</text>
+<text text-anchor="start" x="651" y="-847.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ bootstrap(SessionUser): Bootstrap</text>
+<text text-anchor="start" x="651" y="-835.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ me(SessionUser): Me</text>
+</g>
+<!-- ma.fiq.gateway.controller.AuthController&#45;&gt;ma.fiq.gateway.service.AuthService -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M417.28,-884.03C488.55,-893.07 569.79,-903.37 636.53,-911.83"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="644.18,-912.8 636.32,-915.2 640.45,-912.42 636.73,-911.95 636.74,-911.85 636.76,-911.75 640.48,-912.23 637.17,-908.5 644.18,-912.8 644.18,-912.8"/>
+<text text-anchor="middle" x="641.18" y="-904.8" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.gateway.service.Sessions -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="1061,-730 1061,-840 1409,-840 1409,-730 1061,-730"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="1061,-814 1061,-840 1409,-840 1409,-814 1061,-814"/>
+<polygon fill="none" stroke="#9fb2cc" points="1061,-814 1061,-840 1409,-840 1409,-814 1061,-814"/>
+<text text-anchor="start" x="1211" y="-825.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">Sessions</text>
+<polygon fill="none" stroke="#9fb2cc" points="1061,-778 1061,-814 1409,-814 1409,-778 1061,-778"/>
+<text text-anchor="start" x="1067" y="-799.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; contexts: SecurityContextRepository</text>
+<text text-anchor="start" x="1067" y="-787.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; repository: FindByIndexNameSessionRepository&lt;? extends Session&gt;</text>
+<polygon fill="none" stroke="#9fb2cc" points="1061,-730 1061,-778 1409,-778 1409,-730 1061,-730"/>
+<text text-anchor="start" x="1067" y="-763.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ start(SessionUser, HttpServletRequest, HttpServletResponse): void</text>
+<text text-anchor="start" x="1067" y="-751.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ list(SessionUser, String): List&lt;View&gt;</text>
+<text text-anchor="start" x="1067" y="-739.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ end(SessionUser, String): boolean</text>
+</g>
+<!-- ma.fiq.gateway.controller.AuthController&#45;&gt;ma.fiq.gateway.service.Sessions -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M417.36,-832.71C460.58,-826.31 506.89,-820.2 550,-816 720.11,-799.42 914.9,-791.69 1052.99,-788.09"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1060.76,-787.89 1053.35,-791.46 1057.02,-788.09 1053.27,-788.19 1053.26,-788.09 1053.26,-787.99 1057.01,-787.89 1053.18,-784.71 1060.76,-787.89 1060.76,-787.89"/>
+<text text-anchor="middle" x="1057.76" y="-779.89" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.gateway.controller.HealthController -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="158,-1184 158,-1258 327,-1258 327,-1184 158,-1184"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="158.5,-1232 158.5,-1258 327.5,-1258 327.5,-1232 158.5,-1232"/>
+<polygon fill="none" stroke="#9fb2cc" points="158.5,-1232 158.5,-1258 327.5,-1258 327.5,-1232 158.5,-1232"/>
+<text text-anchor="start" x="200.5" y="-1243.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">HealthController</text>
+<polygon fill="none" stroke="#9fb2cc" points="158.5,-1208 158.5,-1232 327.5,-1232 327.5,-1208 158.5,-1208"/>
+<text text-anchor="start" x="164.5" y="-1217.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; health: HealthService</text>
+<polygon fill="none" stroke="#9fb2cc" points="158.5,-1184 158.5,-1208 327.5,-1208 327.5,-1184 158.5,-1184"/>
+<text text-anchor="start" x="164.5" y="-1193.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ services(): List&lt;ServiceHealth&gt;</text>
+</g>
+<!-- ma.fiq.gateway.service.HealthService -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="688.5,-1178 688.5,-1264 857.5,-1264 857.5,-1178 688.5,-1178"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="689,-1238 689,-1264 858,-1264 858,-1238 689,-1238"/>
+<polygon fill="none" stroke="#9fb2cc" points="689,-1238 689,-1264 858,-1264 858,-1238 689,-1238"/>
+<text text-anchor="start" x="738" y="-1249.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">HealthService</text>
+<polygon fill="none" stroke="#9fb2cc" points="689,-1202 689,-1238 858,-1238 858,-1202 689,-1202"/>
+<text text-anchor="start" x="695" y="-1223.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; services: Map&lt;String, String&gt;</text>
+<text text-anchor="start" x="695" y="-1211.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; client: RestClient</text>
+<polygon fill="none" stroke="#9fb2cc" points="689,-1178 689,-1202 858,-1202 858,-1178 689,-1178"/>
+<text text-anchor="start" x="695" y="-1187.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ services(): List&lt;ServiceHealth&gt;</text>
+</g>
+<!-- ma.fiq.gateway.controller.HealthController&#45;&gt;ma.fiq.gateway.service.HealthService -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M327.24,-1221C423.55,-1221 581.13,-1221 680.56,-1221"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="688.21,-1221 680.71,-1224.38 684.46,-1221.1 680.71,-1221.1 680.71,-1221 680.71,-1220.9 684.46,-1220.9 680.71,-1217.63 688.21,-1221 688.21,-1221"/>
+<text text-anchor="middle" x="685.21" y="-1213" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$Bootstrap -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="725.5,-1052.5 725.5,-1157.5 820.5,-1157.5 820.5,-1052.5 725.5,-1052.5"/>
+<polygon fill="#e0edfd" stroke="transparent" points="726,-1124 726,-1157 821,-1157 821,-1124 726,-1124"/>
+<polygon fill="none" stroke="#9fb2cc" points="726,-1124 726,-1157 821,-1157 821,-1124 726,-1124"/>
+<text text-anchor="start" x="755" y="-1143.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="747.5" y="-1133.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Bootstrap</text>
+<polygon fill="none" stroke="#9fb2cc" points="726,-1052 726,-1124 821,-1124 821,-1052 726,-1052"/>
+<text text-anchor="start" x="732" y="-1109.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; me: Me</text>
+<text text-anchor="start" x="732" y="-1097.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; oidc: External</text>
+<text text-anchor="start" x="732" y="-1085.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; demo: boolean</text>
+<text text-anchor="start" x="732" y="-1073.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; guests: boolean</text>
+<text text-anchor="start" x="732" y="-1061.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; link: String</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$External -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="1184.5,-977.5 1184.5,-1034.5 1285.5,-1034.5 1285.5,-977.5 1184.5,-977.5"/>
+<polygon fill="#d9f1e7" stroke="transparent" points="1185,-1001 1185,-1034 1286,-1034 1286,-1001 1185,-1001"/>
+<polygon fill="none" stroke="#9fb2cc" points="1185,-1001 1185,-1034 1286,-1034 1286,-1001 1185,-1001"/>
+<text text-anchor="start" x="1218.5" y="-1020.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«enum»</text>
+<text text-anchor="start" x="1214" y="-1010.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">External</text>
+<polygon fill="none" stroke="#9fb2cc" points="1185,-977 1185,-1001 1286,-1001 1286,-977 1185,-977"/>
+<text text-anchor="start" x="1191" y="-986.6" font-family="Helvetica,sans-Serif" font-size="10.50">GOOGLE, OTHER</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$Bootstrap&#45;&gt;ma.fiq.gateway.model.Dto$External -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M829.65,-1093.02C920.21,-1073.53 1098.02,-1035.27 1184.46,-1016.66"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="829.44,-1093.07 825.67,-1096.95 820.64,-1094.96 824.41,-1091.08 829.44,-1093.07"/>
+<text text-anchor="middle" x="1181.46" y="-1008.66" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$Me -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="1179.5,-1064.5 1179.5,-1145.5 1290.5,-1145.5 1290.5,-1064.5 1179.5,-1064.5"/>
+<polygon fill="#e0edfd" stroke="transparent" points="1180,-1112 1180,-1145 1291,-1145 1291,-1112 1180,-1112"/>
+<polygon fill="none" stroke="#9fb2cc" points="1180,-1112 1180,-1145 1291,-1145 1291,-1112 1180,-1112"/>
+<text text-anchor="start" x="1217" y="-1131.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="1227.5" y="-1121.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Me</text>
+<polygon fill="none" stroke="#9fb2cc" points="1180,-1064 1180,-1112 1291,-1112 1291,-1064 1180,-1064"/>
+<text text-anchor="start" x="1186" y="-1097.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; user: SessionUser</text>
+<text text-anchor="start" x="1186" y="-1085.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; account: JsonNode</text>
+<text text-anchor="start" x="1186" y="-1073.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; unread: Integer</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$Bootstrap&#45;&gt;ma.fiq.gateway.model.Dto$Me -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M829.75,-1105C918.62,-1105 1091.34,-1105 1179.45,-1105"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="829.64,-1105 825.14,-1108 820.64,-1105 825.14,-1102 829.64,-1105"/>
+<text text-anchor="middle" x="1176.45" y="-1097" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$Me&#45;&gt;ma.fiq.gateway.SessionUser -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M1299.67,-1123.33C1332.41,-1132.86 1372.91,-1144.83 1409,-1156 1448.35,-1168.18 1492.28,-1182.4 1527.12,-1193.83"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1299.3,-1123.22 1294.14,-1124.84 1290.65,-1120.71 1295.81,-1119.08 1299.3,-1123.22"/>
+<text text-anchor="middle" x="1524.12" y="-1185.83" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.gateway.security.GatewaySecurity$RevocationFilter -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="581.5,-262 581.5,-348 964.5,-348 964.5,-262 581.5,-262"/>
@@ -334,37 +297,38 @@
 <polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="1293,-323 1177,-323 1177,-287 1293,-287 1293,-323"/>
 <text text-anchor="middle" x="1235" y="-302.6" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::ErrorWriter</text>
 </g>
-<!-- ma.fiq.gateway.GatewaySecurity$RevocationFilter&#45;&gt;ma.fiq.common.error.ErrorWriter -->
+<!-- ma.fiq.gateway.security.GatewaySecurity$RevocationFilter&#45;&gt;ma.fiq.common.error.ErrorWriter -->
 <g class="edge">
 
 <path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M964.75,-305C1037.62,-305 1115.9,-305 1169.16,-305"/>
 <polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1176.84,-305 1169.34,-308.38 1173.09,-305.1 1169.34,-305.1 1169.34,-305 1169.34,-304.9 1173.09,-304.9 1169.34,-301.63 1176.84,-305 1176.84,-305"/>
 <text text-anchor="middle" x="1173.84" y="-297" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.GatewaySecurity -->
+<!-- ma.fiq.gateway.security.GatewaySecurity -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="30.5,-554.5 30.5,-679.5 454.5,-679.5 454.5,-554.5 30.5,-554.5"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="30.5,-653 30.5,-679 454.5,-679 454.5,-653 30.5,-653"/>
-<polygon fill="none" stroke="#9fb2cc" points="30.5,-653 30.5,-679 454.5,-679 454.5,-653 30.5,-653"/>
-<text text-anchor="start" x="199" y="-664.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">GatewaySecurity</text>
-<polygon fill="none" stroke="#9fb2cc" points="30.5,-629 30.5,-653 454.5,-653 454.5,-629 30.5,-629"/>
-<text text-anchor="start" x="36.5" y="-639.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; log: Logger</text>
-<polygon fill="none" stroke="#9fb2cc" points="30.5,-554 30.5,-629 454.5,-629 454.5,-554 30.5,-554"/>
-<text text-anchor="start" x="36.5" y="-615.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ securityContexts(): SecurityContextRepository</text>
-<text text-anchor="start" x="36.5" y="-605.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ clients(String, String, String, String): ClientRegistrationRepository</text>
-<text text-anchor="start" x="36.5" y="-594.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ trustApi(HttpSecurity): SecurityFilterChain</text>
-<text text-anchor="start" x="36.5" y="-584.1" font-family="Helvetica,sans-Serif" font-size="10.50">~ browser(HttpSecurity, ErrorWriter, SecurityContextRepository, …): SecurityFilterChain</text>
-<text text-anchor="start" x="36.5" y="-573.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">~ clearCookie(HttpServletResponse, String): void</text>
-<text text-anchor="start" x="36.5" y="-563.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">~ now(): long</text>
+<polygon fill="#ffffff" stroke="transparent" points="30.5,-550 30.5,-684 454.5,-684 454.5,-550 30.5,-550"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="30.5,-658 30.5,-684 454.5,-684 454.5,-658 30.5,-658"/>
+<polygon fill="none" stroke="#9fb2cc" points="30.5,-658 30.5,-684 454.5,-684 454.5,-658 30.5,-658"/>
+<text text-anchor="start" x="199" y="-669.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">GatewaySecurity</text>
+<polygon fill="none" stroke="#9fb2cc" points="30.5,-625 30.5,-658 454.5,-658 454.5,-625 30.5,-625"/>
+<text text-anchor="start" x="36.5" y="-644.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; log: Logger</text>
+<text text-anchor="start" x="36.5" y="-634.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">&#45; LONGEST_SESSION: long</text>
+<polygon fill="none" stroke="#9fb2cc" points="30.5,-550 30.5,-625 454.5,-625 454.5,-550 30.5,-550"/>
+<text text-anchor="start" x="36.5" y="-611.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ securityContexts(): SecurityContextRepository</text>
+<text text-anchor="start" x="36.5" y="-601.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ clients(String, String, String, String): ClientRegistrationRepository</text>
+<text text-anchor="start" x="36.5" y="-590.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ trustApi(HttpSecurity): SecurityFilterChain</text>
+<text text-anchor="start" x="36.5" y="-580.1" font-family="Helvetica,sans-Serif" font-size="10.50">+ browser(HttpSecurity, ErrorWriter, SecurityContextRepository, …): SecurityFilterChain</text>
+<text text-anchor="start" x="36.5" y="-569.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ clearCookie(HttpServletResponse, String): void</text>
+<text text-anchor="start" x="36.5" y="-559.1" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ now(): long</text>
 </g>
-<!-- ma.fiq.gateway.GatewaySecurity&#45;&gt;ma.fiq.gateway.GatewaySecurity$RevocationFilter -->
+<!-- ma.fiq.gateway.security.GatewaySecurity&#45;&gt;ma.fiq.gateway.security.GatewaySecurity$RevocationFilter -->
 <g class="edge">
 
-<path fill="none" stroke="#9fb2cc" d="M304.84,-549.73C362.51,-490.54 454.1,-406.47 550,-358 559.99,-352.95 570.48,-348.37 581.24,-344.22"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="302.49" cy="-552.15" rx="3" ry="3"/>
+<path fill="none" stroke="#9fb2cc" d="M309.27,-545.2C367.14,-486.32 456.53,-405.24 550,-358 559.99,-352.95 570.48,-348.37 581.24,-344.22"/>
+<ellipse fill="none" stroke="#9fb2cc" cx="306.91" cy="-547.61" rx="3" ry="3"/>
 </g>
-<!-- ma.fiq.gateway.OidcSuccess -->
+<!-- ma.fiq.gateway.security.OidcSuccess -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="550,-648 550,-764 996,-764 996,-648 550,-648"/>
@@ -377,91 +341,65 @@
 <text text-anchor="start" x="556" y="-703.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; sessions: Sessions</text>
 <text text-anchor="start" x="556" y="-693.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; appUrl: String</text>
 <polygon fill="none" stroke="#9fb2cc" points="550,-648 550,-684 996,-684 996,-648 550,-648"/>
-<text text-anchor="start" x="556" y="-669.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ appUrl(): String</text>
+<text text-anchor="start" x="556" y="-669.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ appUrl(): String</text>
 <text text-anchor="start" x="556" y="-657.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ onAuthenticationSuccess(HttpServletRequest, HttpServletResponse, Authentication): void</text>
 </g>
-<!-- ma.fiq.gateway.GatewaySecurity&#45;&gt;ma.fiq.gateway.OidcSuccess -->
+<!-- ma.fiq.gateway.security.GatewaySecurity&#45;&gt;ma.fiq.gateway.security.OidcSuccess -->
 <g class="edge">
 
 <path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M454.66,-652.56C483.55,-657.42 513.32,-662.44 542.52,-667.35"/>
 <polygon fill="#9fb2cc" stroke="#9fb2cc" points="549.93,-668.6 541.97,-670.69 546.23,-667.98 542.53,-667.36 542.53,-667.36 542.53,-667.36 546.23,-667.98 543.09,-664.03 549.93,-668.6 549.93,-668.6"/>
 </g>
-<!-- ma.fiq.gateway.GatewaySecurity&#45;&gt;ma.fiq.gateway.RateLimiter -->
+<!-- ma.fiq.gateway.security.GatewaySecurity&#45;&gt;ma.fiq.gateway.security.RateLimiter -->
 <g class="edge">
 
-<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M454.86,-626.45C642.85,-631.83 902.1,-630.94 996,-591 1033.02,-575.25 1027.39,-550.12 1061,-528 1086.8,-511.02 1117.27,-496.73 1145.38,-485.47"/>
-<polygon fill="#9fb2cc" stroke="#9fb2cc" points="1152.47,-482.67 1146.73,-488.56 1148.99,-484.05 1145.5,-485.42 1145.5,-485.42 1145.5,-485.42 1148.99,-484.05 1144.26,-482.28 1152.47,-482.67 1152.47,-482.67"/>
+<path fill="none" stroke="#9fb2cc" stroke-dasharray="5,2" d="M454.69,-620.89C641.15,-622.29 898.11,-618.65 996,-591 1053.62,-574.73 1112.2,-541.75 1156.83,-512.46"/>
+<polygon fill="#9fb2cc" stroke="#9fb2cc" points="1163.31,-508.17 1158.92,-515.12 1160.18,-510.24 1157.05,-512.31 1157.05,-512.31 1157.05,-512.31 1160.18,-510.24 1155.19,-509.5 1163.31,-508.17 1163.31,-508.17"/>
 </g>
-<!-- ma.fiq.gateway.HealthController$ServiceHealth -->
+<!-- ma.fiq.gateway.security.OidcSuccess$Request -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="726,-1198.5 726,-1279.5 820,-1279.5 820,-1198.5 726,-1198.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="726,-1246 726,-1279 820,-1279 820,-1246 726,-1246"/>
-<polygon fill="none" stroke="#9fb2cc" points="726,-1246 726,-1279 820,-1279 820,-1246 726,-1246"/>
-<text text-anchor="start" x="754.5" y="-1265.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="737.5" y="-1255.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">ServiceHealth</text>
-<polygon fill="none" stroke="#9fb2cc" points="726,-1198 726,-1246 820,-1246 820,-1198 726,-1198"/>
-<text text-anchor="start" x="732" y="-1231.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; service: String</text>
-<text text-anchor="start" x="732" y="-1219.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; status: String</text>
-<text text-anchor="start" x="732" y="-1207.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; latencyMs: long</text>
+<polygon fill="#ffffff" stroke="transparent" points="1173,-580.5 1173,-709.5 1297,-709.5 1297,-580.5 1173,-580.5"/>
+<polygon fill="#e0edfd" stroke="transparent" points="1173,-676 1173,-709 1297,-709 1297,-676 1173,-676"/>
+<polygon fill="none" stroke="#9fb2cc" points="1173,-676 1173,-709 1297,-709 1297,-676 1173,-676"/>
+<text text-anchor="start" x="1216.5" y="-695.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="1213.5" y="-685.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Request</text>
+<polygon fill="none" stroke="#9fb2cc" points="1173,-580 1173,-676 1297,-676 1297,-580 1173,-580"/>
+<text text-anchor="start" x="1179" y="-661.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; provider: String</text>
+<text text-anchor="start" x="1179" y="-649.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; subject: String</text>
+<text text-anchor="start" x="1179" y="-637.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
+<text text-anchor="start" x="1179" y="-625.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; name: String</text>
+<text text-anchor="start" x="1179" y="-613.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; emailVerified: boolean</text>
+<text text-anchor="start" x="1179" y="-601.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; ip: String</text>
+<text text-anchor="start" x="1179" y="-589.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
 </g>
-<!-- ma.fiq.gateway.HealthController -->
+<!-- ma.fiq.gateway.security.OidcSuccess&#45;&gt;ma.fiq.gateway.security.OidcSuccess$Request -->
+<g class="edge">
+
+<path fill="none" stroke="#9fb2cc" d="M1002.34,-675.72C1065.3,-667.37 1128.43,-659 1172.85,-653.11"/>
+<ellipse fill="none" stroke="#9fb2cc" cx="999.23" cy="-676.13" rx="3" ry="3"/>
+</g>
+<!-- ma.fiq.gateway.security.OidcSuccess&#45;&gt;ma.fiq.gateway.service.Sessions -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M996.25,-744.17C1015.4,-747.46 1034.62,-750.76 1053.38,-753.98"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1060.83,-755.26 1052.87,-757.32 1057.12,-754.72 1053.42,-754.09 1053.44,-753.99 1053.45,-753.89 1057.15,-754.53 1054.01,-750.66 1060.83,-755.26 1060.83,-755.26"/>
+<text text-anchor="middle" x="1057.83" y="-747.26" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.common.client.ServiceClient -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="158,-1196 158,-1282 327,-1282 327,-1196 158,-1196"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="158.5,-1256 158.5,-1282 327.5,-1282 327.5,-1256 158.5,-1256"/>
-<polygon fill="none" stroke="#9fb2cc" points="158.5,-1256 158.5,-1282 327.5,-1282 327.5,-1256 158.5,-1256"/>
-<text text-anchor="start" x="200.5" y="-1267.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">HealthController</text>
-<polygon fill="none" stroke="#9fb2cc" points="158.5,-1220 158.5,-1256 327.5,-1256 327.5,-1220 158.5,-1220"/>
-<text text-anchor="start" x="164.5" y="-1241.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; services: Map&lt;String, String&gt;</text>
-<text text-anchor="start" x="164.5" y="-1229.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; client: RestClient</text>
-<polygon fill="none" stroke="#9fb2cc" points="158.5,-1196 158.5,-1220 327.5,-1220 327.5,-1196 158.5,-1196"/>
-<text text-anchor="start" x="164.5" y="-1205.6" font-family="Helvetica,sans-Serif" font-size="10.50">~ services(): List&lt;ServiceHealth&gt;</text>
+<polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="1298,-896 1172,-896 1172,-860 1298,-860 1298,-896"/>
+<text text-anchor="middle" x="1235" y="-875.6" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::ServiceClient</text>
 </g>
-<!-- ma.fiq.gateway.HealthController&#45;&gt;ma.fiq.gateway.HealthController$ServiceHealth -->
+<!-- ma.fiq.gateway.security.OidcSuccess&#45;&gt;ma.fiq.common.client.ServiceClient -->
 <g class="edge">
 
-<path fill="none" stroke="#9fb2cc" d="M333.27,-1239C446.91,-1239 638.42,-1239 725.9,-1239"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="330.24" cy="-1239" rx="3" ry="3"/>
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M892.33,-764.04C925.91,-780.67 962.46,-798.92 996,-816 1025.05,-830.79 1030.07,-839.71 1061,-850 1094.14,-861.03 1132.35,-867.79 1164.41,-871.91"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1172,-872.84 1164.14,-875.27 1168.27,-872.48 1164.54,-872.02 1164.56,-871.92 1164.57,-871.82 1168.29,-872.28 1164.97,-868.57 1172,-872.84 1172,-872.84"/>
+<text text-anchor="middle" x="1169" y="-864.84" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.OidcSuccess$Request -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1173,-538.5 1173,-667.5 1297,-667.5 1297,-538.5 1173,-538.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="1173,-634 1173,-667 1297,-667 1297,-634 1173,-634"/>
-<polygon fill="none" stroke="#9fb2cc" points="1173,-634 1173,-667 1297,-667 1297,-634 1173,-634"/>
-<text text-anchor="start" x="1216.5" y="-653.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="1213.5" y="-643.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">Request</text>
-<polygon fill="none" stroke="#9fb2cc" points="1173,-538 1173,-634 1297,-634 1297,-538 1173,-538"/>
-<text text-anchor="start" x="1179" y="-619.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; provider: String</text>
-<text text-anchor="start" x="1179" y="-607.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; subject: String</text>
-<text text-anchor="start" x="1179" y="-595.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
-<text text-anchor="start" x="1179" y="-583.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; name: String</text>
-<text text-anchor="start" x="1179" y="-571.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; emailVerified: boolean</text>
-<text text-anchor="start" x="1179" y="-559.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; ip: String</text>
-<text text-anchor="start" x="1179" y="-547.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
-</g>
-<!-- ma.fiq.gateway.OidcSuccess&#45;&gt;ma.fiq.gateway.OidcSuccess$Request -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M1002.34,-654.87C1065.3,-640.77 1128.43,-626.64 1172.85,-616.69"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="999.18" cy="-655.58" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.OidcSuccess&#45;&gt;ma.fiq.gateway.Sessions -->
-<g class="edge">
-
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M996.25,-750.93C1015.4,-754.81 1034.62,-758.69 1053.38,-762.48"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1060.83,-763.99 1052.81,-765.81 1057.13,-763.34 1053.46,-762.6 1053.48,-762.5 1053.5,-762.41 1057.17,-763.15 1054.15,-759.2 1060.83,-763.99 1060.83,-763.99"/>
-<text text-anchor="middle" x="1057.83" y="-755.99" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
-</g>
-<!-- ma.fiq.gateway.OidcSuccess&#45;&gt;ma.fiq.common.client.ServiceClient -->
-<g class="edge">
-
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M996.25,-706C1057.23,-706 1118.93,-706 1164.19,-706"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1171.87,-706 1164.37,-709.38 1168.12,-706.1 1164.37,-706.1 1164.37,-706 1164.37,-705.9 1168.12,-705.9 1164.37,-702.63 1171.87,-706 1171.87,-706"/>
-<text text-anchor="middle" x="1168.87" y="-698" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
-</g>
-<!-- ma.fiq.gateway.RateLimitFilter$Count -->
+<!-- ma.fiq.gateway.security.RateLimitFilter$Count -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="1198.5,-104.5 1198.5,-173.5 1271.5,-173.5 1271.5,-104.5 1198.5,-104.5"/>
@@ -473,7 +411,7 @@
 <text text-anchor="start" x="1205" y="-125.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; rule: Rule</text>
 <text text-anchor="start" x="1205" y="-113.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; who: String</text>
 </g>
-<!-- ma.fiq.gateway.RateLimiter$Rule -->
+<!-- ma.fiq.gateway.security.RateLimiter$Rule -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="1545,-244.5 1545,-337.5 1639,-337.5 1639,-244.5 1545,-244.5"/>
@@ -487,41 +425,41 @@
 <text text-anchor="start" x="1551" y="-265.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; seconds: int</text>
 <text text-anchor="start" x="1551" y="-253.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; closed: boolean</text>
 </g>
-<!-- ma.fiq.gateway.RateLimitFilter$Count&#45;&gt;ma.fiq.gateway.RateLimiter$Rule -->
+<!-- ma.fiq.gateway.security.RateLimitFilter$Count&#45;&gt;ma.fiq.gateway.security.RateLimiter$Rule -->
 <g class="edge">
 
 <path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M1279.98,-157.83C1347.47,-186.73 1475.97,-241.75 1544.78,-271.21"/>
 <polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1279.94,-157.81 1274.62,-158.8 1271.66,-154.27 1276.98,-153.28 1279.94,-157.81"/>
 <text text-anchor="middle" x="1541.78" y="-263.21" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.RateLimitFilter&#45;&gt;ma.fiq.gateway.RateLimitFilter$Count -->
+<!-- ma.fiq.gateway.security.RateLimitFilter&#45;&gt;ma.fiq.gateway.security.RateLimitFilter$Count -->
 <g class="edge">
 
 <path fill="none" stroke="#9fb2cc" d="M970.93,-128.71C1056.89,-132.07 1149.15,-135.68 1198.31,-137.6"/>
 <ellipse fill="none" stroke="#9fb2cc" cx="967.75" cy="-128.58" rx="3" ry="3"/>
 </g>
-<!-- ma.fiq.gateway.RateLimitFilter&#45;&gt;ma.fiq.gateway.RateLimiter$Rule -->
+<!-- ma.fiq.gateway.security.RateLimitFilter&#45;&gt;ma.fiq.gateway.security.RateLimiter$Rule -->
 <g class="edge">
 
 <path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M964.59,-162.5C996.76,-169.41 1029.82,-176.46 1061,-183 1235.04,-219.53 1441.61,-261.11 1537.35,-280.28"/>
 <polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1544.88,-281.79 1536.87,-283.63 1541.19,-281.15 1537.51,-280.42 1537.53,-280.32 1537.55,-280.22 1541.22,-280.96 1538.19,-277.01 1544.88,-281.79 1544.88,-281.79"/>
 <text text-anchor="middle" x="1541.88" y="-284.79" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.RateLimitFilter&#45;&gt;ma.fiq.gateway.RateLimiter -->
+<!-- ma.fiq.gateway.security.RateLimitFilter&#45;&gt;ma.fiq.gateway.security.RateLimiter -->
 <g class="edge">
 
 <path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M964.68,-227.09C975.57,-235.11 986.11,-243.43 996,-252 1030.89,-282.22 1027.43,-301.32 1061,-333 1086.67,-357.22 1117.34,-380.53 1145.68,-400.22"/>
 <polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1152.07,-404.62 1143.98,-403.14 1148.92,-402.58 1145.84,-400.45 1145.89,-400.37 1145.95,-400.28 1149.04,-402.41 1147.81,-397.59 1152.07,-404.62 1152.07,-404.62"/>
 <text text-anchor="middle" x="1149.07" y="-396.62" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.RateLimitFilter&#45;&gt;ma.fiq.common.error.ErrorWriter -->
+<!-- ma.fiq.gateway.security.RateLimitFilter&#45;&gt;ma.fiq.common.error.ErrorWriter -->
 <g class="edge">
 
 <path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M964.83,-215.11C996.59,-229.32 1029.47,-243.16 1061,-255 1096.24,-268.23 1136.6,-280.07 1169.46,-288.91"/>
 <polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1176.79,-290.86 1168.67,-292.19 1173.14,-289.99 1169.51,-289.03 1169.54,-288.93 1169.57,-288.83 1173.19,-289.8 1170.41,-285.67 1176.79,-290.86 1176.79,-290.86"/>
 <text text-anchor="middle" x="1173.79" y="-282.86" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.RateLimiter$Refusal -->
+<!-- ma.fiq.gateway.security.RateLimiter$Refusal -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="1474,-409.5 1474,-502.5 1710,-502.5 1710,-409.5 1474,-409.5"/>
@@ -538,77 +476,29 @@
 <!-- ma.fiq.common.error.ErrorCode -->
 <g class="node">
 
-<polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="1896,-474 1783,-474 1783,-438 1896,-438 1896,-474"/>
-<text text-anchor="middle" x="1839.5" y="-453.6" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::ErrorCode</text>
+<polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="1888,-474 1775,-474 1775,-438 1888,-438 1888,-474"/>
+<text text-anchor="middle" x="1831.5" y="-453.6" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::ErrorCode</text>
 </g>
-<!-- ma.fiq.gateway.RateLimiter$Refusal&#45;&gt;ma.fiq.common.error.ErrorCode -->
+<!-- ma.fiq.gateway.security.RateLimiter$Refusal&#45;&gt;ma.fiq.common.error.ErrorCode -->
 <g class="edge">
 
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M1719.54,-456C1741.77,-456 1763.82,-456 1782.79,-456"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1719.36,-456 1714.86,-459 1710.36,-456 1714.86,-453 1719.36,-456"/>
-<text text-anchor="middle" x="1779.79" y="-448" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M1719.01,-456C1738.58,-456 1757.88,-456 1774.78,-456"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1719.01,-456 1714.51,-459 1710.01,-456 1714.51,-453 1719.01,-456"/>
+<text text-anchor="middle" x="1771.78" y="-448" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.RateLimiter&#45;&gt;ma.fiq.gateway.RateLimiter$Refusal -->
+<!-- ma.fiq.gateway.security.RateLimiter&#45;&gt;ma.fiq.gateway.security.RateLimiter$Refusal -->
 <g class="edge">
 
 <path fill="none" stroke="#9fb2cc" d="M1323.92,-456C1369.19,-456 1425,-456 1473.87,-456"/>
 <ellipse fill="none" stroke="#9fb2cc" cx="1320.89" cy="-456" rx="3" ry="3"/>
 </g>
-<!-- ma.fiq.gateway.RateLimiter&#45;&gt;ma.fiq.gateway.RateLimiter$Rule -->
+<!-- ma.fiq.gateway.security.RateLimiter&#45;&gt;ma.fiq.gateway.security.RateLimiter$Rule -->
 <g class="edge">
 
 <path fill="none" stroke="#9fb2cc" d="M1323.53,-418.38C1351,-406.35 1381.36,-392.82 1409,-380 1455.58,-358.39 1508.23,-332.48 1544.87,-314.2"/>
 <ellipse fill="none" stroke="#9fb2cc" cx="1320.46" cy="-419.72" rx="3" ry="3"/>
 </g>
-<!-- ma.fiq.gateway.SessionUser$Token -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1524.5,-642 1524.5,-740 1659.5,-740 1659.5,-642 1524.5,-642"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="1525,-714 1525,-740 1660,-740 1660,-714 1525,-714"/>
-<polygon fill="none" stroke="#9fb2cc" points="1525,-714 1525,-740 1660,-740 1660,-714 1525,-714"/>
-<text text-anchor="start" x="1577" y="-725.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">Token</text>
-<polygon fill="none" stroke="#9fb2cc" points="1525,-690 1525,-714 1660,-714 1660,-690 1525,-690"/>
-<text text-anchor="start" x="1531" y="-699.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; user: SessionUser</text>
-<polygon fill="none" stroke="#9fb2cc" points="1525,-642 1525,-690 1660,-690 1660,-642 1525,-642"/>
-<text text-anchor="start" x="1531" y="-675.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getCredentials(): Object</text>
-<text text-anchor="start" x="1531" y="-663.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getPrincipal(): Object</text>
-<text text-anchor="start" x="1531" y="-651.6" font-family="Helvetica,sans-Serif" font-size="10.50">+ getName(): String</text>
-</g>
-<!-- ma.fiq.gateway.SessionUser$Token&#45;&gt;ma.fiq.gateway.SessionUser -->
-<g class="edge">
-
-<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M1659.76,-684.24C1693.02,-683.3 1733.27,-683.25 1767.15,-684.12"/>
-<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1774.72,-684.33 1767.12,-687.49 1770.96,-684.32 1767.22,-684.22 1767.22,-684.12 1767.22,-684.02 1770.97,-684.12 1767.31,-680.75 1774.72,-684.33 1774.72,-684.33"/>
-<text text-anchor="middle" x="1771.72" y="-676.33" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
-</g>
-<!-- ma.fiq.gateway.SessionUser&#45;&gt;ma.fiq.gateway.SessionUser$Token -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M1768.42,-697.85C1734.29,-698.75 1693.44,-698.72 1659.76,-697.76"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="1771.72" cy="-697.76" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.Sessions$View -->
-<g class="node">
-
-<polygon fill="#ffffff" stroke="transparent" points="1537.5,-760.5 1537.5,-865.5 1646.5,-865.5 1646.5,-760.5 1537.5,-760.5"/>
-<polygon fill="#e0edfd" stroke="transparent" points="1538,-832 1538,-865 1647,-865 1647,-832 1538,-832"/>
-<polygon fill="none" stroke="#9fb2cc" points="1538,-832 1538,-865 1647,-865 1647,-832 1538,-832"/>
-<text text-anchor="start" x="1574" y="-851.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
-<text text-anchor="start" x="1580" y="-841.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">View</text>
-<polygon fill="none" stroke="#9fb2cc" points="1538,-760 1538,-832 1647,-832 1647,-760 1538,-760"/>
-<text text-anchor="start" x="1544" y="-817.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: String</text>
-<text text-anchor="start" x="1544" y="-805.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
-<text text-anchor="start" x="1544" y="-793.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; startedAt: Instant</text>
-<text text-anchor="start" x="1544" y="-781.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; lastSeenAt: Instant</text>
-<text text-anchor="start" x="1544" y="-769.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; current: boolean</text>
-</g>
-<!-- ma.fiq.gateway.Sessions&#45;&gt;ma.fiq.gateway.Sessions$View -->
-<g class="edge">
-
-<path fill="none" stroke="#9fb2cc" d="M1415.1,-806.06C1459.79,-807.83 1504.34,-809.58 1537.43,-810.89"/>
-<ellipse fill="none" stroke="#9fb2cc" cx="1412.08" cy="-805.94" rx="3" ry="3"/>
-</g>
-<!-- ma.fiq.gateway.UserLimitFilter -->
+<!-- ma.fiq.gateway.security.UserLimitFilter -->
 <g class="node">
 
 <polygon fill="#ffffff" stroke="transparent" points="581.5,-368 581.5,-544 964.5,-544 964.5,-368 581.5,-368"/>
@@ -627,45 +517,156 @@
 <text text-anchor="start" x="588" y="-420.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; limiter: RateLimiter</text>
 <text text-anchor="start" x="588" y="-410.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; errors: ErrorWriter</text>
 <polygon fill="none" stroke="#9fb2cc" points="582,-368 582,-401 965,-401 965,-368 582,-368"/>
-<text text-anchor="start" x="588" y="-387.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">~ rule(String, String): Rule</text>
+<text text-anchor="start" x="588" y="-387.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ rule(String, String): Rule</text>
 <text text-anchor="start" x="588" y="-377.1" font-family="Helvetica,sans-Serif" font-size="10.50"># doFilterInternal(HttpServletRequest, HttpServletResponse, FilterChain): void</text>
 </g>
-<!-- ma.fiq.gateway.UserLimitFilter&#45;&gt;ma.fiq.gateway.RateLimiter$Rule -->
+<!-- ma.fiq.gateway.security.UserLimitFilter&#45;&gt;ma.fiq.gateway.security.RateLimiter$Rule -->
 <g class="edge">
 
 <path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M964.83,-413.68C996.89,-406.89 1029.86,-400.09 1061,-394 1215.11,-363.86 1255.11,-364.22 1409,-333 1452.32,-324.21 1501.1,-312.88 1537.25,-304.2"/>
 <polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1544.77,-302.39 1538.27,-307.42 1541.15,-303.36 1537.5,-304.24 1537.48,-304.14 1537.45,-304.04 1541.1,-303.17 1536.69,-300.86 1544.77,-302.39 1544.77,-302.39"/>
 <text text-anchor="middle" x="1541.77" y="-305.39" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.UserLimitFilter&#45;&gt;ma.fiq.gateway.RateLimiter -->
+<!-- ma.fiq.gateway.security.UserLimitFilter&#45;&gt;ma.fiq.gateway.security.RateLimiter -->
 <g class="edge">
 
 <path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M964.75,-456C1027.13,-456 1093.48,-456 1144.7,-456"/>
 <polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1152.47,-456 1144.97,-459.38 1148.72,-456.1 1144.97,-456.1 1144.97,-456 1144.97,-455.9 1148.72,-455.9 1144.97,-452.63 1152.47,-456 1152.47,-456"/>
 <text text-anchor="middle" x="1149.47" y="-448" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
-<!-- ma.fiq.gateway.UserLimitFilter&#45;&gt;ma.fiq.common.error.ErrorWriter -->
+<!-- ma.fiq.gateway.security.UserLimitFilter&#45;&gt;ma.fiq.common.error.ErrorWriter -->
 <g class="edge">
 
 <path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M964.74,-380.7C996.67,-369.11 1029.61,-357.77 1061,-348 1096.29,-337.02 1136.3,-326.92 1168.95,-319.28"/>
 <polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1176.66,-317.49 1170.12,-322.47 1173.03,-318.43 1169.38,-319.28 1169.35,-319.18 1169.33,-319.09 1172.98,-318.24 1168.59,-315.9 1176.66,-317.49 1176.66,-317.49"/>
 <text text-anchor="middle" x="1173.66" y="-309.49" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
 </g>
+<!-- ma.fiq.gateway.service.AuthService&#45;&gt;ma.fiq.gateway.model.Dto$External -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M901.52,-950.35C991.64,-965.43 1108.15,-984.93 1176.61,-996.39"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1184.31,-997.68 1176.35,-999.77 1180.59,-997.16 1176.89,-996.54 1176.91,-996.44 1176.93,-996.34 1180.63,-996.96 1177.47,-993.11 1184.31,-997.68 1184.31,-997.68"/>
+<text text-anchor="middle" x="1181.31" y="-989.68" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.gateway.service.AuthService&#45;&gt;ma.fiq.common.client.ServiceClient -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M901.52,-914.86C986.27,-905.47 1094.34,-893.48 1163.86,-885.78"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1171.72,-884.9 1164.64,-889.09 1168.01,-885.42 1164.28,-885.83 1164.27,-885.73 1164.26,-885.63 1167.98,-885.22 1163.9,-882.38 1171.72,-884.9 1171.72,-884.9"/>
+<text text-anchor="middle" x="1168.72" y="-876.9" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.common.security.InternalTokens -->
+<g class="node">
+
+<polygon fill="#ebf1f8" stroke="#9fb2cc" stroke-dasharray="5,2" points="1302,-952 1168,-952 1168,-916 1302,-916 1302,-952"/>
+<text text-anchor="middle" x="1235" y="-931.6" font-family="Helvetica,sans-Serif" font-size="10.50" fill="#485a77">common::InternalTokens</text>
+</g>
+<!-- ma.fiq.gateway.service.AuthService&#45;&gt;ma.fiq.common.security.InternalTokens -->
+<g class="edge">
+
+<path fill="none" stroke="#0a5bd3" stroke-width="1.2" d="M901.52,-930.39C984.73,-931.29 1090.43,-932.44 1160.04,-933.2"/>
+<polygon fill="#0a5bd3" stroke="#0a5bd3" stroke-width="1.2" points="1167.93,-933.28 1160.39,-936.57 1164.18,-933.34 1160.43,-933.3 1160.43,-933.2 1160.43,-933.1 1164.18,-933.14 1160.46,-929.83 1167.93,-933.28 1167.93,-933.28"/>
+<text text-anchor="middle" x="1164.93" y="-925.28" font-family="Helvetica,sans-Serif" font-size="10.00" fill="#485a77">1</text>
+</g>
+<!-- ma.fiq.gateway.service.Sessions$View -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="1537.5,-732.5 1537.5,-837.5 1646.5,-837.5 1646.5,-732.5 1537.5,-732.5"/>
+<polygon fill="#e0edfd" stroke="transparent" points="1538,-804 1538,-837 1647,-837 1647,-804 1538,-804"/>
+<polygon fill="none" stroke="#9fb2cc" points="1538,-804 1538,-837 1647,-837 1647,-804 1538,-804"/>
+<text text-anchor="start" x="1574" y="-823.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="1580" y="-813.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">View</text>
+<polygon fill="none" stroke="#9fb2cc" points="1538,-732 1538,-804 1647,-804 1647,-732 1538,-732"/>
+<text text-anchor="start" x="1544" y="-789.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; id: String</text>
+<text text-anchor="start" x="1544" y="-777.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
+<text text-anchor="start" x="1544" y="-765.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; startedAt: Instant</text>
+<text text-anchor="start" x="1544" y="-753.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; lastSeenAt: Instant</text>
+<text text-anchor="start" x="1544" y="-741.6" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; current: boolean</text>
+</g>
+<!-- ma.fiq.gateway.service.Sessions&#45;&gt;ma.fiq.gateway.service.Sessions$View -->
+<g class="edge">
+
+<path fill="none" stroke="#9fb2cc" d="M1415.1,-785C1459.79,-785 1504.34,-785 1537.43,-785"/>
+<ellipse fill="none" stroke="#9fb2cc" cx="1412.08" cy="-785" rx="3" ry="3"/>
+</g>
 </g>
 </svg>
-<text x="8" y="1581" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#0c1c36">Types sans relation directe (requêtes, réponses, démarrage)</text><svg x="0" y="1597" width="126" height="58"
- viewBox="0.00 0.00 126.00 58.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g class="graph" transform="scale(1 1) rotate(0) translate(4 54)">
+<text x="8" y="1326" font-family="Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#0c1c36">Types sans relation directe (requêtes, réponses, démarrage)</text><svg x="0" y="1342" width="682" height="101"
+ viewBox="0.00 0.00 682.00 101.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" transform="scale(1 1) rotate(0) translate(4 97)">
 
+<!-- ma.fiq.gateway.model.Dto$InternalLogin -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="0,0 0,-93 99,-93 99,0 0,0"/>
+<polygon fill="#e0edfd" stroke="transparent" points="0.5,-59.5 0.5,-92.5 99.5,-92.5 99.5,-59.5 0.5,-59.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="0.5,-59.5 0.5,-92.5 99.5,-92.5 99.5,-59.5 0.5,-59.5"/>
+<text text-anchor="start" x="31.5" y="-79.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="15" y="-69.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">InternalLogin</text>
+<polygon fill="none" stroke="#9fb2cc" points="0.5,0.5 0.5,-59.5 99.5,-59.5 99.5,0.5 0.5,0.5"/>
+<text text-anchor="start" x="6.5" y="-45.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
+<text text-anchor="start" x="6.5" y="-33.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; password: String</text>
+<text text-anchor="start" x="6.5" y="-21.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; ip: String</text>
+<text text-anchor="start" x="6.5" y="-9.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$InternalGuest -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="113,-11 113,-92 210,-92 210,-11 113,-11"/>
+<polygon fill="#e0edfd" stroke="transparent" points="113.5,-58.5 113.5,-91.5 210.5,-91.5 210.5,-58.5 113.5,-58.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="113.5,-58.5 113.5,-91.5 210.5,-91.5 210.5,-58.5 113.5,-58.5"/>
+<text text-anchor="start" x="143.5" y="-78.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="127" y="-68.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">InternalGuest</text>
+<polygon fill="none" stroke="#9fb2cc" points="113.5,-10.5 113.5,-58.5 210.5,-58.5 210.5,-10.5 113.5,-10.5"/>
+<text text-anchor="start" x="119.5" y="-44.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; language: String</text>
+<text text-anchor="start" x="119.5" y="-32.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; ip: String</text>
+<text text-anchor="start" x="119.5" y="-20.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; agent: String</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$ServiceHealth -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="224,-11 224,-92 318,-92 318,-11 224,-11"/>
+<polygon fill="#e0edfd" stroke="transparent" points="224,-58.5 224,-91.5 318,-91.5 318,-58.5 224,-58.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="224,-58.5 224,-91.5 318,-91.5 318,-58.5 224,-58.5"/>
+<text text-anchor="start" x="252.5" y="-78.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="235.5" y="-68.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">ServiceHealth</text>
+<polygon fill="none" stroke="#9fb2cc" points="224,-10.5 224,-58.5 318,-58.5 318,-10.5 224,-10.5"/>
+<text text-anchor="start" x="230" y="-44.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; service: String</text>
+<text text-anchor="start" x="230" y="-32.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; status: String</text>
+<text text-anchor="start" x="230" y="-20.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; latencyMs: long</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$LoginRequest -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="332,-23 332,-92 431,-92 431,-23 332,-23"/>
+<polygon fill="#e0edfd" stroke="transparent" points="332.5,-58.5 332.5,-91.5 431.5,-91.5 431.5,-58.5 332.5,-58.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="332.5,-58.5 332.5,-91.5 431.5,-91.5 431.5,-58.5 332.5,-58.5"/>
+<text text-anchor="start" x="363.5" y="-78.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="345.5" y="-68.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">LoginRequest</text>
+<polygon fill="none" stroke="#9fb2cc" points="332.5,-22.5 332.5,-58.5 431.5,-58.5 431.5,-22.5 332.5,-22.5"/>
+<text text-anchor="start" x="338.5" y="-44.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; email: String</text>
+<text text-anchor="start" x="338.5" y="-32.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; password: String</text>
+</g>
 <!-- ma.fiq.gateway.GatewayApplication -->
 <g class="node">
 
-<polygon fill="#ffffff" stroke="transparent" points="0,0 0,-50 118,-50 118,0 0,0"/>
-<polygon fill="#0a5bd3" stroke="transparent" points="0,-24 0,-50 118,-50 118,-24 0,-24"/>
-<polygon fill="none" stroke="#9fb2cc" points="0,-24 0,-50 118,-50 118,-24 0,-24"/>
-<text text-anchor="start" x="7" y="-35.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">GatewayApplication</text>
-<polygon fill="none" stroke="#9fb2cc" points="0,0 0,-24 118,-24 118,0 0,0"/>
-<text text-anchor="start" x="6" y="-10.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ main(String[]): void</text>
+<polygon fill="#ffffff" stroke="transparent" points="445,-42 445,-92 563,-92 563,-42 445,-42"/>
+<polygon fill="#0a5bd3" stroke="transparent" points="445,-66 445,-92 563,-92 563,-66 445,-66"/>
+<polygon fill="none" stroke="#9fb2cc" points="445,-66 445,-92 563,-92 563,-66 445,-66"/>
+<text text-anchor="start" x="452" y="-77.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#ffffff">GatewayApplication</text>
+<polygon fill="none" stroke="#9fb2cc" points="445,-42 445,-66 563,-66 563,-42 445,-42"/>
+<text text-anchor="start" x="451" y="-52.6" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="10.50">+ main(String[]): void</text>
+</g>
+<!-- ma.fiq.gateway.model.Dto$GuestRequest -->
+<g class="node">
+
+<polygon fill="#ffffff" stroke="transparent" points="577,-35 577,-92 674,-92 674,-35 577,-35"/>
+<polygon fill="#e0edfd" stroke="transparent" points="577.5,-58.5 577.5,-91.5 674.5,-91.5 674.5,-58.5 577.5,-58.5"/>
+<polygon fill="none" stroke="#9fb2cc" points="577.5,-58.5 577.5,-91.5 674.5,-91.5 674.5,-58.5 577.5,-58.5"/>
+<text text-anchor="start" x="607.5" y="-78.3" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#0c1c36">«record»</text>
+<text text-anchor="start" x="589" y="-68.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.50" fill="#0c1c36">GuestRequest</text>
+<polygon fill="none" stroke="#9fb2cc" points="577.5,-34.5 577.5,-58.5 674.5,-58.5 674.5,-34.5 577.5,-34.5"/>
+<text text-anchor="start" x="583.5" y="-44.1" font-family="Helvetica,sans-Serif" font-size="10.50">&#45; language: String</text>
 </g>
 </g>
 </svg>

@@ -4,7 +4,7 @@ services:
   postgres:
     image: pgvector/pgvector:0.8.7-pg17-bookworm
     environment: {POSTGRES_USER: fiq, POSTGRES_PASSWORD: test-only, POSTGRES_DB: fiq, DB_SERVICE_PASSWORD: test-only}
-    command: ["postgres", "-c", "fsync=off", "-c", "shared_buffers=64MB"]
+    command: ["postgres", "-c", "fsync=off", "-c", "shared_buffers=64MB", "-c", "jit=off"]
     tmpfs: [/var/lib/postgresql/data]
     volumes: ["./infra/postgres/init.sh:/docker-entrypoint-initdb.d/init.sh:ro"]
     healthcheck: {test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U fiq -d fiq"], interval: 1s, retries: 40}
@@ -15,4 +15,5 @@ services:
   rabbitmq:
     image: rabbitmq:4.4-alpine
     environment: {RABBITMQ_DEFAULT_USER: fiq, RABBITMQ_DEFAULT_PASS: test-only}
-    healthcheck: {test: ["CMD", "rabbitmq-diagnostics", "-q", "check_port_connectivity"], interval: 3s, timeout: 10s, retries: 30}
+    # Not before the server has written its own cookie: this check would create it for the wrong user, and the server could not start.
+    healthcheck: {test: ["CMD-SHELL", "test -s /var/lib/rabbitmq/.erlang.cookie && rabbitmq-diagnostics -q check_port_connectivity"], interval: 3s, timeout: 10s, retries: 30}

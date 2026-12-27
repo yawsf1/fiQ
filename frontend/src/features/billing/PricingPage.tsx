@@ -3,7 +3,7 @@ import { Check } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { useSearchParams } from 'react-router'
 import { cx } from '@/design/cx'
-import { ButtonLink, Loaded, Note, Panel, Segmented } from '@/design/ui'
+import { ButtonLink, Loaded, Note, PageHead, Panel, Segmented } from '@/design/ui'
 import { get, type Plan } from '@/lib/api'
 import { useFormat } from '@/lib/format'
 import { useMe } from '@/lib/session'
@@ -32,7 +32,7 @@ export function PricingPage() {
   const plans = usePlans()
   const features = usePlanFeatures()
   const [params, setParams] = useSearchParams()
-  const who = params.get('for') === 'business' ? 'ORG' : 'USER'
+  const who = params.get('for') === 'people' ? 'USER' : 'ORG'
   const ownOrg = me?.account?.organizations.find((o) => o.role === 'OWNER')
   const current = who === 'USER' ? me?.account?.entitlements.plan : ownOrg?.plan
   const target = (p: Plan) => {
@@ -42,21 +42,23 @@ export function PricingPage() {
   }
   return (
     <>
-      <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-5">
-        <div className="max-w-2xl">
-          <h1 tabIndex={-1}>{t('pricing.title')}</h1>
-          <p className="mt-1.5 text-ink-2">{t('pricing.lead')}</p>
-        </div>
-        <Segmented
-          label={t('pricing.for')}
-          value={who}
-          onChange={(w) => setParams(w === 'ORG' ? { for: 'business' } : {}, { replace: true })}
-          options={[
-            { value: 'USER', label: t('pricing.people') },
-            { value: 'ORG', label: t('pricing.orgs') },
-          ]}
-        />
-      </div>
+      <PageHead
+        scene="coins"
+        title={t(who === 'ORG' ? 'pricing.titleOrg' : 'pricing.title')}
+        action={
+          <Segmented
+            label={t('pricing.for')}
+            value={who}
+            onChange={(w) => setParams(w === 'USER' ? { for: 'people' } : {}, { replace: true })}
+            options={[
+              { value: 'ORG', label: t('pricing.orgs') },
+              { value: 'USER', label: t('pricing.people') },
+            ]}
+          />
+        }
+      >
+        {t(who === 'ORG' ? 'pricing.leadOrg' : 'pricing.lead')}
+      </PageHead>
       <Loaded query={plans}>
         {(all) => {
           const list = all.filter((p) => p.audience === who)

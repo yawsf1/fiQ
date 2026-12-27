@@ -56,7 +56,9 @@ export function RadarPage() {
   })
   return (
     <>
-      <PageHead title={t('radar.title')}>{t('radar.lead')}</PageHead>
+      <PageHead scene="radar" title={t('radar.title')}>
+        {t('radar.lead')}
+      </PageHead>
       <div className="flex flex-wrap items-center gap-x-5 gap-y-3 rounded-lg border border-line bg-surface px-5 py-3.5">
         <Segmented
           label={t('radar.period')}

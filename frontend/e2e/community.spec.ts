@@ -2,8 +2,13 @@ import { Client, button, demo, expect, heading, mail, newPerson, someone, test, 
 
 test('three strangers report, a moderator confirms, everyone is warned', async ({ browser }) => {
   const site = `${unique()}-cadeau.example`
-  const text = `${words(16)} confirmez votre carte bancaire sur https://${site}/ok`
   const people = await Promise.all([someone(browser, 'One'), someone(browser, 'Two'), someone(browser, 'Three')])
+  // Random words sometimes resemble a scam fiQ knows, and it would rightly say so: this story needs one it has never met.
+  let text = ''
+  await expect(async () => {
+    text = `${words(16)} confirmez votre carte bancaire sur https://${site}/ok`
+    expect((await people[0].client.ok<{ campaign: unknown }>('POST', '/api/v1/public/quick-check', { content: text })).campaign).toBeNull()
+  }).toPass()
   // One person repeating themselves is not a campaign.
   expect((await people[0].client.submit(text)).analysis.campaign).toBeNull()
   expect((await people[0].client.submit(text)).duplicate).toBe(true)

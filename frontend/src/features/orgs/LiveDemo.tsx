@@ -186,6 +186,7 @@ function Live({ banks }: { banks: Org[] }) {
   return (
     <>
       <PageHead
+        scene="network"
         title={t('org.live')}
         action={
           <div className="flex flex-wrap gap-2.5">

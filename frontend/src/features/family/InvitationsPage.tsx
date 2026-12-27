@@ -14,7 +14,7 @@ export function InvitationsPage() {
   const q = useQuery({ queryKey: ['invitations'], queryFn: ({ signal }) => get<Invitation[]>('/api/v1/invitations', signal) })
   return (
     <>
-      <PageHead title={t('invite.title')} />
+      <PageHead scene="mail" title={t('invite.title')} />
       <Loaded query={q}>
         {(d) =>
           d.length === 0 ? (

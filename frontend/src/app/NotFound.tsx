@@ -8,6 +8,7 @@ export function NotFound() {
   return (
     <EmptyState
       as="h1"
+      scene="empty"
       title={t('notFound.title')}
       action={
         <ButtonLink variant="primary" to="/">
@@ -25,7 +26,7 @@ export function Forbidden() {
   return (
     <EmptyState
       as="h1"
-      mood="calm"
+      scene="lock"
       title={t('forbidden.title')}
       action={
         <ButtonLink variant="primary" to="/check">

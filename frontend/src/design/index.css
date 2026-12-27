@@ -297,6 +297,19 @@
       repeating-linear-gradient(30deg, color-mix(in oklab, var(--line) 38%, transparent) 0 1px, transparent 1px 44px),
       repeating-linear-gradient(-30deg, color-mix(in oklab, var(--line) 38%, transparent) 0 1px, transparent 1px 44px);
   }
+  /* The head of a page takes the colour of its drawing, over the same drafting grid as the front page. */
+  .page-head {
+    background-color: color-mix(in oklab, var(--surface), var(--tint) 17%);
+    background-image:
+      repeating-linear-gradient(30deg, color-mix(in oklab, var(--tint) 22%, transparent) 0 1px, transparent 1px 44px),
+      repeating-linear-gradient(-30deg, color-mix(in oklab, var(--tint) 22%, transparent) 0 1px, transparent 1px 44px);
+    border-color: color-mix(in oklab, var(--line), var(--tint) 45%);
+  }
+  /* Far down the front page: drawn when somebody gets near it. */
+  .later {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 44rem;
+  }
   .marquee {
     display: flex;
     width: max-content;
@@ -333,6 +346,37 @@
   .zzz {
     animation: zzz 2.6s ease-in-out infinite;
   }
+  /* The worlds beside the page titles: at most a few small parts of each one move, and only with transform or opacity. */
+  .town polygon,
+  .town path,
+  .town ellipse {
+    transition: fill 0.5s;
+  }
+  .afloat {
+    animation: afloat 3.4s ease-in-out infinite;
+  }
+  .beacon {
+    animation: beacon 1.8s ease-in-out infinite;
+  }
+  .blinking {
+    animation: beacon 2.4s steps(2) infinite;
+  }
+  .steam {
+    animation: beacon 3s ease-in-out infinite;
+  }
+  .route {
+    stroke-dasharray: 5 6;
+    animation: route 1.4s linear infinite;
+  }
+  .sweeping {
+    animation: sweeping 5s linear infinite;
+  }
+  .ringing {
+    animation: ringing 3s ease-in-out infinite;
+  }
+  .weighing {
+    animation: weighing 5s ease-in-out infinite;
+  }
   .crow-lines {
     animation: crow 0.7s ease-in-out infinite alternate;
   }
@@ -365,6 +409,50 @@
   50% {
     transform: translateY(-5px);
     opacity: 0.5;
+  }
+}
+@keyframes afloat {
+  50% {
+    transform: translateY(-4px);
+  }
+}
+@keyframes beacon {
+  50% {
+    opacity: 0.35;
+  }
+}
+@keyframes route {
+  to {
+    stroke-dashoffset: -11;
+  }
+}
+@keyframes sweeping {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes ringing {
+  0%,
+  40%,
+  100% {
+    transform: rotate(0);
+  }
+  8%,
+  24% {
+    transform: rotate(9deg);
+  }
+  16%,
+  32% {
+    transform: rotate(-9deg);
+  }
+}
+@keyframes weighing {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
   }
 }
 @keyframes crow {

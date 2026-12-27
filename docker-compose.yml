@@ -139,7 +139,8 @@ services:
     image: pgvector/pgvector:0.8.7-pg17-bookworm
     restart: unless-stopped
     networks: [internal]
-    command: ["postgres", "-c", "shared_buffers=96MB", "-c", "max_connections=120", "-c", "shared_preload_libraries=pg_stat_statements"]
+    # Our queries are short: compiling them (jit) took a hundred times longer than running them.
+    command: ["postgres", "-c", "shared_buffers=96MB", "-c", "max_connections=120", "-c", "jit=off", "-c", "shared_preload_libraries=pg_stat_statements"]
     environment: {POSTGRES_USER: fiq, POSTGRES_DB: fiq, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?}", DB_SERVICE_PASSWORD: "${DB_SERVICE_PASSWORD:?}"}
     volumes: ["postgres:/var/lib/postgresql/data", "./infra/postgres/init.sh:/docker-entrypoint-initdb.d/init.sh:ro"]
     mem_limit: 384m
@@ -163,7 +164,8 @@ services:
     environment: {RABBITMQ_DEFAULT_USER: fiq, RABBITMQ_DEFAULT_PASS: "${RABBIT_PASSWORD:?}", RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS: "+S 2:2"}
     volumes: ["rabbitmq:/var/lib/rabbitmq", "./infra/rabbitmq-plugins:/etc/rabbitmq/enabled_plugins:ro"]
     mem_limit: 320m
-    healthcheck: {test: ["CMD", "rabbitmq-diagnostics", "-q", "check_port_connectivity"], interval: 15s, timeout: 10s, retries: 10, start_period: 40s}
+    # Not before the server has written its own cookie: this check would create it for the wrong user, and the server could not start.
+    healthcheck: {test: ["CMD-SHELL", "test -s /var/lib/rabbitmq/.erlang.cookie && rabbitmq-diagnostics -q check_port_connectivity"], interval: 15s, timeout: 10s, retries: 10, start_period: 40s}
 
   mailpit:
     image: axllent/mailpit:latest

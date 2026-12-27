@@ -48,7 +48,7 @@ nav.skip|Skip to content|Aller au contenu|الانتقال إلى المحتوى
 nav.how|How it works|Comment ça marche|كيف يعمل فيق؟|كيفاش خدام
 nav.radar|Scam radar|Radar des arnaques|رادار الاحتيال|رادار النصب
 nav.pricing|Pricing|Tarifs|الأسعار|الأثمنة
-nav.business|For business|Entreprises|للمؤسسات|للشركات
+nav.business|For banks|Pour les banques|للبنوك|للبنوكا
 nav.login|Sign in|Se connecter|تسجيل الدخول|دخل
 nav.register|Create an account|Créer un compte|إنشاء حساب|حل حساب
 nav.open|Open fiQ|Ouvrir fiQ|الدخول إلى فيق|دخل لفيق
@@ -88,7 +88,7 @@ forbidden.title|This door is not yours|Cette porte n’est pas la vôtre|لا ي
 forbidden.detail|Your account does not have access to this page. Ask the person who manages it.|Votre compte n’a pas accès à cette page. Demandez à la personne qui la gère.|حسابك لا يملك صلاحية الوصول. تواصل مع المسؤول عن هذا الفضاء.|الحساب ديالك ما مسموحش ليه يشوف هاد الصفحة. هضر مع المسؤول عليها.
 landing.tab|Each bank sees one payment. fiQ sees the scam|Chaque banque voit un paiement. fiQ voit l’arnaque|البنك يرى عملية واحدة، وفيق يكشف الاحتيال|كل بنك كيشوف غير خلاص واحد، وفيق كيشوف النصبة كاملة
 landing.title|Each bank sees one payment. fiQ sees the scam.|Chaque banque voit un paiement. fiQ voit l’arnaque.|كل بنك يرى عملية واحدة. فيق يكشف الاحتيال.|كل بنك كيشوف غير خلاص واحد. فيق كيشوف النصبة كاملة.
-landing.lead|When strangers at different banks start paying the same new account, fiQ wakes everyone up: the next customer is asked to check before the money leaves.|Quand des inconnus de plusieurs banques se mettent à payer le même nouveau compte, fiQ réveille tout le monde : le client suivant doit vérifier avant que l’argent parte.|عندما يبدأ أشخاص لا يعرف بعضهم بعضاً، ومن بنوك مختلفة، بتحويل أموالهم إلى حساب جديد واحد، ينبّه فيق الجميع: يُطلب من الزبون التالي أن يتأكد قبل أن يخرج ماله.|ملي ناس ما كيتعارفوش، ومن بنوك مختلفة، كيبداو يصيفطو الفلوس لنفس الحساب الجديد، فيق كيفيّق كلشي: الكليان اللي جاي كنقولو ليه يتأكد قبل ما تخرج فلوسو.
+landing.lead|fiQ stands just before the transfer. When strangers from several banks suddenly pay the same new account, your customer is warned before the money leaves.|fiQ se place juste avant le virement. Quand des inconnus de plusieurs banques paient soudain le même nouveau compte, votre client est averti avant que l’argent parte.|يتدخل فيق قبل التحويل مباشرة. حين يدفع غرباء من عدة بنوك فجأة للحساب الجديد نفسه، يُنبَّه عميلكم قبل خروج المال.|فيق كيدخل قبل ما يخرج التحويل. ملي ناس ما كيتعارفوش من بزاف ديال البنوكا كيبداو يخلصو نفس الحساب الجديد، الكليان ديالكم كيتنبه قبل ما تمشي الفلوس.
 landing.word|fiQ! فيق = “wake up!”|fiQ ! فيق = « réveille-toi ! »|فيق! الحومة كلها معك|فيق! الحومة كلها معاك
 quick.label|The message you received|Le message que vous avez reçu|الرسالة التي وصلتك|الميساج اللي جاك
 quick.placeholder|Paste it here: Darija, French, Arabic, with or without a link|Collez-le ici : darija, français, arabe, avec ou sans lien|الصق الرسالة هنا، بالدارجة أو العربية أو الفرنسية، بروابطها كما وصلتك|حط الميساج هنا، بالدارجة ولا بالفرنسية ولا بالعربية، وخا يكون فيه رابط
@@ -527,10 +527,10 @@ auth.google|Continue with Google|Continuer avec Google|المتابعة بحسا
 auth.or|or with your email|ou avec votre e-mail|أو باستعمال بريدك الإلكتروني|ولا بالإيميل ديالك
 auth.passwordOk|Long enough|Assez long|الطول مناسب|طويلة مزيان
 auth.side.verdict|fiQ: very likely a scam|fiQ : très probablement une arnaque|فيق: احتيال على الأرجح|فيق: غالباً نصب
-auth.side.title|Ask fiQ before you pay|Demandez à fiQ avant de payer|اسأل فيق قبل أن تدفع|سول فيق قبل ما تخلص
-auth.side.check|Check any message, link, number or account|Vérifiez un message, un lien, un numéro ou un compte|افحص أي رسالة أو رابط أو رقم أو حساب|تأكد من أي ميساج، رابط، نمرة ولا حساب
-auth.side.family|Warn your family in one tap|Prévenez votre famille en un geste|نبّه عائلتك بلمسة واحدة|نبّه العائلة ديالك بوركة وحدة
-auth.side.radar|Your report protects the next person|Votre signalement protège la personne suivante|بلاغك يحمي غيرك|التبليغ ديالك كيحمي اللي من بعدك
+auth.side.title|Before the money leaves, ask fiQ|Avant que l’argent parte, demandez à fiQ|قبل أن يخرج المال، اسألوا فيق|قبل ما تخرج الفلوس، سول فيق
+auth.side.check|Your bank asks fiQ before each transfer|Votre banque interroge fiQ avant chaque virement|بنككم يسأل فيق قبل كل تحويل|البنك ديالكم كيسول فيق قبل كل تحويل
+auth.side.family|Your customers check a message in seconds|Vos clients vérifient un message en quelques secondes|عملاؤكم يفحصون الرسالة في ثوانٍ|الكليان ديالكم كيتأكدو من الميساج فثواني
+auth.side.radar|Each report protects the next customer|Chaque signalement protège le client suivant|كل تبليغ يحمي العميل التالي|كل تبليغ كيحمي الكليان اللي جاي
 auth.oidc|Continue with single sign-on|Continuer avec l’authentification unique|الدخول عبر حساب المؤسسة|كمّل بحساب الشركة
 auth.oidcFailed|Sign-in with the other service did not finish. Try again or use your password.|La connexion avec l’autre service n’a pas abouti. Réessayez ou utilisez votre mot de passe.|لم يكتمل الدخول عبر الخدمة الأخرى. أعد المحاولة أو استعمل كلمة المرور.|الدخول بالخدمة لاخرى ما كملش. عاود جرب ولا استعمل كلمة السر.
 auth.privacy|Your name never appears on the radar.|Votre nom n’apparaît jamais sur le radar.|لا يظهر اسمك في الرادار أبداً.|السمية ديالك عمرها ما كتبان فالرادار.
@@ -1345,3 +1345,38 @@ phone.title|Scan this code|Scannez ce code|امسح هذا الرمز|سكاني
 phone.detail|Point your phone’s camera at it. Nothing to install.|Visez-le avec l’appareil photo du téléphone. Rien à installer.|وجّه كاميرا هاتفك نحوه. لا حاجة إلى تثبيت أي شيء.|وجه الكاميرا ديال التيليفون ليه. ما خاصك تنسطالي والو.
 phone.code|Code that opens {{address}}|Code qui ouvre {{address}}|رمز يفتح {{address}}|كود كيحل {{address}}
 phone.note|The first time, a page from ngrok appears: press “Visit Site”.|La première fois, une page de ngrok s’affiche : appuyez sur « Visit Site ».|في المرة الأولى تظهر صفحة من ngrok: اضغط على «Visit Site».|أول مرة كتبان صفحة ديال ngrok: ورك على «Visit Site».
+landing.equip|Protect my bank|Protéger ma banque|احمِ بنكي|حمي البنك ديالي
+landing.howBanks|How it works for banks|Comment ça marche|كيف يعمل للبنوك|كيفاش خدام للبنوكا
+landing.person|Not a bank?|Vous êtes un particulier ?|لستم بنكاً؟|ما نتاش بنك؟
+landing.customers|Your customers become your radar|Vos clients deviennent votre radar|عملاؤكم يصبحون راداركم|الكليان ديالكم كيوليو هوما الرادار ديالكم
+landing.customersLead|The same platform helps them recognise a strange message, for free. What they report protects your transfers, and those of the other banks.|La même plateforme les aide, gratuitement, à reconnaître un message bizarre. Ce qu’ils signalent protège vos virements, et ceux des autres banques.|المنصة نفسها تساعدهم مجاناً على كشف الرسائل المشبوهة. وما يبلّغون عنه يحمي تحويلاتكم وتحويلات البنوك الأخرى.|نفس المنصة كتعاونهم فابور يعيقو بالميساج المشبوه. وداكشي اللي كيبلغو عليه كيحمي التحويلات ديالكم وديال البنوكا الأخرى.
+compare.title|Alone, a bank cannot see it|Seule, une banque ne peut pas le voir|البنك وحده لا يستطيع أن يراه|البنك بوحدو ما يقدرش يشوفها
+compare.lead|The customer pays by choice, with the right password. Nothing looks wrong, until you look at several banks at once.|Le client paie lui-même, avec le bon mot de passe. Rien ne semble anormal, tant qu’on ne regarde pas plusieurs banques à la fois.|العميل يدفع بنفسه وبكلمة سره الصحيحة. لا شيء يبدو غريباً، ما لم ننظر إلى عدة بنوك في الوقت نفسه.|الكليان كيخلص براسو وبالمودباس الصحيح. ما كيبان والو غريب، حتى تشوف بزاف ديال البنوكا فمرة.
+compare.alone|Your bank alone|Votre banque seule|بنككم وحده|البنك ديالكم بوحدو
+compare.with|Your bank with fiQ|Votre banque avec fiQ|بنككم مع فيق|البنك ديالكم مع فيق
+compare.when1|The transfer|Le virement|التحويل|التحويل
+compare.when2|The account that receives it|Le compte qui reçoit|الحساب المستلم|الحساب اللي كيتوصل
+compare.when3|After a scam|Après une arnaque|بعد الاحتيال|من بعد النصبة
+compare.alone1|One customer sends 1,200 MAD. It looks ordinary.|Un client envoie 1 200 MAD. C’est banal.|عميل يرسل 1200 درهم. أمر عادي.|كليان صيفط 1200 درهم. حاجة عادية.
+compare.with1|It is the third bank to pay this account in two hours.|C’est la troisième banque qui paie ce compte en deux heures.|إنه ثالث بنك يدفع لهذا الحساب خلال ساعتين.|هادا تالت بنك كيخلص هاد الحساب فساعتين.
+compare.alone2|An account number you have never seen.|Un RIB que vous n’avez jamais vu.|رقم حساب لم تروه من قبل.|رقم حساب عمركم ما شفتوه.
+compare.with2|You know if it is brand new, or already reported.|Vous savez s’il vient d’apparaître, ou s’il est déjà signalé.|تعرفون إن كان جديداً تماماً أو سبق التبليغ عنه.|كتعرفو واش يالاه بان، ولا ديجا مبلغين عليه.
+compare.alone3|You learn about it when the customer complains.|Vous l’apprenez quand le client se plaint.|تعلمون بالأمر حين يشتكي العميل.|كتعرفو غير ملي الكليان يشكي.
+compare.with3|You get the list of customers to call back.|Vous recevez la liste des clients à rappeler.|تتلقون قائمة العملاء الذين يجب الاتصال بهم.|كتوصلكم لائحة الكليان اللي خاصكم تعيطو ليهم.
+teams.title|What each team gets|Ce que chaque équipe reçoit|ما يحصل عليه كل فريق|شنو كتاخد كل فرقة
+teams.service|Customer service|Service client|خدمة العملاء|خدمة الكليان
+teams.serviceDetail|The payments that went to an account that became dangerous, with the amount and the date, to call the customer in time.|Les paiements partis vers un compte devenu dangereux, avec le montant et la date, pour rappeler le client à temps.|المدفوعات التي ذهبت إلى حساب أصبح خطيراً، مع المبلغ والتاريخ، للاتصال بالعميل في الوقت المناسب.|الخلاصات اللي مشاو لحساب ولا خطير، بالمبلغ والتاريخ، باش تعيطو للكليان فالوقت.
+teams.fraud|Fraud team|Équipe fraude|فريق مكافحة الاحتيال|فرقة محاربة النصب
+teams.fraudDetail|Every answer with its reasons, filtered by risk. Nothing is a black box.|Chaque réponse avec ses raisons, triée par risque. Rien n’est une boîte noire.|كل جواب مع أسبابه، مصنّف حسب الخطورة. لا شيء غامض.|كل جواب بالأسباب ديالو، مرتب على حساب الخطر. ما كاين والو مخبي.
+teams.developers|Developers|Développeurs|المطورون|المطورين
+teams.developersDetail|One call, examples in three languages, a simulator, and keys you can replace without stopping.|Un appel, des exemples en trois langages, un simulateur, et des clés remplaçables sans interruption.|طلب واحد، وأمثلة بثلاث لغات برمجة، ومحاكٍ، ومفاتيح تُستبدل دون توقف.|طلب واحد، أمثلة بتلاتة ديال اللغات، سيميلاتور، ومفاتيح كيتبدلو بلا ما يوقف والو.
+pricing.titleOrg|Your bank pays for its volume|Votre banque paie selon son volume|بنككم يدفع حسب حجم الاستعمال|البنك ديالكم كيخلص على قد الاستعمال
+pricing.leadOrg|Start for free in the sandbox. Your customers never pay to check a message.|Commencez gratuitement dans le bac à sable. Vos clients ne paient jamais pour vérifier un message.|ابدأوا مجاناً في البيئة التجريبية. عملاؤكم لا يدفعون أبداً لفحص رسالة.|بداو فابور فبيئة التجربة. الكليان ديالكم عمرهم ما يخلصو باش يتأكدو من ميساج.
+org.held30|Paused before the money left, in 30 days|Suspendus avant le départ de l’argent, en 30 jours|أُوقفت قبل خروج المال خلال 30 يوماً|توقفو قبل ما تخرج الفلوس، ف30 يوم
+org.toCall|Call these customers first|À rappeler en premier|اتصلوا بهؤلاء العملاء أولاً|عيطو لهادو اللولين
+org.toCallNone|Nobody to call back|Personne à rappeler|لا أحد للاتصال به|ما كاين حتى واحد خاصكم تعيطو ليه
+org.toCallNoneDetail|You will see here any payment sent to an account that becomes dangerous.|Vous verrez ici tout paiement parti vers un compte devenu dangereux.|سترون هنا كل دفعة ذهبت إلى حساب أصبح خطيراً.|غادي تشوفو هنا كل خلاص مشا لحساب ولا خطير.
+org.heldDetail|Transfers paused: {{n}}. Customers asked to check first: {{warned}}.|Virements suspendus : {{n}}. Clients invités à vérifier : {{warned}}.|تحويلات موقوفة: {{n}}. عملاء طُلب منهم التحقق أولاً: {{warned}}.|تحويلات توقفو: {{n}}. كليان طلبنا منهم يتأكدو: {{warned}}.
+keys.addresses|Allowed servers (optional)|Serveurs autorisés (facultatif)|الخوادم المسموح بها (اختياري)|السيرفورات المسموح ليهم (اختياري)
+keys.addressesHint|IP addresses of your bank, separated by commas. The key will not work from anywhere else.|Les adresses IP de votre banque, séparées par des virgules. La clé ne marchera nulle part ailleurs.|عناوين IP الخاصة ببنككم، مفصولة بفواصل. لن يعمل المفتاح من أي مكان آخر.|عناوين IP ديال البنك ديالكم، مفروقين بفواصل. المفتاح ما غاديش يخدم من بلاصة أخرى.
+keys.only|Only from {{list}}|Seulement depuis {{list}}|فقط من {{list}}|غير من {{list}}

@@ -1,7 +1,7 @@
 import { useMemo, type ReactNode } from 'react'
 
 /** True isometric projection: one grid cell is CELL pixels along each ground axis, height goes straight up. */
-const CELL = 40
+export const CELL = 40
 const X = 0.866 * CELL
 const Y = 0.5 * CELL
 export const at = (x: number, y: number, z = 0): [number, number] => [(x - y) * X, (x + y) * Y - z]
@@ -17,7 +17,7 @@ export interface Building {
   h?: number
 }
 
-const face = (tone: string, side: 'top' | 'left' | 'right') =>
+export const face = (tone: string, side: 'top' | 'left' | 'right') =>
   side === 'top'
     ? `color-mix(in oklab, var(--h-${tone}), var(--iso-light) 34%)`
     : side === 'left'
@@ -54,12 +54,13 @@ export function Box({ x, y, w, d, h, z = 0, tone }: BoxProps) {
 }
 
 /** Coordinate system painted onto a wall: u runs along its base, v goes up. */
-function Wall({ x, y, side, children }: { x: number; y: number; side: 'left' | 'right'; children: ReactNode }) {
+export function Wall({ x, y, side, children }: { x: number; y: number; side: 'left' | 'right'; children: ReactNode }) {
   const [e, f] = at(x, y)
   return <g transform={`matrix(0.866,${side === 'left' ? 0.5 : -0.5},0,1,${e},${f})`}>{children}</g>
 }
 /** A horseshoe-topped opening. */
-const arch = (u: number, v: number, w: number, h: number) => `M${u} ${-v}v${-(h - w / 2)}a${w / 2} ${w / 2} 0 0 1 ${w} 0v${h - w / 2}z`
+export const arch = (u: number, v: number, w: number, h: number) =>
+  `M${u} ${-v}v${-(h - w / 2)}a${w / 2} ${w / 2} 0 0 1 ${w} 0v${h - w / 2}z`
 
 function Parapet({ x, y, w, d, h, tone }: BoxProps) {
   const i = 0.1
@@ -189,7 +190,7 @@ function Souk({ x, y, tone }: Building) {
   )
 }
 
-function Palm({ x, y, h = 38 }: Building) {
+export function Palm({ x, y, h = 38 }: Building) {
   const [a, b] = at(x + 0.5, y + 0.5)
   const leaf = 'color-mix(in oklab, var(--h-green), var(--iso-shade) 18%)'
   return (
@@ -314,10 +315,3 @@ export const NEIGHBOURHOOD = map(
   ['Tk Hk P Tb Hb Tb', 'Hk Mk Hk Hb Rb Hb', 'Hs P . . P Hr', 'Hs Sc . . Sr Tr', 'Tc Rc P Sm Mr Hr', 'Hc Hc Gs Hm Rm Hm'],
   TONES,
 )
-export const ISLANDS: { key: string; buildings: Building[] }[] = [
-  { key: 'sms', buildings: map(['Hc P Tc', 'Rc . Hc', 'Hc Sc P'], TONES) },
-  { key: 'whatsapp', buildings: map(['Tm Hm P', 'P . Mm', 'Hm Rm Hm'], TONES) },
-  { key: 'call', buildings: map(['Hs Ms Hs', 'P . Hs', 'Ss Hs P'], TONES) },
-  { key: 'bank', buildings: map(['Tb Tb Hb', 'Hb . P', 'P Rb Tb'], TONES) },
-  { key: 'link', buildings: map(['Mr Hr P', 'Hr . Tr', 'P Hr Sr'], TONES) },
-]

@@ -4,6 +4,8 @@ import { useTranslation } from 'react-i18next'
 import { ButtonLink, Code, CopyField, Note, PageHead, Panel, Segmented } from '@/design/ui'
 import { useMe } from '@/lib/session'
 import { useTitle } from '@/lib/title'
+import { Scene } from '@/design/scenes'
+import { Compare, Teams } from '../landing/ForBanks'
 import { PaymentStory } from '../landing/PaymentStory'
 import { WithOrg } from './OrgPages'
 
@@ -42,7 +44,9 @@ export function Docs() {
   )
   return (
     <>
-      <PageHead title={t('org.docs')}>{t('docs.lead')}</PageHead>
+      <PageHead scene="book" title={t('org.docs')}>
+        {t('docs.lead')}
+      </PageHead>
       <CopyField value={`${origin}/api/trust/v1`} label={t('docs.base')} />
       <Section id="auth">
         <Code>{'X-API-Key: fiq_…'}</Code>
@@ -151,7 +155,7 @@ export function BusinessPage() {
             <ButtonLink variant="primary" size="lg" to={me ? '/orgs/new' : '/register'}>
               {t('business.start')}
             </ButtonLink>
-            <ButtonLink size="lg" to="/pricing?for=business">
+            <ButtonLink size="lg" to="/pricing">
               {t('nav.pricing')}
             </ButtonLink>
           </div>
@@ -159,15 +163,28 @@ export function BusinessPage() {
         <PaymentStory />
       </div>
       <ol className="mt-14 grid divide-line rounded-lg border border-line bg-surface max-md:divide-y md:grid-cols-3 md:divide-x rtl:md:divide-x-reverse">
-        {(['customer', 'question', 'decision'] as const).map((s, i) => (
+        {(
+          [
+            ['customer', 'simulator'],
+            ['question', 'network'],
+            ['decision', 'gate'],
+          ] as const
+        ).map(([s, scene], i) => (
           <li key={s} className="p-6">
-            <span className="grid size-9 place-items-center rounded-sm bg-accent-soft font-display font-bold text-accent">{i + 1}</span>
+            <div className="flex items-end justify-between">
+              <span className="grid size-9 place-items-center self-start rounded-sm bg-accent-soft font-display font-bold text-accent">
+                {i + 1}
+              </span>
+              <Scene name={scene} className="h-36" />
+            </div>
             <h2 className="mt-4 text-[1.1rem]">{t(`business.${s}`)}</h2>
             <p className="mt-1.5 text-ink-2">{t(`business.${s}Detail`)}</p>
           </li>
         ))}
       </ol>
-      <Panel title={t('business.promise')} className="mt-5">
+      <Compare className="mt-14" />
+      <Teams className="mt-14" />
+      <Panel title={t('business.promise')} className="mt-14">
         <ul className="grid gap-x-10 gap-y-4 sm:grid-cols-2">
           {[1, 2, 3, 4].map((n) => (
             <li key={n} className="flex items-start gap-3">

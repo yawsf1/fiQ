@@ -82,7 +82,7 @@ test('pay: refused, retried, cancelled, kept, refunded', async ({ page, context 
   const entitled = async () =>
     (await client.ok<{ entitlements: { plan: string; dailyChecks: number } }>('GET', '/api/v1/account/overview')).entitlements
   expect((await entitled()).dailyChecks).toBe(20)
-  await page.goto('/pricing')
+  await page.goto('/pricing?for=people')
   await page.getByRole('link', { name: 'Choose' }).click()
   await button(page, 'Continue to payment').click()
   await page.getByRole('radio', { name: /The card is refused/ }).click()

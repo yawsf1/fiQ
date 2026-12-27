@@ -2,7 +2,8 @@ import { useQuery } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
 import { useParams } from 'react-router'
 import { BarChart } from '@/design/BarChart'
-import { Badge, ButtonLink, Card, DemoTag, Loaded, Note, Panel, TextLink } from '@/design/ui'
+import { CATEGORY_WORLD } from '@/design/tints'
+import { Badge, ButtonLink, Card, DemoTag, Loaded, Note, Panel, TextLink, PageHead } from '@/design/ui'
 import { get, type CampaignDetail } from '@/lib/api'
 import { useFormat } from '@/lib/format'
 import { useMe } from '@/lib/session'
@@ -84,19 +85,19 @@ function Detail({ d }: { d: CampaignDetail }) {
   const c = d.campaign
   return (
     <article className="mt-4">
-      <div className="flex flex-wrap items-center gap-2">
-        <CampaignStatus status={c.status} />
-        <Badge>{t(`category.${c.category}`)}</Badge>
-        {c.demo && <DemoTag />}
-      </div>
-      <h1 tabIndex={-1} className="mt-3">
-        <bdi>{c.name}</bdi>
-      </h1>
-      {d.description && (
-        <p className="mt-2 max-w-3xl text-[1.05rem]" dir="auto">
-          {d.description}
-        </p>
-      )}
+      <PageHead
+        scene={CATEGORY_WORLD[c.category] ?? 'trace'}
+        title={c.name}
+        above={
+          <>
+            <CampaignStatus status={c.status} />
+            <Badge>{t(`category.${c.category}`)}</Badge>
+            {c.demo && <DemoTag />}
+          </>
+        }
+      >
+        {d.description}
+      </PageHead>
       <CampaignFacts d={d} />
       <Note className="mt-4" tone={c.status === 'VERIFIED' ? 'info' : 'warn'}>
         {t(c.status === 'VERIFIED' ? 'campaign.verified' : 'campaign.candidate')}

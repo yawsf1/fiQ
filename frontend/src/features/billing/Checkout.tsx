@@ -37,7 +37,7 @@ export function CheckoutPage() {
         if ((p.audience === 'ORG') !== Boolean(org)) return <NotFound />
         return (
           <>
-            <PageHead title={t('checkout.title')} />
+            <PageHead scene="coins" title={t('checkout.title')} />
             <Card>
               <div className="flex items-baseline justify-between gap-4">
                 <h2>{t(`plan.${p.code}`)}</h2>

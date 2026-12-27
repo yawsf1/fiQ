@@ -143,7 +143,7 @@ export function AdminCampaigns() {
   })
   return (
     <>
-      <PageHead title={t('admin.campaigns')}>
+      <PageHead scene="board" title={t('admin.campaigns')}>
         {queue.data &&
           t('admin.queueLine', {
             candidates: f.number(queue.data.candidates),
@@ -348,7 +348,9 @@ export function AdminReports() {
   const [unlinked, setUnlinked] = useState<'all' | 'unlinked'>('all')
   return (
     <>
-      <PageHead title={t('admin.reports')}>{t('admin.reportsLead')}</PageHead>
+      <PageHead scene="mail" title={t('admin.reports')}>
+        {t('admin.reportsLead')}
+      </PageHead>
       <Segmented
         label={t('admin.reports')}
         value={unlinked}
@@ -488,7 +490,9 @@ export function AdminDisputes() {
   })
   return (
     <>
-      <PageHead title={t('admin.disputes')}>{t('admin.disputesLead')}</PageHead>
+      <PageHead scene="scales" title={t('admin.disputes')}>
+        {t('admin.disputesLead')}
+      </PageHead>
       <Loaded query={q}>
         {(d) =>
           d.length === 0 ? (
@@ -552,7 +556,9 @@ export function AdminIndicators() {
   })
   return (
     <>
-      <PageHead title={t('admin.indicators')}>{t('admin.indicatorsLead')}</PageHead>
+      <PageHead scene="trace" title={t('admin.indicators')}>
+        {t('admin.indicatorsLead')}
+      </PageHead>
       <SearchBox
         value={q0}
         onChange={(v) => {
@@ -617,7 +623,9 @@ export function AdminAudit() {
   const q = useQuery({ queryKey: [...KEY, 'audit'], queryFn: ({ signal }) => get<HistoryItem[]>(`${A}/audit`, signal) })
   return (
     <>
-      <PageHead title={t('admin.audit')}>{t('admin.auditLead')}</PageHead>
+      <PageHead scene="book" title={t('admin.audit')}>
+        {t('admin.auditLead')}
+      </PageHead>
       <Loaded query={q}>
         {(d) =>
           d.length === 0 ? (
@@ -670,7 +678,7 @@ export function AdminPeople() {
   const drop = useAct((id: string) => api('DELETE', `${A}/organizations/${id}`), { done: 'common.saved', refresh: [KEY] })
   return (
     <>
-      <PageHead title={t('admin.people')} />
+      <PageHead scene="team" title={t('admin.people')} />
       <SearchBox
         value={q0}
         onChange={(v) => {
@@ -820,7 +828,7 @@ export function AdminSystem() {
   const ai = useQuery({ queryKey: [...KEY, 'ai'], queryFn: ({ signal }) => get<AiHealth>(`${A}/ai`, signal), refetchInterval: 15_000 })
   return (
     <>
-      <PageHead title={t('admin.system')} />
+      <PageHead scene="servers" title={t('admin.system')} />
       <Panel title={t('admin.services')} flush>
         <Loaded query={services}>
           {(d) => (

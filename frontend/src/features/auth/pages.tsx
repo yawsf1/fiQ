@@ -5,8 +5,8 @@ import { useTranslation } from 'react-i18next'
 import { useNavigate, useSearchParams } from 'react-router'
 import { z } from 'zod'
 import { constraints } from '@/contracts/constraints'
-import { Medina, NEIGHBOURHOOD } from '@/design/Medina'
 import { Rooster } from '@/design/Rooster'
+import { Scene } from '@/design/scenes'
 import { Button, ButtonLink, Field, FormError, Input, Note, TextLink } from '@/design/ui'
 import { api, ApiError } from '@/lib/api'
 import { issue, limit, text, useApiForm } from '@/lib/forms'
@@ -14,7 +14,7 @@ import { SESSION, useBootstrap } from '@/lib/session'
 import { useTitle } from '@/lib/title'
 
 /** The form on one side; on the other, what an account is for, told by the product itself. */
-function Frame({ title, lead, children, waves = 1 }: { title: string; lead?: ReactNode; children?: ReactNode; waves?: number }) {
+function Frame({ title, lead, children }: { title: string; lead?: ReactNode; children?: ReactNode }) {
   useTitle(title)
   return (
     <div className="-mx-(--frame-pad) -my-10 grid flex-1 sm:-my-14 lg:grid-cols-[minmax(26rem,1fr)_1.15fr]">
@@ -27,11 +27,11 @@ function Frame({ title, lead, children, waves = 1 }: { title: string; lead?: Rea
           <div className="mt-7">{children}</div>
         </div>
       </div>
-      <Wake waves={waves} />
+      <Wake />
     </div>
   )
 }
-function Wake({ waves }: { waves: number }) {
+function Wake() {
   const { t } = useTranslation()
   return (
     <div className="iso-grid relative flex flex-col justify-center overflow-hidden bg-surface px-(--frame-pad) py-12 max-lg:hidden">
@@ -57,7 +57,7 @@ function Wake({ waves }: { waves: number }) {
             </li>
           ))}
         </ul>
-        <Medina size={6} buildings={NEIGHBOURHOOD} title="" waves={[{ x: 1, y: 1, reach: waves }]} className="mx-auto mt-6 w-80" />
+        <Scene name="network" className="mx-auto mt-4 w-full max-w-96" />
       </div>
     </div>
   )
@@ -252,7 +252,7 @@ export function RegisterPage() {
   const { errors } = form.formState
   if (sent)
     return (
-      <Frame title={t('auth.checkInbox')} lead={t('auth.sentTo', { email: sent })} waves={2.4}>
+      <Frame title={t('auth.checkInbox')} lead={t('auth.sentTo', { email: sent })}>
         <Resend email={sent} />
       </Frame>
     )
@@ -327,7 +327,7 @@ export function VerifyPage() {
   }, [mutate])
   if (m.isSuccess)
     return (
-      <Frame title={t('auth.verified')} lead={t('auth.verifiedLead')} waves={99}>
+      <Frame title={t('auth.verified')} lead={t('auth.verifiedLead')}>
         <ButtonLink to="/login" variant="primary" size="lg">
           {t('auth.login')}
         </ButtonLink>
@@ -335,7 +335,7 @@ export function VerifyPage() {
     )
   if (m.isError)
     return (
-      <Frame title={t('auth.linkDead')} lead={t('auth.linkDeadLead')} waves={0}>
+      <Frame title={t('auth.linkDead')} lead={t('auth.linkDeadLead')}>
         <Rooster mood="calm" className="mb-5 w-28" />
         <ButtonLink to="/login">{t('auth.login')}</ButtonLink>
       </Frame>
@@ -351,7 +351,7 @@ export function ForgotPage() {
     submit: (v) => api('POST', '/api/v1/public/identity/forgot-password', { body: v }),
     onSuccess: (_, v) => setSent(v.email),
   })
-  if (sent) return <Frame title={t('auth.checkInbox')} lead={t('auth.resetSent', { email: sent })} waves={2.4} />
+  if (sent) return <Frame title={t('auth.checkInbox')} lead={t('auth.resetSent', { email: sent })} />
   return (
     <Frame title={t('auth.forgotTitle')} lead={t('auth.forgotLead')}>
       <form onSubmit={onSubmit} noValidate className="space-y-5">
@@ -382,7 +382,7 @@ export function ResetPage() {
   const { errors } = form.formState
   if (done)
     return (
-      <Frame title={t('auth.resetDone')} lead={t('auth.resetDoneLead')} waves={99}>
+      <Frame title={t('auth.resetDone')} lead={t('auth.resetDoneLead')}>
         <Button variant="primary" size="lg" onClick={() => navigate('/login')}>
           {t('auth.login')}
         </Button>

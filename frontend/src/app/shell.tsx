@@ -48,7 +48,7 @@ import { useQueryClient } from '@tanstack/react-query'
 import { cx } from '@/design/cx'
 import { Logo, RoosterMark } from '@/design/Logo'
 import { ButtonLink, IconButton, Menu, MenuItem, MenuLabel, MenuLine, PageLoading } from '@/design/ui'
-import { isStaff, mayOpen, type OrgSection } from '@/lib/access'
+import { homeOf, isStaff, mayOpen, type OrgSection } from '@/lib/access'
 import { useAct } from '@/lib/act'
 import { api, get, type Inbox, type Me, type Org } from '@/lib/api'
 import { LANGUAGES, setLanguage } from '@/lib/i18n'
@@ -228,12 +228,6 @@ function MobileMenu() {
             </RxDialog.Close>
           </div>
           <nav className="divide-y divide-line px-5" aria-label={t('nav.main')}>
-            {PRODUCT.map((p) => (
-              <Link key={p.to} to={p.to} onClick={() => setOpen(false)} className="flex min-h-14 items-center gap-3.5 font-medium">
-                <p.icon className="size-5 text-accent" aria-hidden />
-                {t(p.label)}
-              </Link>
-            ))}
             {PUBLIC.map(([to, k]) => (
               <Link key={to} to={to} className="flex min-h-14 items-center gap-3.5 font-medium">
                 {to === '/business' ? (
@@ -244,13 +238,19 @@ function MobileMenu() {
                 {t(k)}
               </Link>
             ))}
+            {PRODUCT.map((p) => (
+              <Link key={p.to} to={p.to} onClick={() => setOpen(false)} className="flex min-h-14 items-center gap-3.5 font-medium">
+                <p.icon className="size-5 text-accent" aria-hidden />
+                {t(p.label)}
+              </Link>
+            ))}
           </nav>
           <div className="mt-auto grid gap-2.5 p-5">
             <div className="-ms-2.5 mb-1 sm:hidden">
               <Preferences />
             </div>
             {me ? (
-              <ButtonLink to="/check" size="lg" variant="primary">
+              <ButtonLink to={homeOf(me)} size="lg" variant="primary">
                 {t('nav.open')}
               </ButtonLink>
             ) : (
@@ -282,12 +282,13 @@ export function PublicLayout({ bare }: { bare?: boolean }) {
         <div className="frame frame-pad flex h-16 items-center gap-2">
           <Home className="lg:me-5" />
           <nav aria-label={t('nav.main')} className="flex h-full max-lg:hidden">
+            <NavLink to="/business" className={({ isActive }) => navLink(isActive)}>
+              {t('nav.business')}
+            </NavLink>
             <ProductMenu />
-            {PUBLIC.map(([to, k]) => (
-              <NavLink key={to} to={to} className={({ isActive }) => navLink(isActive)}>
-                {t(k)}
-              </NavLink>
-            ))}
+            <NavLink to="/pricing" className={({ isActive }) => navLink(isActive)}>
+              {t('nav.pricing')}
+            </NavLink>
           </nav>
           <div className="ms-auto flex items-center gap-2">
             <span className={cx(me && 'max-sm:hidden')}>
@@ -295,7 +296,7 @@ export function PublicLayout({ bare }: { bare?: boolean }) {
             </span>
             <span className="h-5 w-px bg-line max-sm:hidden" aria-hidden />
             {me ? (
-              <ButtonLink to="/check" variant="primary" size="sm">
+              <ButtonLink to={homeOf(me)} variant="primary" size="sm">
                 {t('nav.open')}
               </ButtonLink>
             ) : (
@@ -625,13 +626,8 @@ function Switcher({ compact }: { compact?: boolean }) {
         </button>
       }
     >
-      <MenuItem onSelect={() => navigate('/check')}>
-        <User className="size-4.5" />
-        {t('workspace.personal')}
-      </MenuItem>
       {orgs.length > 0 && (
         <>
-          <MenuLine />
           <MenuLabel>{t('workspace.orgs')}</MenuLabel>
         </>
       )}
@@ -641,6 +637,11 @@ function Switcher({ compact }: { compact?: boolean }) {
           <bdi>{o.name}</bdi>
         </MenuItem>
       ))}
+      {orgs.length > 0 && <MenuLine />}
+      <MenuItem onSelect={() => navigate('/check')}>
+        <User className="size-4.5" />
+        {t('workspace.personal')}
+      </MenuItem>
       {staff && (
         <>
           <MenuLine />

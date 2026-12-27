@@ -111,7 +111,9 @@ export function CheckPage() {
 
   return (
     <>
-      <PageHead title={t('check.title', { name: me.user.name.split(' ')[0] })}>{t('check.lead')}</PageHead>
+      <PageHead scene="check" title={t('check.title', { name: me.user.name.split(' ')[0] })}>
+        {t('check.lead')}
+      </PageHead>
       <form
         noValidate
         onSubmit={(e) => {

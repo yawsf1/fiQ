@@ -1,5 +1,7 @@
 package ma.fiq.protection;
 
+
+
 import static ma.fiq.common.TestData.bearer;
 import static ma.fiq.common.TestData.person;
 import static org.assertj.core.api.Assertions.assertThat;
@@ -15,7 +17,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import java.util.List;
 import ma.fiq.common.security.Actor;
 import ma.fiq.common.security.InternalTokens;
-import ma.fiq.protection.Dto.*;
+import ma.fiq.protection.model.Dto.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.EnumSource;

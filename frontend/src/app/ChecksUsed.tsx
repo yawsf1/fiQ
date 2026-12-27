@@ -51,7 +51,7 @@ export function ChecksUsed() {
             {t('usage.window')} {used > 0 && nextAt && t('usage.next', { time: f.dateTime(nextAt) })}
           </p>
           {plan === 'FREE' && (
-            <ButtonLink to="/pricing" size="sm" className="mt-4 w-full">
+            <ButtonLink to="/pricing?for=people" size="sm" className="mt-4 w-full">
               {t('usage.more')}
             </ButtonLink>
           )}

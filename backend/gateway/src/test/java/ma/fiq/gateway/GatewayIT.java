@@ -1,5 +1,7 @@
 package ma.fiq.gateway;
 
+
+
 import static org.assertj.core.api.Assertions.assertThat;
 
 import com.sun.net.httpserver.HttpServer;
@@ -132,9 +134,10 @@ class GatewayIT {
     void identityIsWrittenByTheGatewayNeverByTheClient() throws Exception {
         Browser b = signIn();
         seen.clear();
-        var r = send("GET", "/api/v1/submissions", null, "Cookie", "FIQ_SESSION=" + b.session, "Authorization", "Bearer forged");
+        var r = send("GET", "/api/v1/submissions", null, "Cookie", "FIQ_SESSION=" + b.session, "Authorization", "Bearer forged", "X-Client-Address", "6.6.6.6");
         assertThat(r.statusCode()).isEqualTo(200);
         Seen s = seen.poll();
+        assertThat(s.headers.get("x-client-address")).as("API keys limited to an address rely on it").isNotBlank().isNotEqualTo("6.6.6.6");
         assertThat(s.headers).doesNotContainKey("cookie");
         var jwt = tokens.decoder().decode(s.headers.get("authorization").substring(7));
         assertThat(jwt.getSubject()).isEqualTo(USER.toString());

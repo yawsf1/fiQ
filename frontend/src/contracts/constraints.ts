@@ -213,6 +213,7 @@ export const constraints = {
     }
   },
   "KeyRequest": {
+    "allowedAddresses": {},
     "expiresInDays": {
       "minimum": 1,
       "maximum": 365,

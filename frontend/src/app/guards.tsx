@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Navigate, Outlet, useLocation, useParams, useSearchParams } from 'react-router'
 import { ErrorState, PageLoading } from '@/design/ui'
-import { mayOpen, safePath, type OrgSection } from '@/lib/access'
+import { homeOf, mayOpen, safePath, type OrgSection } from '@/lib/access'
 import { useBootstrap, useMe } from '@/lib/session'
 import { Forbidden } from './NotFound'
 
@@ -23,7 +23,10 @@ export function GuestOnly() {
   if (isPending) return <Waiting />
   if (data?.me)
     return (
-      <Navigate to={safePath((location.state as { from?: string } | null)?.from) ?? safePath(params.get('next')) ?? '/check'} replace />
+      <Navigate
+        to={safePath((location.state as { from?: string } | null)?.from) ?? safePath(params.get('next')) ?? homeOf(data.me)}
+        replace
+      />
     )
   return <Outlet />
 }

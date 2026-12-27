@@ -18,14 +18,18 @@ import java.util.function.Predicate;
 import java.util.function.Supplier;
 import ma.fiq.common.cache.JsonCache;
 import ma.fiq.common.text.Indicators;
-import ma.fiq.submission.Dto.*;
-import ma.fiq.submission.ai.*;
-import ma.fiq.submission.analysis.RiskEngine;
-import ma.fiq.submission.analysis.RuleEngine;
+import ma.fiq.submission.model.Dto.*;
+import ma.fiq.submission.repository.AiCallRepository;
+import ma.fiq.submission.service.ai.*;
+import ma.fiq.submission.service.ai.AiAssessment;
+import ma.fiq.submission.service.ai.AiOutputParser;
+import ma.fiq.submission.service.ai.AiRouter;
+import ma.fiq.submission.service.ai.OpenAiCompatibleProvider;
+import ma.fiq.submission.service.analysis.RiskEngine;
+import ma.fiq.submission.service.analysis.RuleEngine;
 import org.junit.jupiter.api.Test;
 import org.mockito.ArgumentMatchers;
 import org.mockito.Mockito;
-import org.springframework.jdbc.core.simple.JdbcClient;
 import tools.jackson.databind.json.JsonMapper;
 
 /**
@@ -81,7 +85,7 @@ class AiEvaluation {
         JsonCache cache = Mockito.mock();
         Mockito.when(cache.get(ArgumentMatchers.anyString(), ArgumentMatchers.any(), ArgumentMatchers.<Class<Object>>any(), ArgumentMatchers.any())).thenAnswer(i -> i.<Supplier<?>>getArgument(3).get());
         return new AiRouter(List.of(new OpenAiCompatibleProvider("evaluation", url, key, model, Duration.ofSeconds(20))), CircuitBreakerRegistry.ofDefaults(), new SimpleMeterRegistry(),
-            Mockito.mock(JdbcClient.class, Mockito.RETURNS_DEEP_STUBS), cache, new AiOutputParser(new JsonMapper()));
+            Mockito.mock(AiCallRepository.class), cache, new AiOutputParser(new JsonMapper()));
     }
 
     private static void report(StringBuilder out, String title, List<Outcome> all, int silent) {

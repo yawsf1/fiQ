@@ -9,7 +9,7 @@ import {
   Tooltip as RxTooltip,
   RadioGroup,
 } from 'radix-ui'
-import { useEffect, useId, useState, type ComponentProps, type ReactNode } from 'react'
+import { useEffect, useId, useState, type ComponentProps, type ReactNode, lazy, Suspense, type CSSProperties } from 'react'
 import type { FieldError } from 'react-hook-form'
 import { useTranslation } from 'react-i18next'
 import { Link, type LinkProps } from 'react-router'
@@ -17,6 +17,10 @@ import { ApiError } from '@/lib/api'
 import { useFormat } from '@/lib/format'
 import { cx } from './cx'
 import { Rooster, type Mood } from './Rooster'
+import { TINTS, type World } from './tints'
+
+/** The drawings are a file of their own: a page is readable before they arrive, and its height does not change when they do. */
+const Scene = lazy(() => import('./scenes').then((m) => ({ default: m.Scene })))
 
 const dir = () => document.documentElement.dir as 'ltr' | 'rtl'
 
@@ -84,7 +88,7 @@ export function IconButton({ label, className, children, ...p }: ComponentProps<
     </Tooltip>
   )
 }
-export const TextLink = ({ className, ...p }: LinkProps) => <Link className={cx('link', className as string)} {...p} />
+export const TextLink = ({ className, ...p }: LinkProps) => <Link className={cx('link self-start', className as string)} {...p} />
 
 export function Tooltip({ label, children }: { label: string; children: ReactNode }) {
   return (
@@ -185,8 +189,10 @@ export function EmptyState({
   action,
   as: Heading = 'h2',
   bare,
+  scene,
 }: {
   mood?: Mood
+  scene?: World
   title: string
   /** 'h1' when the state is the whole page. */
   as?: 'h1' | 'h2'
@@ -197,7 +203,15 @@ export function EmptyState({
 }) {
   return (
     <div className={cx('flex flex-wrap items-center gap-x-7 gap-y-4 p-5 sm:p-7', !bare && 'rounded-lg border border-line bg-surface')}>
-      <Rooster mood={mood} className="w-24 shrink-0" />
+      {scene ? (
+        <div className="h-44 shrink-0">
+          <Suspense>
+            <Scene name={scene} className="h-full w-auto" />
+          </Suspense>
+        </div>
+      ) : (
+        <Rooster mood={mood} className="w-24 shrink-0" />
+      )}
       <div className="min-w-0 flex-1 basis-64">
         <Heading>{title}</Heading>
         {children && <div className="mt-1.5 max-w-2xl text-ink-2">{children}</div>}
@@ -547,14 +561,50 @@ export function Stat({
     </div>
   )
 }
-export function PageHead({ title, children, action }: { title: string; children?: ReactNode; action?: ReactNode }) {
+/** Opens every page: what it is for, what can be done, and a drawing of the subject itself. */
+export function PageHead({
+  title,
+  children,
+  action,
+  scene,
+  above,
+}: {
+  title: string
+  children?: ReactNode
+  action?: ReactNode
+  scene?: World
+  /** Labels that belong to the title, such as a status. */
+  above?: ReactNode
+}) {
+  if (!scene)
+    return (
+      <header className="mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
+        <div className={cx('min-w-0 max-w-3xl', !!action && 'grow basis-80')}>
+          <h1 tabIndex={-1}>{title}</h1>
+          {children && <p className="mt-1.5 text-ink-2">{children}</p>}
+        </div>
+        {action}
+      </header>
+    )
   return (
-    <header className="mb-6 flex flex-wrap items-end justify-between gap-x-6 gap-y-4">
-      <div className={cx('min-w-0 max-w-3xl', !!action && 'grow basis-80')}>
-        <h1 tabIndex={-1}>{title}</h1>
-        {children && <p className="mt-1.5 text-ink-2">{children}</p>}
+    <header
+      className="page-head mb-6 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 overflow-hidden rounded-lg border border-line px-5 sm:gap-x-8 sm:ps-8"
+      style={{ '--tint': `var(--h-${TINTS[scene]})` } as CSSProperties}
+    >
+      <div className="min-w-0 max-w-2xl py-6 sm:py-8">
+        {above && <div className="mb-3 flex flex-wrap items-center gap-2">{above}</div>}
+        <h1 tabIndex={-1} className="text-[clamp(1.5rem,1.15rem+1.5vw,2.15rem)]">
+          <bdi>{title}</bdi>
+        </h1>
+        {children && <p className="mt-2 text-[1.02rem] text-ink-2">{children}</p>}
+        {action && <div className="mt-5 max-sm:hidden">{action}</div>}
       </div>
-      {action}
+      <div className="h-24 self-end sm:h-48">
+        <Suspense>
+          <Scene name={scene} className="h-full w-auto max-w-[42vw]" />
+        </Suspense>
+      </div>
+      {action && <div className="col-span-2 pb-5 sm:hidden [&_a]:w-full [&_button]:w-full">{action}</div>}
     </header>
   )
 }

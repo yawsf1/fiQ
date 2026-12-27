@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useNavigate, useParams } from 'react-router'
 import { z } from 'zod'
-import { Medina, NEIGHBOURHOOD } from '@/design/Medina'
+import { Scene } from '@/design/scenes'
 import {
   Badge,
   Button,
@@ -64,7 +64,7 @@ function Working({ kind }: { kind: string }) {
   const { t } = useTranslation()
   return (
     <Card className="grid items-center gap-8 sm:grid-cols-[16rem_1fr]">
-      <Medina size={6} buildings={NEIGHBOURHOOD} waves={[{ x: 2, y: 2, reach: 1.6 }]} title="" className="w-full animate-pulse" />
+      <Scene name="check" className="w-full animate-pulse" />
       <div role="status">
         <h1>{t('result.working')}</h1>
         <p className="mt-2 text-ink-2">{t(kind === 'IMAGE' ? 'result.workingImage' : 'result.workingDetail')}</p>

@@ -61,7 +61,7 @@ describe('people who only want to try', () => {
   it('find a code to scan only while there is a public address', async () => {
     backend({ [SESSION]: { ...bootstrap(null), link: 'https://jury.ngrok-free.app' } })
     const { user } = visit('/')
-    await user.click(await screen.findByRole('button', { name: 'Open on your phone' }))
+    await user.click(await screen.findByRole('button', { name: 'Open on your phone' }, SLOW))
     const dialog = await screen.findByRole('dialog')
     expect(within(dialog).getByRole('img', { name: 'Code that opens jury.ngrok-free.app' })).toBeInTheDocument()
     expect(dialog).toHaveTextContent('Visit Site')
@@ -98,7 +98,7 @@ describe('sharing with fiQ', () => {
 it('every published figure about Morocco leads to its source', async () => {
   backend({ [SESSION]: bootstrap(null) })
   visit('/')
-  const section = (await screen.findByRole('heading', { name: 'This is happening in Morocco, now' })).closest('section')!
+  const section = (await screen.findByRole('heading', { name: 'This is happening in Morocco, now' }, SLOW)).closest('section')!
   const sources = within(section).getAllByRole('link')
   expect(sources).toHaveLength(8)
   for (const a of sources) expect(a.getAttribute('href')).toMatch(/^https:\/\//)

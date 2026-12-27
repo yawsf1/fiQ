@@ -66,7 +66,9 @@ function Simulator({ o }: { o: Org }) {
   const rib = form.watch('rib')
   return (
     <>
-      <PageHead title={t('org.simulator')}>{t('simulator.lead')}</PageHead>
+      <PageHead scene="simulator" title={t('org.simulator')}>
+        {t('simulator.lead')}
+      </PageHead>
       <div className="grid items-start gap-5 lg:grid-cols-[24rem_1fr]">
         <section aria-label={t('simulator.phone')} className="rounded-lg border-6 border-ink bg-surface p-5 pb-7">
           <p className="mb-5 text-center font-display font-semibold">{t('simulator.bank')}</p>

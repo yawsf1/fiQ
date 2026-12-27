@@ -18,7 +18,11 @@ import ma.fiq.common.client.ServiceClient;
 import ma.fiq.common.error.ApiException;
 import ma.fiq.common.error.ErrorCode;
 import ma.fiq.common.security.InternalTokens;
-import ma.fiq.trust.Dto.*;
+import ma.fiq.trust.model.Dto.*;
+import ma.fiq.trust.service.KeyService;
+import ma.fiq.trust.service.NetworkService;
+import ma.fiq.trust.service.Organizations;
+import ma.fiq.trust.service.TrustService;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -75,7 +79,7 @@ class TrustIT {
 
     /** A client of a new bank on a paid plan. */
     private KeyService.Client bank() {
-        return keys.authenticate(keys.create(UUID.randomUUID(), "k", Set.of(Scope.TRANSACTIONS), null, false).secret());
+        return keys.authenticate(keys.create(UUID.randomUUID(), "k", Set.of(Scope.TRANSACTIONS), null, false, List.of()).secret());
     }
 
     private void paidPlan() {
@@ -83,11 +87,27 @@ class TrustIT {
     }
 
     private NewKey key(Scope... scopes) {
-        return keys.create(org, "k", Set.of(scopes), null, false);
+        return keys.create(org, "k", Set.of(scopes), null, false, List.of());
     }
 
     private static void fails(ErrorCode code, org.assertj.core.api.ThrowableAssert.ThrowingCallable call) {
         assertThatThrownBy(call).isInstanceOfSatisfying(ApiException.class, e -> assertThat(e.code).isEqualTo(code));
+    }
+
+    @Test
+    void aKeyLimitedToTheServersOfABankIsUselessElsewhere() {
+        UUID org = UUID.randomUUID();
+        String secret = keys.create(org, "Core banking", Set.of(Scope.CHECKS), null, false, List.of("196.200.10.0/24", "2001:db8::7")).secret();
+        assertThat(keys.admit(secret, Scope.CHECKS, "196.200.10.9").orgId()).isEqualTo(org);
+        assertThat(keys.admit(secret, Scope.CHECKS, "2001:db8::7").orgId()).isEqualTo(org);
+        for (String elsewhere : new String[] {"196.200.11.9", "2001:db8::8", null}) {
+            assertThatThrownBy(() -> keys.admit(secret, Scope.CHECKS, elsewhere)).isInstanceOfSatisfying(ApiException.class, e -> assertThat(e.code).isEqualTo(ErrorCode.ACCESS_DENIED));
+        }
+        for (String wrong : new String[] {"bank.example", "196.200.10.0/99", "anything"}) {
+            assertThatThrownBy(() -> keys.create(org, "k", Set.of(Scope.CHECKS), null, false, List.of(wrong))).isInstanceOf(ApiException.class);
+        }
+        var fresh = keys.rotate(org, keys.list(org).getFirst().id());
+        assertThat(fresh.key().allowedAddresses()).as("a replacement keeps the limits").containsExactly("196.200.10.0/24", "2001:db8::7");
     }
 
     @Test

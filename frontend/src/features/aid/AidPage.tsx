@@ -1,7 +1,10 @@
 import { useQuery } from '@tanstack/react-query'
-import { Banknote, CreditCard, FileDown, IdCard, KeyRound, Link2, MessagesSquare, ChevronRight, type LucideIcon } from 'lucide-react'
+import { ChevronRight } from 'lucide-react'
+import type { CSSProperties } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
+import { Scene } from '@/design/scenes'
+import { SCENARIO_WORLD, TINTS } from '@/design/tints'
 import { Badge, Button, ButtonLink, Loaded, Note, PageHead, Panel, TextLink } from '@/design/ui'
 import { useAct } from '@/lib/act'
 import { api, get, type AidPlan, type Incident, type IncidentSummary } from '@/lib/api'
@@ -10,15 +13,7 @@ import { useMe } from '@/lib/session'
 import { useTitle } from '@/lib/title'
 
 type Scenario = Incident['scenario']
-const SCENARIOS: [Scenario, LucideIcon][] = [
-  ['MONEY_SENT', Banknote],
-  ['BANK_DETAILS_SHARED', CreditCard],
-  ['CODE_SHARED', KeyRound],
-  ['LINK_OPENED', Link2],
-  ['FILE_DOWNLOADED', FileDown],
-  ['PERSONAL_DATA_SHARED', IdCard],
-  ['CONTACTED_SUSPECT', MessagesSquare],
-]
+const SCENARIOS = Object.keys(SCENARIO_WORLD) as Scenario[]
 
 /** Someone here may be panicking: one question, seven large answers, then the first gesture. No account needed to read it. */
 export function AidPage() {
@@ -29,17 +24,22 @@ export function AidPage() {
   const from = params.get('from')
   return (
     <>
-      <PageHead title={t('aid.title')}>{t('aid.lead')}</PageHead>
-      <ul className="grid gap-3 md:grid-cols-2">
-        {SCENARIOS.map(([s, Icon]) => (
-          <li key={s}>
+      <PageHead scene="aid" title={t('aid.title')}>
+        {t('aid.lead')}
+      </PageHead>
+      <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        {SCENARIOS.map((s) => (
+          <li key={s} className="first:sm:max-xl:col-span-2 first:xl:col-span-3">
             <Link
               to={`/first-aid/${s}${from ? `?from=${from}` : ''}`}
-              className="group flex min-h-16 items-center gap-4 rounded-md border border-line bg-surface px-5 py-3 transition-colors hover:border-accent"
+              className="page-head group flex h-full min-h-28 items-center gap-4 rounded-lg border border-line ps-5 transition-colors hover:border-accent"
+              style={{ '--tint': `var(--h-${TINTS[SCENARIO_WORLD[s]!]})` } as CSSProperties}
             >
-              <Icon className="size-6 shrink-0 text-accent" aria-hidden />
-              <span className="flex-1 font-semibold">{t(`scenario.${s}`)}</span>
-              <ChevronRight className="size-5 text-ink-2 rtl:-scale-x-100" aria-hidden />
+              <span className="flex-1 py-4 text-[1.05rem] font-semibold leading-snug">
+                {t(`scenario.${s}`)}
+                <ChevronRight className="ms-1 inline size-5 text-accent rtl:-scale-x-100" aria-hidden />
+              </span>
+              <Scene name={SCENARIO_WORLD[s]!} className="h-28 shrink-0 self-end transition-transform group-hover:-translate-y-0.5" />
             </Link>
           </li>
         ))}
@@ -91,7 +91,7 @@ export function AidPlanPage() {
     refresh: [['incidents']],
     onSuccess: (i) => navigate(`/incidents/${i.id}`),
   })
-  const known = SCENARIOS.some(([s]) => s === scenario)
+  const known = SCENARIOS.some((s) => s === scenario)
   useTitle(known ? t(`scenario.${scenario}`) : t('nav.aid'))
   return (
     <>
@@ -99,11 +99,12 @@ export function AidPlanPage() {
       <Loaded query={q}>
         {(p) => (
           <>
-            <h1 tabIndex={-1} className="mt-3">
-              {t(`scenario.${p.scenario}`)}
-            </h1>
-            <p className="mt-2 text-ink-2">{t('aid.order')}</p>
-            <ol className="mt-5 divide-y divide-line rounded-lg border border-line bg-surface">
+            <div className="mt-4">
+              <PageHead scene={SCENARIO_WORLD[p.scenario]} title={t(`scenario.${p.scenario}`)}>
+                {t('aid.order')}
+              </PageHead>
+            </div>
+            <ol className="divide-y divide-line rounded-lg border border-line bg-surface">
               {p.steps.map((s, i) => (
                 <li key={s.code} className="flex gap-4 px-5 py-4">
                   <span

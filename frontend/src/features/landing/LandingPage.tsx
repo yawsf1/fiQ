@@ -1,11 +1,12 @@
 import { useQuery } from '@tanstack/react-query'
 import { ArrowRight } from 'lucide-react'
-import { useEffect, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useLocation } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import { cx } from '@/design/cx'
-import { ISLANDS, Medina } from '@/design/Medina'
 import { Rooster } from '@/design/Rooster'
+import { Scene } from '@/design/scenes'
+import type { World } from '@/design/tints'
 import { Badge, ButtonLink, Code, DemoTag } from '@/design/ui'
 import { get, type Network, type Radar } from '@/lib/api'
 import type { Shared } from '@/lib/device'
@@ -14,18 +15,22 @@ import { useMe } from '@/lib/session'
 import { useTitle } from '@/lib/title'
 import { SAMPLES } from '../check/kinds'
 import { OnYourPhone } from './OnYourPhone'
-import { QuickCheck } from '../check/QuickCheck'
 import { RegionMap } from '../radar/RegionMap'
+import { Compare, Teams } from './ForBanks'
 import { FraudInMorocco } from './FraudInMorocco'
 import { Neighbourhood } from './Neighbourhood'
-import { PaymentStory } from './PaymentStory'
+import { PaymentIntro } from './PaymentStory'
 
-/** The payment is stopped first, the rest follows; every section answers "and then?" and ends with the way to the next page. */
+/** Its form brings the validation library, which nothing above it needs. */
+const QuickCheck = lazy(() => import('../check/QuickCheck').then((m) => ({ default: m.QuickCheck })))
+
+/** Banks first: what they cannot see, what fiQ adds, what each team gets. Then their customers, whose reports feed the same network. */
 export function LandingPage() {
   const { t } = useTranslation()
   const me = useMe()
   useTitle(t('landing.tab'))
   const [shared] = useState((useLocation().state as { shared?: Shared } | null)?.shared)
+  const { near, ref: form } = useNear()
   const [draft, setDraft] = useState(shared?.text ?? '')
   useEffect(() => {
     if (!shared) return
@@ -38,62 +43,93 @@ export function LandingPage() {
   }
   return (
     <>
-      <section className="iso-grid frame-pad grid items-center gap-x-12 gap-y-10 border-b border-line py-12 sm:py-16 xl:grid-cols-[1fr_1.12fr]">
-        <div>
-          <h1 className="display">{t('landing.title')}</h1>
-          <p className="mt-5 max-w-xl text-[1.1rem] text-ink-2">{t('landing.lead')}</p>
-          <p className="hand mt-2">{t('landing.word')}</p>
-          <div className="mt-7 actions">
-            <ButtonLink to="/#check" variant="primary" size="lg">
-              {t('nav.check')}
-            </ButtonLink>
-            <ButtonLink to="/business" size="lg">
-              {t('landing.forBanks')}
-              <ArrowRight className="size-4 rtl:-scale-x-100" aria-hidden />
-            </ButtonLink>
-            <OnYourPhone />
-          </div>
+      <PaymentIntro>
+        <h1 className="display">{t('landing.title')}</h1>
+        <p className="mt-5 max-w-xl text-[1.1rem] text-ink-2">{t('landing.lead')}</p>
+        <p className="hand mt-2">{t('landing.word')}</p>
+        <div className="mt-7 actions">
+          <ButtonLink to={me ? '/orgs/new' : '/register'} variant="primary" size="lg">
+            {t('landing.equip')}
+          </ButtonLink>
+          <ButtonLink to="/business" size="lg">
+            {t('landing.howBanks')}
+            <ArrowRight className="size-4 rtl:-scale-x-100" aria-hidden />
+          </ButtonLink>
+          <OnYourPhone />
         </div>
-        <PaymentStory />
-      </section>
+        <p className="mt-5 text-ink-2">
+          {t('landing.person')}{' '}
+          <Link to="/#check" className="link">
+            {t('nav.check')}
+          </Link>
+        </p>
+      </PaymentIntro>
       <Figures />
+      <Compare className="frame-pad border-b border-line py-16 sm:py-20" />
+      <Teams className="iso-grid frame-pad border-b border-line py-16 sm:py-20" />
+
+      <section className="frame-pad grid items-center gap-x-14 gap-y-8 border-b border-line bg-surface py-16 sm:py-20 lg:grid-cols-2">
+        <div>
+          <h2 className={BIG}>{t('landing.business')}</h2>
+          <p className="mt-4 max-w-lg text-[1.05rem] text-ink-2">{t('landing.businessLead')}</p>
+          <ButtonLink to="/business" className="mt-6">
+            {t('landing.businessLink')}
+            <ArrowRight className="size-4 rtl:-scale-x-100" aria-hidden />
+          </ButtonLink>
+        </div>
+        <Code>{`POST /api/trust/v1/transactions/assess
+{ "beneficiaryRib": "999 780 …", "amountMad": 1500 }
+
+200 OK
+{ "decision": "WARN",
+  "verdict": "CAUTION",
+  "reasons": [{ "code": "UNUSUAL_PAYMENTS",
+                "payers": 3, "banks": 3 }] }`}</Code>
+      </section>
+
       <FraudInMorocco />
 
+      <section className="border-b border-line bg-band text-on-band">
+        <div className="frame-pad grid items-center gap-x-14 gap-y-4 py-14 lg:grid-cols-[1.3fr_1fr]">
+          <div>
+            <h2 className={BIG}>{t('landing.customers')}</h2>
+            <p className="mt-4 max-w-xl text-[1.05rem]">{t('landing.customersLead')}</p>
+          </div>
+          <Scene name="radar" className="mx-auto h-60 max-lg:hidden" />
+        </div>
+      </section>
       <section className="frame-pad grid gap-x-14 gap-y-8 border-b border-line py-16 sm:py-20 lg:grid-cols-[1fr_1.2fr]">
         <div className="flex flex-col">
           <h2 className={BIG}>{t('landing.check')}</h2>
           <p className="mt-4 max-w-lg text-[1.05rem] text-ink-2">{t('landing.checkLead')}</p>
-          <Medina
-            size={3}
-            buildings={ISLANDS[0]!.buildings}
-            title=""
-            className="mt-auto w-72 max-lg:hidden"
-            waves={[{ x: 2, y: 1, reach: 0.5 }]}
-          />
+          <Scene name="check" className="mt-auto w-80 max-lg:hidden" />
         </div>
-        <QuickCheck value={draft} onChange={setDraft} shared={shared} />
+        <div id="check" ref={form} className="min-h-[31rem] scroll-mt-20">
+          {near && (
+            <Suspense fallback={<div className="skeleton h-[31rem]" />}>
+              <QuickCheck value={draft} onChange={setDraft} shared={shared} />
+            </Suspense>
+          )}
+        </div>
       </section>
 
-      <section className="border-b border-line bg-surface">
+      <section className="later border-b border-line bg-surface">
         <div className="frame-pad grid gap-x-14 gap-y-4 pb-10 pt-16 sm:pt-20 lg:grid-cols-2">
           <h2 className={BIG}>{t('landing.alone')}</h2>
           <p className="max-w-xl text-[1.05rem] text-ink-2">{t('landing.aloneLead')}</p>
         </div>
         <ul className="grid grid-cols-2 gap-px border-t border-line bg-line lg:grid-cols-5">
-          {ISLANDS.map((i) => (
-            <li
-              key={i.key}
-              className="bg-surface p-4 text-center max-lg:last:col-span-2 max-lg:last:[&>svg]:mx-auto max-lg:last:[&>svg]:w-1/2 sm:p-5"
-            >
-              <Medina size={3} buildings={i.buildings} title="" waves={[{ x: 1, y: 2, reach: 0.5 }]} />
-              <p className="mt-3 font-semibold">{t(`island.${i.key}`)}</p>
-              <p className="hand text-[1.1rem]">{t(`island.${i.key}.quote`)}</p>
+          {CHANNELS.map(([key, scene]) => (
+            <li key={key} className="bg-surface p-4 text-center max-lg:last:col-span-2 sm:p-5">
+              <Scene name={scene} className="mx-auto h-44" />
+              <p className="mt-3 font-semibold">{t(`island.${key}`)}</p>
+              <p className="hand text-[1.1rem]">{t(`island.${key}.quote`)}</p>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className="iso-grid frame-pad border-b border-line py-16 sm:py-20">
+      <section className="later iso-grid frame-pad border-b border-line py-16 sm:py-20">
         <div className="mx-auto mb-4 max-w-2xl text-center">
           <h2 className={BIG}>{t('landing.together')}</h2>
           <p className="mt-4 text-[1.05rem] text-ink-2">{t('landing.togetherLead')}</p>
@@ -101,7 +137,7 @@ export function LandingPage() {
         <Neighbourhood />
       </section>
 
-      <section className="overflow-hidden border-b border-line bg-band py-14 text-on-band">
+      <section className="later overflow-hidden border-b border-line bg-band py-14 text-on-band">
         <div className="frame-pad grid gap-x-14 gap-y-3 lg:grid-cols-2">
           <h2 className="text-[clamp(1.4rem,1.1rem+1.3vw,2rem)]">{t('landing.languages')}</h2>
           <p className="max-w-xl">
@@ -143,6 +179,7 @@ export function LandingPage() {
           to={me ? '/family' : '/register'}
           link={t('landing.familyLink')}
           note={t('landing.familyNote')}
+          scene="family"
         >
           <div className="space-y-2.5" aria-hidden="true">
             {(['NONE', 'SUMMARY', 'FULL'] as const).map((l, i) => (
@@ -169,7 +206,7 @@ export function LandingPage() {
             ))}
           </div>
         </Feature>
-        <Feature title={t('landing.aid')} text={t('landing.aidLead')} to="/first-aid" link={t('landing.aidLink')}>
+        <Feature title={t('landing.aid')} text={t('landing.aidLead')} to="/first-aid" link={t('landing.aidLink')} scene="aid">
           <ol className="space-y-2.5" aria-hidden="true">
             {[1, 2, 3].map((n) => (
               <li key={n} className="flex items-center gap-4 rounded-md border border-line bg-surface px-4 py-3">
@@ -183,34 +220,20 @@ export function LandingPage() {
         </Feature>
       </div>
 
-      <section className="frame-pad grid items-center gap-x-14 gap-y-8 border-b border-line bg-surface py-16 sm:py-20 lg:grid-cols-2">
-        <div>
-          <h2 className={BIG}>{t('landing.business')}</h2>
-          <p className="mt-4 max-w-lg text-[1.05rem] text-ink-2">{t('landing.businessLead')}</p>
-          <ButtonLink to="/business" className="mt-6">
-            {t('landing.businessLink')}
-            <ArrowRight className="size-4 rtl:-scale-x-100" aria-hidden />
-          </ButtonLink>
-        </div>
-        <Code>{`POST /api/trust/v1/transactions/assess
-{ "beneficiaryRib": "999 780 …", "amountMad": 1500 }
-
-200 OK
-{ "decision": "WARN",
-  "verdict": "CAUTION",
-  "reasons": [{ "code": "UNUSUAL_PAYMENTS",
-                "payers": 3, "banks": 3 }] }`}</Code>
-      </section>
-
       <section className="iso-grid frame-pad grid items-center gap-x-12 gap-y-6 py-16 sm:grid-cols-[auto_1fr] sm:py-20">
         <Rooster mood="crow" className="w-40" />
         <div>
           <h2 className={BIG}>{t('landing.close')}</h2>
           {!me && (
             <>
-              <ButtonLink to="/register" variant="primary" size="lg" className="mt-6 max-sm:w-full">
-                {t('landing.join')}
-              </ButtonLink>
+              <div className="actions mt-6">
+                <ButtonLink to="/register" variant="primary" size="lg">
+                  {t('landing.equip')}
+                </ButtonLink>
+                <ButtonLink to="/register" size="lg">
+                  {t('landing.join')}
+                </ButtonLink>
+              </div>
               <p className="mt-3 text-ink-2">{t('landing.joinNote')}</p>
             </>
           )}
@@ -219,6 +242,32 @@ export function LandingPage() {
     </>
   )
 }
+/** True when the element comes within one screen of view, or soon after the page has opened. */
+function useNear() {
+  const ref = useRef<HTMLDivElement>(null)
+  const [near, setNear] = useState(() => typeof IntersectionObserver === 'undefined')
+  useEffect(() => {
+    if (near || !ref.current) return
+    const seen = new IntersectionObserver(([e]) => e?.isIntersecting && setNear(true), { rootMargin: '100% 0px' })
+    seen.observe(ref.current)
+    // Or once the top of the page is finished: a keyboard or a screen reader does not scroll to find things.
+    const idle = setTimeout(() => setNear(true), 1500)
+    return () => {
+      seen.disconnect()
+      clearTimeout(idle)
+    }
+  }, [near])
+  return { near, ref }
+}
+
+/** The five ways a scam reaches somebody, each with its own drawing. */
+const CHANNELS = [
+  ['sms', 'sms'],
+  ['whatsapp', 'whatsapp'],
+  ['call', 'call'],
+  ['bank', 'transfer'],
+  ['link', 'link'],
+] as const
 const BIG = 'text-[clamp(1.6rem,1.15rem+1.7vw,2.5rem)]'
 
 /** What the platform has seen so far. Read every few seconds, so a payment made on stage moves the figures. */
@@ -242,7 +291,7 @@ function Figures() {
         {items.map(([k, v]) => (
           <div key={k} className="flex flex-col-reverse justify-end bg-surface px-(--frame-pad) py-6">
             <dt className="mt-1 text-[0.9rem] leading-snug text-ink-2">{t(`figures.${k}`)}</dt>
-            <dd className="font-display whitespace-nowrap text-[clamp(0.98rem,0.5rem+2.2vw,1.9rem)] font-semibold tabular-nums">
+            <dd className="font-display whitespace-nowrap text-[clamp(0.98rem,0.6rem+1.35vw,1.75rem)] font-semibold tabular-nums">
               {v ?? '—'}
             </dd>
           </div>
@@ -274,8 +323,10 @@ function Feature({
   to,
   link,
   note,
+  scene,
   children,
 }: {
+  scene: World
   title: string
   text: string
   to: string
@@ -285,6 +336,7 @@ function Feature({
 }) {
   return (
     <section className="frame-pad flex flex-col py-16 max-lg:border-b max-lg:border-line max-lg:last:border-0">
+      <Scene name={scene} className="mb-7 h-56 self-center" />
       <h2 className="text-[clamp(1.4rem,1.1rem+1.2vw,2rem)]">{title}</h2>
       <p className="mt-3 max-w-lg text-ink-2">{text}</p>
       {note && <p className="hand mt-2">{note}</p>}
